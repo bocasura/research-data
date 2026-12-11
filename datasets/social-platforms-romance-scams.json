@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "social-platforms-romance-scams",
+  "title": "Which social platforms appeared in romance scam reports?",
+  "chart_url": "https://www.bocasura.com/research/social-platforms-romance-scams/",
+  "period": "2022",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Privacy and safety",
+    "Romance fraud"
+  ],
+  "audience": [
+    "Fraud reporters"
+  ],
+  "sample": "Consumer Sentinel loss reports",
+  "method": "The FTC reviewed romance scam reports to its Consumer Sentinel Network in which someone lost money and identified a contact method. Reporting is voluntary. How often a platform appears also reflects how many people use it. This breakdown includes only reports naming a specific social platform as the place of initial contact.",
+  "notes": "Two platforms among loss reports that named a social platform as the first point of contact.",
+  "source": {
+    "credit": "Federal Trade Commission (2023)",
+    "work": "Romance scammers’ favorite lies exposed",
+    "url": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed",
+    "rights": "US government figures, public domain in the US",
+    "terms": "https://www.ftc.gov/policy-notices/website-policy",
+    "location": "Named platforms, note 3"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “Which social platforms appeared in romance scam reports?” (2026-12-11). https://www.bocasura.com/research/social-platforms-romance-scams/ Based on Federal Trade Commission (2023), Romance scammers’ favorite lies exposed. https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed Named platforms, note 3. US government figures, public domain in the US (https://www.ftc.gov/policy-notices/website-policy). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Share of romance scam reports naming each social platform",
+      "group": "Instagram",
+      "series": "Share of romance scam reports naming each social platform",
+      "value": 29,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of romance scam reports naming each social platform",
+      "group": "Facebook",
+      "series": "Share of romance scam reports naming each social platform",
+      "value": 28,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

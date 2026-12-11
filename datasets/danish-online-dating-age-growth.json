@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "danish-online-dating-age-growth",
+  "title": "Which age group saw the biggest rise in online dating in Denmark?",
+  "chart_url": "https://www.bocasura.com/research/danish-online-dating-age-growth/",
+  "period": "2023 and 2025",
+  "places": [
+    "Denmark"
+  ],
+  "topics": [
+    "Dating apps",
+    "Demographics"
+  ],
+  "audience": [
+    "General public"
+  ],
+  "sample": "Recent internet users in Denmark",
+  "method": "Statistics Denmark compared two surveys of people aged 16–74 who had been online in the previous three months. Each survey asked about use of dating sites or apps over those three months. The figures track groups over time and cannot tell us who started using a service.",
+  "notes": null,
+  "source": {
+    "credit": "Statistics Denmark (2025)",
+    "work": "It-anvendelse i befolkningen 2025, online dating, no. 364",
+    "url": "https://www.dst.dk/Site/Dst/Udgivelser/nyt/GetPdf.aspx?cid=56704",
+    "rights": "Statistics Denmark attribution terms",
+    "terms": "https://www.dst.dk/en/presse/kildeangivelse",
+    "location": "Use by age · p. 1"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “Which age group saw the biggest rise in online dating in Denmark?” (2026-12-11). https://www.bocasura.com/research/danish-online-dating-age-growth/ Based on Statistics Denmark (2025), It-anvendelse i befolkningen 2025, online dating, no. 364. https://www.dst.dk/Site/Dst/Udgivelser/nyt/GetPdf.aspx?cid=56704 Use by age · p. 1. Statistics Denmark attribution terms (https://www.dst.dk/en/presse/kildeangivelse). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Share using dating sites or apps in selected age groups",
+      "group": "25–34",
+      "series": "2023",
+      "value": 16.4,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share using dating sites or apps in selected age groups",
+      "group": "25–34",
+      "series": "2025",
+      "value": 15.5,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share using dating sites or apps in selected age groups",
+      "group": "35–44",
+      "series": "2023",
+      "value": 7.9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share using dating sites or apps in selected age groups",
+      "group": "35–44",
+      "series": "2025",
+      "value": 9.2,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share using dating sites or apps in selected age groups",
+      "group": "45–54",
+      "series": "2023",
+      "value": 8.3,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share using dating sites or apps in selected age groups",
+      "group": "45–54",
+      "series": "2025",
+      "value": 8.8,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share using dating sites or apps in selected age groups",
+      "group": "55–64",
+      "series": "2023",
+      "value": 2.8,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share using dating sites or apps in selected age groups",
+      "group": "55–64",
+      "series": "2025",
+      "value": 7.9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share using dating sites or apps in selected age groups",
+      "group": "65–74",
+      "series": "2023",
+      "value": 2.4,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share using dating sites or apps in selected age groups",
+      "group": "65–74",
+      "series": "2025",
+      "value": 4.5,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

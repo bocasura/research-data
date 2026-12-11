@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "danish-online-dating-gender-gap",
+  "title": "Did the gender gap in online dating narrow in Denmark?",
+  "chart_url": "https://www.bocasura.com/research/danish-online-dating-gender-gap/",
+  "period": "2023 and 2025",
+  "places": [
+    "Denmark"
+  ],
+  "topics": [
+    "Dating apps",
+    "Demographics"
+  ],
+  "audience": [
+    "General public"
+  ],
+  "sample": "Recent internet users in Denmark",
+  "method": "Statistics Denmark compared two surveys of people aged 16–74 who had been online in the previous three months. Each survey asked about use of dating sites or apps over those three months. The figures track groups over time and cannot tell us who started using a service.",
+  "notes": null,
+  "source": {
+    "credit": "Statistics Denmark (2025)",
+    "work": "It-anvendelse i befolkningen 2025, online dating, no. 364",
+    "url": "https://www.dst.dk/Site/Dst/Udgivelser/nyt/GetPdf.aspx?cid=56704",
+    "rights": "Statistics Denmark attribution terms",
+    "terms": "https://www.dst.dk/en/presse/kildeangivelse",
+    "location": "Use by gender · p. 1"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “Did the gender gap in online dating narrow in Denmark?” (2026-12-11). https://www.bocasura.com/research/danish-online-dating-gender-gap/ Based on Statistics Denmark (2025), It-anvendelse i befolkningen 2025, online dating, no. 364. https://www.dst.dk/Site/Dst/Udgivelser/nyt/GetPdf.aspx?cid=56704 Use by gender · p. 1. Statistics Denmark attribution terms (https://www.dst.dk/en/presse/kildeangivelse). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Share in each group who used dating sites or apps",
+      "group": "2023",
+      "series": "Men",
+      "value": 11.8,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share in each group who used dating sites or apps",
+      "group": "2023",
+      "series": "Women",
+      "value": 7.2,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share in each group who used dating sites or apps",
+      "group": "2025",
+      "series": "Men",
+      "value": 11.8,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share in each group who used dating sites or apps",
+      "group": "2025",
+      "series": "Women",
+      "value": 9.6,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

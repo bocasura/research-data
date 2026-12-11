@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "urban-rural-sugar-dating",
+  "title": "Did most respondents live in big cities?",
+  "chart_url": "https://www.bocasura.com/research/urban-rural-sugar-dating/",
+  "period": "2019",
+  "places": [
+    "Sweden"
+  ],
+  "topics": [
+    "Geography",
+    "Demographics",
+    "Sugar dating"
+  ],
+  "audience": [
+    "Sugar babies",
+    "Sugar daddies"
+  ],
+  "sample": "Swedish dating site survey",
+  "method": "Researchers recruited volunteers on Sugardaters.se in August and October 2019. The sponsor group comprised 37 men. The separate group of 46 recipients included people under 18. Comparisons describe this small sample and cannot estimate national rates.",
+  "notes": "46 recipients and 37 sponsors. Percentages are rounded.",
+  "source": {
+    "credit": "Lena Gunnarsson and Sofia Strid (© the authors, 2021)",
+    "work": "Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations",
+    "url": "https://doi.org/10.1093/socpro/spab063",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Table 1 · residence"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “Did most respondents live in big cities?” (2026-12-11). https://www.bocasura.com/research/urban-rural-sugar-dating/ Based on Lena Gunnarsson and Sofia Strid (© the authors, 2021), Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations. https://doi.org/10.1093/socpro/spab063 Table 1 · residence. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "Over 200,000",
+      "series": "Recipients",
+      "value": 49,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "Over 200,000",
+      "series": "Sponsors",
+      "value": 41,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "50,000–200,000",
+      "series": "Recipients",
+      "value": 18,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "50,000–200,000",
+      "series": "Sponsors",
+      "value": 32,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "20,000–50,000",
+      "series": "Recipients",
+      "value": 14,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "20,000–50,000",
+      "series": "Sponsors",
+      "value": 5,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "15,000–20,000",
+      "series": "Recipients",
+      "value": 9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "15,000–20,000",
+      "series": "Sponsors",
+      "value": 8,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "Under 15,000",
+      "series": "Recipients",
+      "value": 7,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "Under 15,000",
+      "series": "Sponsors",
+      "value": 5,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "Countryside",
+      "series": "Recipients",
+      "value": 4,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Population of the place where respondents lived",
+      "group": "Countryside",
+      "series": "Sponsors",
+      "value": 8,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

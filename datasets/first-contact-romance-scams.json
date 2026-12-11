@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "first-contact-romance-scams",
+  "title": "Where did romance scammers first make contact?",
+  "chart_url": "https://www.bocasura.com/research/first-contact-romance-scams/",
+  "period": "2022",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Privacy and safety",
+    "Romance fraud"
+  ],
+  "audience": [
+    "Fraud reporters"
+  ],
+  "sample": "Consumer Sentinel loss reports",
+  "method": "The FTC reviewed romance scam reports to its Consumer Sentinel Network in which someone lost money and identified a contact method. Reporting is voluntary. How often a platform appears also reflects how many people use it.",
+  "notes": "Two selected methods. Reports with no method were excluded.",
+  "source": {
+    "credit": "Federal Trade Commission (2023)",
+    "work": "Romance scammers’ favorite lies exposed",
+    "url": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed",
+    "rights": "US government figures, public domain in the US",
+    "terms": "https://www.ftc.gov/policy-notices/website-policy",
+    "location": "Initial contact, note 3"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “Where did romance scammers first make contact?” (2026-12-11). https://www.bocasura.com/research/first-contact-romance-scams/ Based on Federal Trade Commission (2023), Romance scammers’ favorite lies exposed. https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed Initial contact, note 3. US government figures, public domain in the US (https://www.ftc.gov/policy-notices/website-policy). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "First contact in loss reports that named a method",
+      "group": "Social media",
+      "series": "First contact in loss reports that named a method",
+      "value": 40,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "First contact in loss reports that named a method",
+      "group": "Website or app",
+      "series": "First contact in loss reports that named a method",
+      "value": 19,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

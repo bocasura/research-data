@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "money-and-gift-cards",
+  "title": "How often did arrangements involve money or gift cards?",
+  "chart_url": "https://www.bocasura.com/research/money-and-gift-cards/",
+  "period": "2019",
+  "places": [
+    "Sweden"
+  ],
+  "topics": [
+    "Allowances",
+    "Money",
+    "Sugar dating"
+  ],
+  "audience": [
+    "Sugar babies",
+    "Sugar daddies"
+  ],
+  "sample": "Swedish dating site survey",
+  "method": "Researchers recruited volunteers on Sugardaters.se in August and October 2019. The sponsor group comprised 37 men. The separate group of 46 recipients included people under 18. Comparisons describe this small sample and cannot estimate national rates.",
+  "notes": "46 recipients and 37 sponsors answered from different perspectives.",
+  "source": {
+    "credit": "Lena Gunnarsson and Sofia Strid (© the authors, 2021)",
+    "work": "Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations",
+    "url": "https://doi.org/10.1093/socpro/spab063",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Monetary compensation"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “How often did arrangements involve money or gift cards?” (2026-12-11). https://www.bocasura.com/research/money-and-gift-cards/ Based on Lena Gunnarsson and Sofia Strid (© the authors, 2021), Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations. https://doi.org/10.1093/socpro/spab063 Monetary compensation. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Respondents reporting a transfer",
+      "group": "Recipients who received one",
+      "series": "Respondents reporting a transfer",
+      "value": 76,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Respondents reporting a transfer",
+      "group": "Sponsors who gave one",
+      "series": "Respondents reporting a transfer",
+      "value": 89,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "confidence-romance-losses-age",
+  "title": "How did confidence and romance fraud losses vary by age?",
+  "chart_url": "https://www.bocasura.com/research/confidence-romance-losses-age/",
+  "period": "2025",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Romance fraud",
+    "Privacy and safety",
+    "Demographics"
+  ],
+  "audience": [
+    "Fraud reporters"
+  ],
+  "sample": "IC3 complaints with age information",
+  "method": "The FBI groups confidence fraud and romance fraud together. IC3 accepts complaints from outside the US as well as within it. The age breakdown covers complaints with known ages, and amounts reflect reported losses. Some complaints also appear in FTC data.",
+  "notes": "The FBI combines confidence and romance fraud in one category.",
+  "source": {
+    "credit": "FBI Internet Crime Complaint Center (IC3)",
+    "work": "2025 IC3 Annual Report",
+    "url": "https://www.ic3.gov/annualreport/reports/2025_IC3Report.pdf",
+    "rights": "US government figures, public domain in the US",
+    "terms": "https://www.copyright.gov/title17/92chap1.html#105",
+    "location": "Losses by age, pp. 33 and 46"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “How did confidence and romance fraud losses vary by age?” (2026-12-11). https://www.bocasura.com/research/confidence-romance-losses-age/ Based on FBI Internet Crime Complaint Center (IC3), 2025 IC3 Annual Report. https://www.ic3.gov/annualreport/reports/2025_IC3Report.pdf Losses by age, pp. 33 and 46. US government figures, public domain in the US (https://www.copyright.gov/title17/92chap1.html#105). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Total losses reported to the FBI by age, in US dollars",
+      "group": "Under 20",
+      "series": "Total losses reported to the FBI by age, in US dollars",
+      "value": 3057718,
+      "unit": "USD",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Total losses reported to the FBI by age, in US dollars",
+      "group": "20–29",
+      "series": "Total losses reported to the FBI by age, in US dollars",
+      "value": 25097693,
+      "unit": "USD",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Total losses reported to the FBI by age, in US dollars",
+      "group": "30–39",
+      "series": "Total losses reported to the FBI by age, in US dollars",
+      "value": 42460967,
+      "unit": "USD",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Total losses reported to the FBI by age, in US dollars",
+      "group": "40–49",
+      "series": "Total losses reported to the FBI by age, in US dollars",
+      "value": 74644395,
+      "unit": "USD",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Total losses reported to the FBI by age, in US dollars",
+      "group": "50–59",
+      "series": "Total losses reported to the FBI by age, in US dollars",
+      "value": 131385454,
+      "unit": "USD",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Total losses reported to the FBI by age, in US dollars",
+      "group": "60+",
+      "series": "Total losses reported to the FBI by age, in US dollars",
+      "value": 584032745,
+      "unit": "USD",
+      "sample_n": null
+    }
+  ]
+}

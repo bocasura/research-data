@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "older-adults-confidence-romance-complaints",
+  "title": "How many confidence and romance fraud complaints came from people aged 60 or older?",
+  "chart_url": "https://www.bocasura.com/research/older-adults-confidence-romance-complaints/",
+  "period": "2023–2025",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Privacy and safety",
+    "Romance fraud"
+  ],
+  "audience": [
+    "Fraud reporters"
+  ],
+  "sample": "IC3 complainants aged 60+",
+  "method": "The FBI groups confidence fraud and romance fraud together. IC3 accepts complaints from outside the US as well as within it. The age breakdown covers complaints with known ages, and amounts reflect reported losses. Some complaints also appear in FTC data.",
+  "notes": "The FBI groups confidence and romance fraud together.",
+  "source": {
+    "credit": "FBI Internet Crime Complaint Center (IC3)",
+    "work": "2025 IC3 Annual Report",
+    "url": "https://www.ic3.gov/annualreport/reports/2025_IC3Report.pdf",
+    "rights": "US government figures, public domain in the US",
+    "terms": "https://www.copyright.gov/title17/92chap1.html#105",
+    "location": "Older adults, p. 47"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “How many confidence and romance fraud complaints came from people aged 60 or older?” (2026-12-11). https://www.bocasura.com/research/older-adults-confidence-romance-complaints/ Based on FBI Internet Crime Complaint Center (IC3), 2025 IC3 Annual Report. https://www.ic3.gov/annualreport/reports/2025_IC3Report.pdf Older adults, p. 47. US government figures, public domain in the US (https://www.copyright.gov/title17/92chap1.html#105). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Confidence and romance complaints to the FBI from people aged 60+",
+      "group": "2023",
+      "series": "Complaints",
+      "value": 6740,
+      "unit": "complaints",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Confidence and romance complaints to the FBI from people aged 60+",
+      "group": "2024",
+      "series": "Complaints",
+      "value": 7626,
+      "unit": "complaints",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Confidence and romance complaints to the FBI from people aged 60+",
+      "group": "2025",
+      "series": "Complaints",
+      "value": 10188,
+      "unit": "complaints",
+      "sample_n": null
+    }
+  ]
+}

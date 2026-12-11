@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "agreements-in-sugar-dating",
+  "title": "How often did students agree on formal terms?",
+  "chart_url": "https://www.bocasura.com/research/agreements-in-sugar-dating/",
+  "period": "2019–2020",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Privacy and safety"
+  ],
+  "audience": [
+    "Sugar babies",
+    "Students"
+  ],
+  "sample": "82 US undergraduates with experience of sugar dating",
+  "method": "Between October 2019 and May 2020, 1,582 adult students at one private urban US university took an online survey. These results concern the 82 who reported sugar dating. Detailed figures come from the research preprint. The 2026 journal abstract confirms the sample and study dates. Results may differ on other campuses.",
+  "notes": "The second share is the remainder of the sample.",
+  "source": {
+    "credit": "Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023)",
+    "work": "Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences",
+    "url": "https://doi.org/10.21203/rs.3.rs-3171711/v1",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Results · contracts"
+  },
+  "changes": "Bocasura grouped or relabelled responses and included complementary shares.",
+  "citation": "Bocasura Research. “How often did students agree on formal terms?” (2026-12-11). https://www.bocasura.com/research/agreements-in-sugar-dating/ Based on Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023), Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences. https://doi.org/10.21203/rs.3.rs-3171711/v1 Results · contracts. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura grouped or relabelled responses and included complementary shares.",
+  "observations": [
+    {
+      "view": "Percentage",
+      "measure": "Use of a verbal or written contract",
+      "group": "Overview",
+      "series": "Used a contract",
+      "value": 24.4,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Use of a verbal or written contract",
+      "group": "Overview",
+      "series": "No contract reported",
+      "value": 75.6,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

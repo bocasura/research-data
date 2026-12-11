@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "student-compensation",
+  "title": "How many students received money?",
+  "chart_url": "https://www.bocasura.com/research/student-compensation/",
+  "period": "2019–2020",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Allowances",
+    "Money"
+  ],
+  "audience": [
+    "Sugar babies",
+    "Students"
+  ],
+  "sample": "82 US undergraduates with experience of sugar dating",
+  "method": "Between October 2019 and May 2020, 1,582 adult students at one private urban US university took an online survey. These results concern the 82 who reported sugar dating. Detailed figures come from the research preprint. The 2026 journal abstract confirms the sample and study dates. Results may differ on other campuses.",
+  "notes": "Each successive group is part of the one above.",
+  "source": {
+    "credit": "Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023)",
+    "work": "Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences",
+    "url": "https://doi.org/10.21203/rs.3.rs-3171711/v1",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Results · compensation"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “How many students received money?” (2026-12-11). https://www.bocasura.com/research/student-compensation/ Based on Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023), Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences. https://doi.org/10.21203/rs.3.rs-3171711/v1 Results · compensation. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Students at each stage of the study",
+      "group": "Reported sugar dating",
+      "series": "Students at each stage of the study",
+      "value": 82,
+      "unit": "students",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Students at each stage of the study",
+      "group": "Received compensation",
+      "series": "Students at each stage of the study",
+      "value": 70,
+      "unit": "students",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Students at each stage of the study",
+      "group": "Received money",
+      "series": "Students at each stage of the study",
+      "value": 57,
+      "unit": "students",
+      "sample_n": null
+    }
+  ]
+}

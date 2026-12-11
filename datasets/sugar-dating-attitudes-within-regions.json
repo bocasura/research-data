@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "sugar-dating-attitudes-within-regions",
+  "title": "Where did people disagree most about sugar dating?",
+  "chart_url": "https://www.bocasura.com/research/sugar-dating-attitudes-within-regions/",
+  "period": "April–August 2021",
+  "places": [
+    "Global"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Geography",
+    "Psychology"
+  ],
+  "audience": [
+    "General public"
+  ],
+  "sample": "69,032 participants in 14 subregions",
+  "method": "Adults in 87 countries rated their willingness to take each role in a sugar relationship on two five-item scales, each ranging from 5 to 35. Higher scores indicate greater willingness. The volunteers were not a representative sample, and the 14 rows in Table 5 total 69,032 of the study’s 69,924 participants.",
+  "notes": "Regions ordered by the average of their two standard deviations.",
+  "source": {
+    "credit": "Norbert Meskó, Marta Kowal, András Láng et al. (2024)",
+    "work": "Exploring Attitudes Toward “Sugar Relationships” Across 87 Countries: A Global Perspective on Exchanges of Resources for Sex and Companionship",
+    "url": "https://doi.org/10.1007/s10508-023-02724-1",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Table 5 · standard deviations"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “Where did people disagree most about sugar dating?” (2026-12-11). https://www.bocasura.com/research/sugar-dating-attitudes-within-regions/ Based on Norbert Meskó, Marta Kowal, András Láng et al. (2024), Exploring Attitudes Toward “Sugar Relationships” Across 87 Countries: A Global Perspective on Exchanges of Resources for Sex and Companionship. https://doi.org/10.1007/s10508-023-02724-1 Table 5 · standard deviations. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Sub-Saharan Africa",
+      "series": "Younger partner",
+      "value": 11,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Sub-Saharan Africa",
+      "series": "Older partner",
+      "value": 11.2,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Latin America & Caribbean",
+      "series": "Younger partner",
+      "value": 9.18,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Latin America & Caribbean",
+      "series": "Older partner",
+      "value": 9.27,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Northern America",
+      "series": "Younger partner",
+      "value": 9.3,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Northern America",
+      "series": "Older partner",
+      "value": 9.01,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "South-Eastern Asia",
+      "series": "Younger partner",
+      "value": 9.36,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "South-Eastern Asia",
+      "series": "Older partner",
+      "value": 8.84,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Southern Asia",
+      "series": "Younger partner",
+      "value": 9.09,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Southern Asia",
+      "series": "Older partner",
+      "value": 9.1,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Western Asia",
+      "series": "Younger partner",
+      "value": 8.87,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Western Asia",
+      "series": "Older partner",
+      "value": 9,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Australia & New Zealand",
+      "series": "Younger partner",
+      "value": 8.97,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Wider spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Australia & New Zealand",
+      "series": "Older partner",
+      "value": 8.86,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Eastern Europe",
+      "series": "Younger partner",
+      "value": 8.79,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Eastern Europe",
+      "series": "Older partner",
+      "value": 8.56,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Central Asia",
+      "series": "Younger partner",
+      "value": 8.31,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Central Asia",
+      "series": "Older partner",
+      "value": 8.49,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Northern Africa",
+      "series": "Younger partner",
+      "value": 7.6,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Northern Africa",
+      "series": "Older partner",
+      "value": 8.97,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Southern Europe",
+      "series": "Younger partner",
+      "value": 8.19,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Southern Europe",
+      "series": "Older partner",
+      "value": 8.25,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Northern Europe",
+      "series": "Younger partner",
+      "value": 8.43,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Northern Europe",
+      "series": "Older partner",
+      "value": 7.84,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Western Europe",
+      "series": "Younger partner",
+      "value": 7.88,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Western Europe",
+      "series": "Older partner",
+      "value": 7.82,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Eastern Asia",
+      "series": "Younger partner",
+      "value": 7.14,
+      "unit": "score",
+      "sample_n": null
+    },
+    {
+      "view": "Narrower spread",
+      "measure": "Standard deviation of willingness scores in points by role",
+      "group": "Eastern Asia",
+      "series": "Older partner",
+      "value": 7.28,
+      "unit": "score",
+      "sample_n": null
+    }
+  ]
+}

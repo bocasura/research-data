@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite Bocasura Research and retain the original source credit and terms specified in each dataset."
+title: "Bocasura Research data (private preview)"
+authors:
+  - name: "Bocasura Research"
+version: "2026-12-11-preview"
+url: "https://www.bocasura.com/"

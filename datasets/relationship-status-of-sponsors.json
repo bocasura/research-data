@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "relationship-status-of-sponsors",
+  "title": "How many sugar daddies were single?",
+  "chart_url": "https://www.bocasura.com/research/relationship-status-of-sponsors/",
+  "period": "2019",
+  "places": [
+    "Sweden"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Demographics"
+  ],
+  "audience": [
+    "Sugar daddies"
+  ],
+  "sample": "37 male sponsors",
+  "method": "Researchers recruited volunteers on Sugardaters.se in August and October 2019. The sponsor group comprised 37 men. The separate group of 46 recipients included people under 18. Comparisons describe this small sample and cannot estimate national rates.",
+  "notes": "Partnered in the third group refers to a civil partnership.",
+  "source": {
+    "credit": "Lena Gunnarsson and Sofia Strid (© the authors, 2021)",
+    "work": "Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations",
+    "url": "https://doi.org/10.1093/socpro/spab063",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Table 1 · civil status"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “How many sugar daddies were single?” (2026-12-11). https://www.bocasura.com/research/relationship-status-of-sponsors/ Based on Lena Gunnarsson and Sofia Strid (© the authors, 2021), Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations. https://doi.org/10.1093/socpro/spab063 Table 1 · civil status. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Percentage",
+      "measure": "Relationship status reported by male sponsors",
+      "group": "Overview",
+      "series": "Single",
+      "value": 53,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Relationship status reported by male sponsors",
+      "group": "Overview",
+      "series": "In a relationship",
+      "value": 19,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Relationship status reported by male sponsors",
+      "group": "Overview",
+      "series": "Married or partnered",
+      "value": 28,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

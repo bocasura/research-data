@@ -1,0 +1,5777 @@
+{
+  "schema_version": 1,
+  "status": "private_preview",
+  "snapshot": "2026-12-11",
+  "publisher": "Bocasura Research",
+  "proposed_compilation_licence": "https://creativecommons.org/licenses/by/4.0/",
+  "rights": "Preview only. Source terms apply separately. See LICENSE.md.",
+  "instructions": "Use only charts with availability included. Resolve csv and json relative to this file. Read sample, notes and method before analysis. Return citation and describe your changes. Never infer missing figures.",
+  "chart_count": 250,
+  "dataset_count": 38,
+  "observation_count": 302,
+  "bulk_csv": "observations.csv",
+  "sources": {
+    "a18b1dc30587": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/YouGov_-_Sex_work_part_2.pdf",
+    "7f862b5cff9d": "https://yougov.com/en-us/articles/54755-americans-are-increasingly-concerned-about-ai-exacerbating-mental-health-problems",
+    "47c07fe8a747": "https://d3nkl3psvxxpe9.cloudfront.net/documents/AI_Usage_poll_results.pdf",
+    "02eb84aacad1": "https://www.pewresearch.org/short-reads/2024/08/15/a-growing-share-of-us-husbands-and-wives-are-roughly-the-same-age/",
+    "662bbe922864": "https://yougov.com/en-us/daily-results/20170428-26ea0-2",
+    "ac2ebbf55d68": "https://yougov.com/en-us/daily-results/20170428-26ea0-1",
+    "6e95ab7fcb88": "https://doi.org/10.1080/00224499.2024.2389211",
+    "ad0722f21807": "https://assets-eu.researchsquare.com/files/rs-3171711/v1/2ff3e440-a276-4286-b325-edf913b5a451.pdf?c=1690306862",
+    "107cd7f9a82a": "https://pubmed.ncbi.nlm.nih.gov/42127386/",
+    "10c5bc9db16f": "https://ifstudies.org/ifs-admin/resources/briefs/ifsbrief-ai-relationships-november2024.pdf",
+    "a383692babb7": "https://sugarbook.com/blog/global-sugar-dating-market-analysis-sugarbook-year-in-review-2025/",
+    "97b9293a94be": "https://dallas.culturemap.com/news/city-life/04-14-13-sugar-daddy-surplus-dallas-leads-texas-in-old-creeps",
+    "418d75a4425c": "https://www.meupatrocinio.com/press-room-dados/",
+    "01cb5a04b5ab": "https://journals.sagepub.com/doi/pdf/10.1177/0731121419875115",
+    "7774f7797304": "https://www.pewresearch.org/wp-content/uploads/sites/20/2023/04/Breadwinner-wives-full-report-FINAL.pdf",
+    "58058cc34739": "https://docs.cdn.yougov.com/vgdug8pu8x/toplines_Cheating.pdf",
+    "80d971299396": "https://bumbcdn.com/i/big/documents/bumble/2026_bumble_dsa_transparency_report.pdf",
+    "b3a4c66d836b": "https://www.reddit.com/r/sugarlifestyleforum/comments/xbylr8",
+    "29b123914385": "https://www.reddit.com/r/sugarlifestyleforum/comments/xadb9z/allowance_master_thread_survey_results_averages/",
+    "0f314acd734c": "https://www.standardabroad.com/journal/sugar-baby-allowance-data-from-2022",
+    "87fa742d96e6": "https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/",
+    "e04beeee7560": "https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf",
+    "6c235100084e": "https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Online-Dating_TOPLINE.pdf",
+    "145bad753e31": "https://compass.onlinelibrary.wiley.com/doi/10.1111/spc3.70180",
+    "b6bf914b6254": "https://doi.org/10.1080/00224499.2023.2284349",
+    "53a7a1e66772": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/YouGov_Relationships_big_survey.pdf",
+    "983d920c4715": "https://yougov.com/en-gb/articles/55371-section-4-cheating-in-relationships",
+    "4b81e02cff5f": "https://www.pewresearch.org/internet/2020/05/08/dating-and-relationships-in-the-digital-age/",
+    "8c326f0cf121": "https://www.pewresearch.org/internet/wp-content/uploads/sites/9/2020/05/PI_2020.05.08_dating-digital-age_REPORT.pdf",
+    "37a0a22e8741": "https://www.pewresearch.org/internet/wp-content/uploads/sites/9/2020/05/PI_2020.05.08_dating-digital-age_topline.pdf",
+    "1197fa670770": "https://papakatsu-appmikke.jp/papakatsu-enquete-report/",
+    "e83af357b0e6": "https://ssrs.com/wp-content/uploads/SSRS-The-Public-and-Online-Dating-2026-Topline.pdf",
+    "a05de58c2732": "https://leshaw.com/inside-the-world-of-sugar-dating/",
+    "a32e135d54f2": "https://pubmed.ncbi.nlm.nih.gov/38127788/",
+    "48c22d9ec875": "https://www.ic3.gov/annualreport/reports/2025_IC3Report.pdf",
+    "7015c5780206": "https://www.vive.dk/media/pure/ov9keyxn/5463127",
+    "4950402946f9": "https://link.springer.com/article/10.1007/s12144-025-08634-w",
+    "8334c04e75cd": "https://yougov.com/en-gb/articles/55367-the-yougov-big-survey-on-relationships",
+    "a46ed785d7cd": "https://www.rentacyberfriend.com/faq/",
+    "d3ff077bbdc9": "https://www.dst.dk/Site/Dst/Udgivelser/nyt/GetPdf.aspx?cid=56704",
+    "fd6eb70dd02a": "https://www.pewresearch.org/social-trends/2020/08/20/personal-experiences-and-attitudes-of-daters/",
+    "5e4c73c1b068": "https://www.pewresearch.org/internet/2023/02/02/the-experiences-of-u-s-online-daters/",
+    "e1db463c4cd8": "https://yougov.com/en-us/daily-results/20200227-14408-2",
+    "671541e5b317": "https://www.sociologicalscience.com/download/vol-6/april/supplemental_materials/SocSci_v6_219to234_supp.pdf#page=3",
+    "8a2c3e87de1d": "https://www.pewresearch.org/wp-content/uploads/sites/20/2020/08/PSDT_08.20.20_dating-relationships.topline.pdf",
+    "f80997d4fdee": "https://academic.oup.com/socpro/article/70/4/1044/6415425",
+    "fddc2a974b4d": "https://yougov.com/en-us/daily-results/20251016-dca7d-1",
+    "1c6837bc6abd": "https://yougov.com/en-us/daily-results/20251016-dca7d-2",
+    "7a71a0439593": "https://yougov.com/en-us/daily-results/20251016-dca7d-3",
+    "10488c33dd5d": "https://www.academia.edu/100425743/Varieties_of_Sugar_Dating_in_Sweden_Content_Compensation_Motivations",
+    "152557c21ed0": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10844470/",
+    "779f202d781b": "https://yougov.com/en-gb/daily-results/20240619-5c8e7-3",
+    "3724e7c9b290": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed",
+    "318aed5cc3b0": "https://yougov.com/en-us/articles/19659-40-men-think-men-should-always-pay-bill-first-date",
+    "5d2e09d4768b": "https://link.springer.com/article/10.1007/s10508-023-02724-1",
+    "7a64787d0784": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/deleted_Copy_of_Results_for_Sugar_Babies__06.13.2017.pdf",
+    "5de1853bede7": "https://yougov.com/en-us/daily-results/20180710-0f054-2",
+    "e8656ab79ccb": "https://www.researchgate.net/publication/376731368_I_Was_Worshiped_and_in_Control_Sugar_Arrangements_Involving_Transactional_Sex_from_the_Perspective_of_Both_Sugar_Babies_and_Sugar_Benefactors",
+    "665622b83c71": "https://yougov.com/en-us/daily-results/20190514-36096-3",
+    "09454e4a919b": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000025/mtch-20251231.htm",
+    "d529982dd692": "https://arxiv.org/pdf/1607.03320",
+    "e3c6c0eba3d7": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/YouGov_-_Sex_work_part_1.pdf",
+    "44549a5dcbde": "https://doi.org/10.1080/00224499.2024.2369662",
+    "6eb3087690f9": "https://press.mysugardaddy.eu/es/sobre-nosotros/",
+    "1ee9dd97d49c": "https://support.phrendly.com/hc/en-us/articles/217834368-Interacting-live-Phone-and-video-calls",
+    "71b82ad17818": "https://www.bitkom.org/print/pdf/node/14687",
+    "64e6b471eac0": "https://find-and-update.company-information.service.gov.uk/company/10354575/filing-history?category=accounts",
+    "5ef7e8396213": "https://find-and-update.company-information.service.gov.uk/company/10354575/filing-history/MzU0NTkyNjUxNGFkaXF6a2N4/document#page=5",
+    "8a35a384272d": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/deleted_Copy_of_Results_for_Sugar_Babies__06.13.2017.pdf#page=1",
+    "e624f0b67440": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/YouGov_-_Sex_work_part_2.pdf#page=1",
+    "a1772dfabe2f": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/YouGov_-_Sex_work_part_1.pdf#page=3",
+    "28f94e984fda": "https://yougov.com/en-gb/daily-results/20240508-b80cc-3",
+    "9c41a8b188bb": "https://support.phrendly.com/hc/en-us/articles/218323127-Money-money-money-Getting-paid",
+    "ced0e264f97b": "https://support.phrendly.com/hc/en-us/articles/360025475492-How-to-get-the-most-out-of-Chat",
+    "feb14ea9bfde": "https://cdn.vuosiamaailmalla.fi/blog/wp-content/uploads/2013/kanadan_sugar_daddyt.pdf#page=1",
+    "8496a7725eda": "https://link.springer.com/content/pdf/10.1007/s12144-025-08634-w.pdf#page=5",
+    "f318ae43f86b": "https://www.meupatrocinio.com/imprensa/diario-do-rio-rio-tem-23-milhoes-de-usuarios-em-site-de-relacionamento-sugar-sao-7-mulheres-para-cada-homem/",
+    "f9f641d4ad03": "https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf#page=39",
+    "d22a5621b007": "https://link.springer.com/article/10.1007/s12119-025-10356-x",
+    "58c8ed055239": "https://www.presseportal-schweiz.ch/pressemeldungen/die-schweiz-beheimatet-rund-20000-sugar-daddies-europa",
+    "0201d1a2138b": "https://ec.europa.eu/eurostat/documents/15216629/15358170/KS-EI-22-001-EN-N.pdf/273c56e9-a255-ebc6-fb8d-33f3bb7ca2cf?t=1669211457873#page=12",
+    "fdbd6da348da": "https://getarranged.io/blog/sugar-dating-data-report-2026",
+    "172b78472627": "https://getarranged.io/blog/first-message-timing-data",
+    "6278c4728b2b": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/online-research/online-nation/2025/online-nations-report-2025.pdf#page=51",
+    "9f367c6a5e72": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/online-research/online-nation/2025/online-nations-report-2025.pdf#page=50",
+    "364ef942cb47": "https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf",
+    "7107338fb844": "https://doi.org/10.1080/00224499.2021.2007521",
+    "c414c06ab3e1": "https://www.trabe.org.es/wp-content/uploads/2022/05/EstudioDiagnosticoUPV_2021-DEF-MAQUETADO.pdf#page=23"
+  },
+  "charts": [
+    {
+      "slug": "adult-content-viewing-frequency",
+      "title": "How often did adults say they watched pornography?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–16 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "a18b1dc30587"
+      ],
+      "chart_url": "https://www.bocasura.com/research/adult-content-viewing-frequency/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "adult-media-purchases-by-age",
+      "title": "Which formats of adult content had people paid for?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Money",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–16 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "a18b1dc30587"
+      ],
+      "chart_url": "https://www.bocasura.com/research/adult-media-purchases-by-age/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "age-and-ai-emotional-bonds",
+      "title": "Who could imagine a deep emotional bond with a chatbot?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "AI companionship",
+        "Online intimacy",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "1–5 April 2026",
+      "provider": "YouGov",
+      "references": [
+        "7f862b5cff9d",
+        "47c07fe8a747"
+      ],
+      "chart_url": "https://www.bocasura.com/research/age-and-ai-emotional-bonds/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "age-differences-in-remarriage",
+      "title": "Were remarried men more likely to have a younger wife?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Age gaps",
+        "Demographics"
+      ],
+      "audience": [
+        "Partnered adults"
+      ],
+      "period": "2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "02eb84aacad1"
+      ],
+      "chart_url": "https://www.bocasura.com/research/age-differences-in-remarriage/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "age-gap-double-standard",
+      "title": "Does it matter which partner is older?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Demographics",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "28 April 2017",
+      "provider": "YouGov",
+      "references": [
+        "662bbe922864",
+        "ac2ebbf55d68"
+      ],
+      "chart_url": "https://www.bocasura.com/research/age-gap-double-standard/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "age-of-webcam-survey-respondents",
+      "title": "How old were the webcam clients who answered the survey?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Demographics"
+      ],
+      "audience": [
+        "Webcam viewers"
+      ],
+      "period": "2020",
+      "provider": "Kaufman et al.",
+      "references": [
+        "6e95ab7fcb88"
+      ],
+      "chart_url": "https://www.bocasura.com/research/age-of-webcam-survey-respondents/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "agreements-in-sugar-dating",
+      "title": "How often did students agree on formal terms?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2019–2020",
+      "provider": "Patel et al.",
+      "references": [
+        "ad0722f21807",
+        "107cd7f9a82a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/agreements-in-sugar-dating/",
+      "availability": "included",
+      "json": "datasets/agreements-in-sugar-dating.json",
+      "csv": "datasets/agreements-in-sugar-dating.csv",
+      "observations": 2,
+      "source_key": "students"
+    },
+    {
+      "slug": "ai-for-company-or-advice",
+      "title": "Did people turn to AI for company or personal advice?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "AI companionship",
+        "Online intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "1–5 April 2026",
+      "provider": "YouGov",
+      "references": [
+        "7f862b5cff9d",
+        "47c07fe8a747"
+      ],
+      "chart_url": "https://www.bocasura.com/research/ai-for-company-or-advice/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "ai-replacing-human-romance",
+      "title": "Could AI take the place of human romance?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "AI companionship",
+        "Online intimacy",
+        "Public opinion"
+      ],
+      "audience": [
+        "Young adults"
+      ],
+      "period": "20 May–7 June 2024",
+      "provider": "Institute for Family Studies and YouGov",
+      "references": [
+        "10c5bc9db16f"
+      ],
+      "chart_url": "https://www.bocasura.com/research/ai-replacing-human-romance/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "allowance-spending-sugarbook",
+      "title": "What did Sugarbook say allowances paid for?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Money",
+        "Allowances"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "2025",
+      "provider": "Sugarbook",
+      "references": [
+        "a383692babb7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/allowance-spending-sugarbook/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "allowances",
+      "title": "Monthly allowances in four US cities",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Allowances",
+        "Money",
+        "Geography",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "April 2013",
+      "provider": "SeekingArrangement",
+      "references": [
+        "97b9293a94be"
+      ],
+      "chart_url": "https://www.bocasura.com/research/allowances/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "allowances-and-gifts-brazil",
+      "title": "How common were allowances, trips and gifts?",
+      "places": [
+        "Brazil"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "2025",
+      "provider": "MeuPatrocínio",
+      "references": [
+        "418d75a4425c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/allowances-and-gifts-brazil/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "arrangements-without-sex-two-studies",
+      "title": "What did two US studies find about arrangements without sex?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2015–2017 and 2019–2020",
+      "provider": "Maren T. Scull",
+      "references": [
+        "01cb5a04b5ab",
+        "ad0722f21807"
+      ],
+      "chart_url": "https://www.bocasura.com/research/arrangements-without-sex-two-studies/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "brazilian-sugar-dating-registrations",
+      "title": "How many Brazilian profiles belonged to each role?",
+      "places": [
+        "Brazil"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies",
+        "Sugar mommies"
+      ],
+      "period": "October 2026",
+      "provider": "MeuPatrocínio",
+      "references": [
+        "418d75a4425c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/brazilian-sugar-dating-registrations/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "breadwinners-over-time",
+      "title": "How has the balance of earnings in marriage changed?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Money",
+        "Marriage"
+      ],
+      "audience": [
+        "Married adults"
+      ],
+      "period": "1972 and 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "7774f7797304"
+      ],
+      "chart_url": "https://www.bocasura.com/research/breadwinners-over-time/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "breakups-and-reconciliation-after-cheating",
+      "title": "What happened after a partner cheated?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Relationship boundaries",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public",
+        "Partnered adults"
+      ],
+      "period": "15–22 September 2022",
+      "provider": "YouGov",
+      "references": [
+        "58058cc34739"
+      ],
+      "chart_url": "https://www.bocasura.com/research/breakups-and-reconciliation-after-cheating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "bumble-eu-illegal-content-reports",
+      "title": "What did people report to Bumble in the EU?",
+      "places": [
+        "Europe"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Dating apps"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "2025",
+      "provider": "Bumble",
+      "references": [
+        "80d971299396"
+      ],
+      "chart_url": "https://www.bocasura.com/research/bumble-eu-illegal-content-reports/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "canadian-allowance-survey",
+      "title": "How similar were reported allowances in four Canadian cities?",
+      "places": [
+        "Canada"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "b3a4c66d836b",
+        "29b123914385",
+        "0f314acd734c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/canadian-allowance-survey/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "casual-dating-and-long-term-intentions",
+      "title": "Did people want casual dates and a long-term partner?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Psychology"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "5–17 July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "87fa742d96e6",
+        "e04beeee7560",
+        "6c235100084e"
+      ],
+      "chart_url": "https://www.bocasura.com/research/casual-dating-and-long-term-intentions/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "chaturbate-spending-and-conversation",
+      "title": "How common were spending and conversation on Chaturbate?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Money"
+      ],
+      "audience": [
+        "Webcam viewers"
+      ],
+      "period": "2025",
+      "provider": "Gesselman et al.",
+      "references": [
+        "145bad753e31",
+        "b6bf914b6254"
+      ],
+      "chart_url": "https://www.bocasura.com/research/chaturbate-spending-and-conversation/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "cheating-ever-acceptable",
+      "title": "Could cheating ever be justified?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Intimacy",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "9–10 July 2026",
+      "provider": "YouGov",
+      "references": [
+        "53a7a1e66772",
+        "983d920c4715"
+      ],
+      "chart_url": "https://www.bocasura.com/research/cheating-ever-acceptable/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "checking-a-partners-phone",
+      "title": "How did views on phone privacy compare with behaviour?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "General public",
+        "Partnered adults"
+      ],
+      "period": "16–28 October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "4b81e02cff5f",
+        "8c326f0cf121",
+        "37a0a22e8741"
+      ],
+      "chart_url": "https://www.bocasura.com/research/checking-a-partners-phone/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "choosing-a-papakatsu-app",
+      "title": "What mattered most when choosing a papakatsu app?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Dating apps",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/choosing-a-papakatsu-app/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "choosing-a-sponsor",
+      "title": "What mattered most when choosing a sponsor?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/choosing-a-sponsor/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "committed-relationships-from-apps",
+      "title": "How often did an online match lead to commitment?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Intimacy"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "2024 and 2026",
+      "provider": "SSRS",
+      "references": [
+        "e83af357b0e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/committed-relationships-from-apps/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "companionship-in-sugar-relationships",
+      "title": "What did both sides value in an arrangement?",
+      "places": [
+        "USA",
+        "Canada"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "September 2021–June 2022",
+      "provider": "LeShaw study summary",
+      "references": [
+        "a05de58c2732",
+        "a32e135d54f2"
+      ],
+      "chart_url": "https://www.bocasura.com/research/companionship-in-sugar-relationships/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "confidence-romance-losses-age",
+      "title": "How did confidence and romance fraud losses vary by age?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Romance fraud",
+        "Privacy and safety",
+        "Demographics"
+      ],
+      "audience": [
+        "Fraud reporters"
+      ],
+      "period": "2025",
+      "provider": "FBI Internet Crime Complaint Center",
+      "references": [
+        "48c22d9ec875"
+      ],
+      "chart_url": "https://www.bocasura.com/research/confidence-romance-losses-age/",
+      "availability": "included",
+      "json": "datasets/confidence-romance-losses-age.json",
+      "csv": "datasets/confidence-romance-losses-age.csv",
+      "observations": 6,
+      "source_key": "ic3"
+    },
+    {
+      "slug": "confiding-flirting-and-cheating",
+      "title": "Where did people draw the line between confiding and cheating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Relationship boundaries",
+        "Public opinion",
+        "Online intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "15–22 September 2022",
+      "provider": "YouGov",
+      "references": [
+        "58058cc34739"
+      ],
+      "chart_url": "https://www.bocasura.com/research/confiding-flirting-and-cheating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "contact-routes-by-orientation",
+      "title": "Did the route of an unsolicited offer vary by sexual orientation?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2019",
+      "provider": "VIVE",
+      "references": [
+        "7015c5780206"
+      ],
+      "chart_url": "https://www.bocasura.com/research/contact-routes-by-orientation/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "countries-in-sugar-dating-research",
+      "title": "Where have researchers studied sugar dating?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2026",
+      "provider": "Stenersen et al.",
+      "references": [
+        "4950402946f9"
+      ],
+      "chart_url": "https://www.bocasura.com/research/countries-in-sugar-dating-research/",
+      "availability": "included",
+      "json": "datasets/countries-in-sugar-dating-research.json",
+      "csv": "datasets/countries-in-sugar-dating-research.csv",
+      "observations": 6,
+      "source_key": "review"
+    },
+    {
+      "slug": "creators-chatbots-and-cheating",
+      "title": "Does chatting with a creator or an AI count as cheating?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Public opinion",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "July 2026",
+      "provider": "YouGov",
+      "references": [
+        "983d920c4715",
+        "8334c04e75cd"
+      ],
+      "chart_url": "https://www.bocasura.com/research/creators-chatbots-and-cheating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "current-and-former-student-sugar-daters",
+      "title": "How many students were still sugar dating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2019–2020",
+      "provider": "Patel et al.",
+      "references": [
+        "ad0722f21807",
+        "107cd7f9a82a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/current-and-former-student-sugar-daters/",
+      "availability": "included",
+      "json": "datasets/current-and-former-student-sugar-daters.json",
+      "csv": "datasets/current-and-former-student-sugar-daters.csv",
+      "observations": 4,
+      "source_key": "students"
+    },
+    {
+      "slug": "cyber-friend-call-cost",
+      "title": "How much does a pay-per-minute conversation cost?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Online companions"
+      ],
+      "period": "December 2026",
+      "provider": "Rent a Cyber Friend",
+      "references": [
+        "a46ed785d7cd"
+      ],
+      "chart_url": "https://www.bocasura.com/research/cyber-friend-call-cost/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "cyber-friend-withdrawal-fee",
+      "title": "How much does a video companion keep after withdrawal fees?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Online companions"
+      ],
+      "period": "December 2026",
+      "provider": "Rent a Cyber Friend",
+      "references": [
+        "a46ed785d7cd"
+      ],
+      "chart_url": "https://www.bocasura.com/research/cyber-friend-withdrawal-fee/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "danish-online-dating-age-growth",
+      "title": "Which age group saw the biggest rise in online dating in Denmark?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Dating apps",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2023 and 2025",
+      "provider": "Statistics Denmark",
+      "references": [
+        "d3ff077bbdc9"
+      ],
+      "chart_url": "https://www.bocasura.com/research/danish-online-dating-age-growth/",
+      "availability": "included",
+      "json": "datasets/danish-online-dating-age-growth.json",
+      "csv": "datasets/danish-online-dating-age-growth.csv",
+      "observations": 10,
+      "source_key": "denmark"
+    },
+    {
+      "slug": "danish-online-dating-gender-gap",
+      "title": "Did the gender gap in online dating narrow in Denmark?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Dating apps",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2023 and 2025",
+      "provider": "Statistics Denmark",
+      "references": [
+        "d3ff077bbdc9"
+      ],
+      "chart_url": "https://www.bocasura.com/research/danish-online-dating-gender-gap/",
+      "availability": "included",
+      "json": "datasets/danish-online-dating-gender-gap.json",
+      "csv": "datasets/danish-online-dating-gender-gap.csv",
+      "observations": 4,
+      "source_key": "denmark"
+    },
+    {
+      "slug": "dating-across-incomes",
+      "title": "Would a partner’s income be a deal-breaker?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Money",
+        "Public opinion",
+        "Psychology"
+      ],
+      "audience": [
+        "Single adults"
+      ],
+      "period": "October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "fd6eb70dd02a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-across-incomes/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-an-onlyfans-subscriber",
+      "title": "Would you date someone who messages a creator?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Public opinion",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "January 2024",
+      "provider": "YouGov",
+      "references": [
+        "a18b1dc30587"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-an-onlyfans-subscriber/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-app-message-volume",
+      "title": "Who felt overwhelmed by dating app messages?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Psychology"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "5–17 July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "5e4c73c1b068",
+        "e04beeee7560",
+        "6c235100084e"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-app-message-volume/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-app-privacy-and-fake-accounts",
+      "title": "How did users rate dating apps on privacy and fake accounts?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Privacy and safety",
+        "Public opinion"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "5–17 July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "5e4c73c1b068",
+        "e04beeee7560",
+        "6c235100084e"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-app-privacy-and-fake-accounts/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-app-use-in-america",
+      "title": "How many Americans use dating apps?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2024–2026",
+      "provider": "SSRS",
+      "references": [
+        "e83af357b0e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-app-use-in-america/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-apps-across-three-surveys",
+      "title": "Which dating apps gained ground in US surveys?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "2024–2026",
+      "provider": "SSRS",
+      "references": [
+        "e83af357b0e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-apps-across-three-surveys/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-apps-and-relationships",
+      "title": "Did dating apps improve people’s dating lives?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Psychology"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "January 2026",
+      "provider": "SSRS",
+      "references": [
+        "e83af357b0e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-apps-and-relationships/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-apps-secret-contact-ex-cheating",
+      "title": "Was dating app use more often seen as cheating than secret contact with an ex?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Intimacy",
+        "Public opinion",
+        "Dating apps"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "9–10 July 2026",
+      "provider": "YouGov",
+      "references": [
+        "53a7a1e66772",
+        "983d920c4715"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-apps-secret-contact-ex-cheating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-before-meeting",
+      "title": "Would Americans date someone they had spoken to but never seen in person?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "27 February 2020",
+      "provider": "YouGov",
+      "references": [
+        "e1db463c4cd8"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-before-meeting/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-current-and-former-creators",
+      "title": "Would people date someone who used to make adult content?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Public opinion",
+        "Online intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–16 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "a18b1dc30587"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-current-and-former-creators/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-gifts-by-migration-background",
+      "title": "How did gifts on dates vary by migration background?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Money",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2019",
+      "provider": "VIVE",
+      "references": [
+        "7015c5780206"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-gifts-by-migration-background/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-messages-us-cities",
+      "title": "How many messages did men and women send in four US cities?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Messaging",
+        "Geography"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "January 2014",
+      "provider": "Bruch and Newman",
+      "references": [
+        "671541e5b317"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-messages-us-cities/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-site-gender-balance-us-cities",
+      "title": "Which cities had more women than men on a dating site?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Geography",
+        "Demographics"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "January 2014",
+      "provider": "Bruch and Newman",
+      "references": [
+        "671541e5b317"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-site-gender-balance-us-cities/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-someone-who-paid-for-sex",
+      "title": "Would men and women date someone who had paid for sex?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Public opinion",
+        "Intimacy",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–16 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "a18b1dc30587"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-someone-who-paid-for-sex/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-ten-years-older-or-younger",
+      "title": "Who would rule out a ten-year age gap?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Demographics",
+        "Public opinion"
+      ],
+      "audience": [
+        "Single adults"
+      ],
+      "period": "October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "fd6eb70dd02a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-ten-years-older-or-younger/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "dating-viewers-and-subscribers",
+      "title": "Would people date someone who subscribed to adult content?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Public opinion",
+        "Online intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–16 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "a18b1dc30587"
+      ],
+      "chart_url": "https://www.bocasura.com/research/dating-viewers-and-subscribers/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "denmark-dating-apps-household-type",
+      "title": "Who used online dating in Denmark by household type?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Dating apps",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "April–June 2025",
+      "provider": "Statistics Denmark",
+      "references": [
+        "d3ff077bbdc9"
+      ],
+      "chart_url": "https://www.bocasura.com/research/denmark-dating-apps-household-type/",
+      "availability": "included",
+      "json": "datasets/denmark-dating-apps-household-type.json",
+      "csv": "datasets/denmark-dating-apps-household-type.csv",
+      "observations": 4,
+      "source_key": "denmark"
+    },
+    {
+      "slug": "denver-allowance-outlier",
+      "title": "How much could one report change a city average?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "29b123914385"
+      ],
+      "chart_url": "https://www.bocasura.com/research/denver-allowance-outlier/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "distance-debt-and-dating",
+      "title": "Did distance or debt put more people off a relationship?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Money",
+        "Public opinion"
+      ],
+      "audience": [
+        "Single adults"
+      ],
+      "period": "16–28 October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "fd6eb70dd02a",
+        "8a2c3e87de1d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/distance-debt-and-dating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "distracted-by-a-partners-phone",
+      "title": "Who felt a partner’s phone got in the way of conversation?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Relationship boundaries",
+        "Demographics"
+      ],
+      "audience": [
+        "Partnered adults"
+      ],
+      "period": "16–28 October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "4b81e02cff5f",
+        "8c326f0cf121",
+        "37a0a22e8741"
+      ],
+      "chart_url": "https://www.bocasura.com/research/distracted-by-a-partners-phone/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "education-and-spousal-age-gaps",
+      "title": "Were college graduates more likely to have a spouse close in age?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Age gaps",
+        "Demographics"
+      ],
+      "audience": [
+        "Partnered adults"
+      ],
+      "period": "2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "02eb84aacad1"
+      ],
+      "chart_url": "https://www.bocasura.com/research/education-and-spousal-age-gaps/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "education-by-sugar-dating-role",
+      "title": "What education did each group report?",
+      "places": [
+        "Sweden"
+      ],
+      "topics": [
+        "Demographics",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2019",
+      "provider": "Gunnarsson and Strid",
+      "references": [
+        "f80997d4fdee"
+      ],
+      "chart_url": "https://www.bocasura.com/research/education-by-sugar-dating-role/",
+      "availability": "included",
+      "json": "datasets/education-by-sugar-dating-role.json",
+      "csv": "datasets/education-by-sugar-dating-role.csv",
+      "observations": 6,
+      "source_key": "sweden"
+    },
+    {
+      "slug": "emotional-romantic-sexual-bonds-with-ai",
+      "title": "What kind of connection could people imagine with AI?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "AI companionship",
+        "Online intimacy",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "16 October 2025",
+      "provider": "YouGov",
+      "references": [
+        "fddc2a974b4d",
+        "1c6837bc6abd",
+        "7a71a0439593"
+      ],
+      "chart_url": "https://www.bocasura.com/research/emotional-romantic-sexual-bonds-with-ai/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "employment-of-swedish-sugar-daddies",
+      "title": "How many Swedish sponsors worked for themselves?",
+      "places": [
+        "Sweden"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "2019",
+      "provider": "Gunnarsson and Strid",
+      "references": [
+        "f80997d4fdee",
+        "10488c33dd5d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/employment-of-swedish-sugar-daddies/",
+      "availability": "included",
+      "json": "datasets/employment-of-swedish-sugar-daddies.json",
+      "csv": "datasets/employment-of-swedish-sugar-daddies.csv",
+      "observations": 3,
+      "source_key": "sweden"
+    },
+    {
+      "slug": "europe-sugar-dating-regional-similarity",
+      "title": "Which European regions had the most similar attitudes?",
+      "places": [
+        "Europe"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography",
+        "Psychology"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "April–August 2021",
+      "provider": "Archives of Sexual Behavior",
+      "references": [
+        "152557c21ed0"
+      ],
+      "chart_url": "https://www.bocasura.com/research/europe-sugar-dating-regional-similarity/",
+      "availability": "included",
+      "json": "datasets/europe-sugar-dating-regional-similarity.json",
+      "csv": "datasets/europe-sugar-dating-regional-similarity.csv",
+      "observations": 12,
+      "source_key": "attitudes"
+    },
+    {
+      "slug": "exchange-of-company-or-intimacy",
+      "title": "What did people give in return on a date?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Money",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2019",
+      "provider": "VIVE",
+      "references": [
+        "7015c5780206"
+      ],
+      "chart_url": "https://www.bocasura.com/research/exchange-of-company-or-intimacy/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "experience-and-views-on-sugar-dating",
+      "title": "How did views on sugar dating vary with experience?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2019",
+      "provider": "VIVE",
+      "references": [
+        "7015c5780206"
+      ],
+      "chart_url": "https://www.bocasura.com/research/experience-and-views-on-sugar-dating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "falling-in-love-online",
+      "title": "Can you fall in love without meeting in person?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Intimacy",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "19 June 2024",
+      "provider": "YouGov",
+      "references": [
+        "779f202d781b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/falling-in-love-online/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "fields-of-study-on-brazilian-sugar-profiles",
+      "title": "What were Brazilian sugar babies studying?",
+      "places": [
+        "Brazil"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "October 2026",
+      "provider": "MeuPatrocínio",
+      "references": [
+        "418d75a4425c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/fields-of-study-on-brazilian-sugar-profiles/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "financial-worries-and-unsolicited-offers",
+      "title": "Did people worried about money receive more offers?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Money",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2019",
+      "provider": "VIVE",
+      "references": [
+        "7015c5780206"
+      ],
+      "chart_url": "https://www.bocasura.com/research/financial-worries-and-unsolicited-offers/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "finding-out-about-infidelity",
+      "title": "How often did a partner find out about cheating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Relationship boundaries",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "General public",
+        "Partnered adults"
+      ],
+      "period": "15–22 September 2022",
+      "provider": "YouGov",
+      "references": [
+        "58058cc34739"
+      ],
+      "chart_url": "https://www.bocasura.com/research/finding-out-about-infidelity/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "first-contact-romance-scams",
+      "title": "Where did romance scammers first make contact?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Romance fraud"
+      ],
+      "audience": [
+        "Fraud reporters"
+      ],
+      "period": "2022",
+      "provider": "Federal Trade Commission",
+      "references": [
+        "3724e7c9b290"
+      ],
+      "chart_url": "https://www.bocasura.com/research/first-contact-romance-scams/",
+      "availability": "included",
+      "json": "datasets/first-contact-romance-scams.json",
+      "csv": "datasets/first-contact-romance-scams.csv",
+      "observations": 2,
+      "source_key": "ftc"
+    },
+    {
+      "slug": "first-date-bill-expectations",
+      "title": "When does a request to pay offend a date?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Money",
+        "First dates",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "November 2017",
+      "provider": "YouGov",
+      "references": [
+        "318aed5cc3b0"
+      ],
+      "chart_url": "https://www.bocasura.com/research/first-date-bill-expectations/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "first-date-restaurants",
+      "title": "Would a first date be better somewhere casual?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Money",
+        "First dates",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "November 2017",
+      "provider": "YouGov",
+      "references": [
+        "318aed5cc3b0"
+      ],
+      "chart_url": "https://www.bocasura.com/research/first-date-restaurants/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "flirting-harmless-or-cheating",
+      "title": "Did people consider flirting harmless?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Intimacy",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "9–10 July 2026",
+      "provider": "YouGov",
+      "references": [
+        "53a7a1e66772",
+        "983d920c4715"
+      ],
+      "chart_url": "https://www.bocasura.com/research/flirting-harmless-or-cheating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "frequency-of-papakatsu-meetings",
+      "title": "How often did women take part in papakatsu?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/frequency-of-papakatsu-meetings/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "friendship-and-dating-across-occupations",
+      "title": "Where was the widest gap between friendship and dating?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Public opinion",
+        "Online intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–16 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "a18b1dc30587"
+      ],
+      "chart_url": "https://www.bocasura.com/research/friendship-and-dating-across-occupations/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "gender-creator-contact-ai-cheating",
+      "title": "Did men and women see contact with creators or AI as cheating?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Intimacy",
+        "Public opinion",
+        "Online intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "9–10 July 2026",
+      "provider": "YouGov",
+      "references": [
+        "53a7a1e66772",
+        "983d920c4715"
+      ],
+      "chart_url": "https://www.bocasura.com/research/gender-creator-contact-ai-cheating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "geography",
+      "title": "The geography of sugar dating",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Geography",
+        "Sugar dating",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "April–August 2021",
+      "provider": "Archives of Sexual Behavior",
+      "references": [
+        "5d2e09d4768b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/geography/",
+      "availability": "included",
+      "json": "datasets/geography.json",
+      "csv": "datasets/geography.csv",
+      "observations": 28,
+      "source_key": "attitudes"
+    },
+    {
+      "slug": "gifts-on-dates-denmark",
+      "title": "What did people receive on dates in Denmark?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Money",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2019",
+      "provider": "VIVE",
+      "references": [
+        "7015c5780206"
+      ],
+      "chart_url": "https://www.bocasura.com/research/gifts-on-dates-denmark/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "household-income-by-earner",
+      "title": "How did household income vary with who earned it?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Money",
+        "Marriage"
+      ],
+      "audience": [
+        "Married adults"
+      ],
+      "period": "2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "7774f7797304"
+      ],
+      "chart_url": "https://www.bocasura.com/research/household-income-by-earner/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "how-students-used-sugar-money",
+      "title": "What did students spend the money on?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2019–2020",
+      "provider": "Patel et al.",
+      "references": [
+        "ad0722f21807",
+        "107cd7f9a82a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/how-students-used-sugar-money/",
+      "availability": "included",
+      "json": "datasets/how-students-used-sugar-money.json",
+      "csv": "datasets/how-students-used-sugar-money.csv",
+      "observations": 6,
+      "source_key": "students"
+    },
+    {
+      "slug": "infidelity-by-each-partner",
+      "title": "Who reported cheating, and who said a partner had cheated?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Relationship boundaries",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public",
+        "Partnered adults"
+      ],
+      "period": "15–22 September 2022",
+      "provider": "YouGov",
+      "references": [
+        "58058cc34739"
+      ],
+      "chart_url": "https://www.bocasura.com/research/infidelity-by-each-partner/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "interest-in-sugaring-and-opposition-to-a-ban",
+      "title": "Did opposition to a ban outweigh personal interest?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–13 June 2017",
+      "provider": "YouGov",
+      "references": [
+        "7a64787d0784"
+      ],
+      "chart_url": "https://www.bocasura.com/research/interest-in-sugaring-and-opposition-to-a-ban/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "journal-articles-and-theses",
+      "title": "How much of the evidence appeared in peer-reviewed journals?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2026",
+      "provider": "Stenersen et al.",
+      "references": [
+        "4950402946f9"
+      ],
+      "chart_url": "https://www.bocasura.com/research/journal-articles-and-theses/",
+      "availability": "included",
+      "json": "datasets/journal-articles-and-theses.json",
+      "csv": "datasets/journal-articles-and-theses.csv",
+      "observations": 2,
+      "source_key": "review"
+    },
+    {
+      "slug": "largest-acceptable-age-gap",
+      "title": "What age gap did Americans find acceptable?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Age gaps",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "10 July 2018",
+      "provider": "YouGov",
+      "references": [
+        "5de1853bede7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/largest-acceptable-age-gap/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "last-use-of-dating-apps",
+      "title": "How recently had former users tried online dating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "January 2026",
+      "provider": "SSRS",
+      "references": [
+        "e83af357b0e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/last-use-of-dating-apps/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "lasting-sugar-relationships",
+      "title": "Were arrangements temporary or long term?",
+      "places": [
+        "Sweden"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2019",
+      "provider": "Gunnarsson and Strid",
+      "references": [
+        "f80997d4fdee"
+      ],
+      "chart_url": "https://www.bocasura.com/research/lasting-sugar-relationships/",
+      "availability": "included",
+      "json": "datasets/lasting-sugar-relationships.json",
+      "csv": "datasets/lasting-sugar-relationships.csv",
+      "observations": 4,
+      "source_key": "sweden"
+    },
+    {
+      "slug": "length-of-student-arrangements",
+      "title": "How long did students spend sugar dating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2019–2020",
+      "provider": "Patel et al.",
+      "references": [
+        "ad0722f21807",
+        "107cd7f9a82a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/length-of-student-arrangements/",
+      "availability": "included",
+      "json": "datasets/length-of-student-arrangements.json",
+      "csv": "datasets/length-of-student-arrangements.csv",
+      "observations": 3,
+      "source_key": "students"
+    },
+    {
+      "slug": "lifetime-sugar-arrangements",
+      "title": "How many arrangements did participants report over their lifetime?",
+      "places": [
+        "USA",
+        "Canada"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies",
+        "Sugar mommies"
+      ],
+      "period": "September 2021–June 2022",
+      "provider": "Metcalfe et al.",
+      "references": [
+        "e8656ab79ccb",
+        "a32e135d54f2",
+        "a05de58c2732"
+      ],
+      "chart_url": "https://www.bocasura.com/research/lifetime-sugar-arrangements/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "long-distance-relationship-experience",
+      "title": "How many Americans had been in a long-distance relationship?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "14 May 2019",
+      "provider": "YouGov",
+      "references": [
+        "665622b83c71"
+      ],
+      "chart_url": "https://www.bocasura.com/research/long-distance-relationship-experience/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "looking-up-an-ex-online",
+      "title": "Who checked up on an ex on social media?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Privacy and safety",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "16–28 October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "4b81e02cff5f",
+        "8c326f0cf121",
+        "37a0a22e8741"
+      ],
+      "chart_url": "https://www.bocasura.com/research/looking-up-an-ex-online/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "male-sponsor-relationship-status",
+      "title": "How many sugar daddies were married on Sugarbook?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "2025",
+      "provider": "Sugarbook",
+      "references": [
+        "a383692babb7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/male-sponsor-relationship-status/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "marriage-age-gap-over-time",
+      "title": "How has the age gap between spouses changed?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Age gaps",
+        "Demographics"
+      ],
+      "audience": [
+        "Partnered adults"
+      ],
+      "period": "1880, 2000, 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "02eb84aacad1"
+      ],
+      "chart_url": "https://www.bocasura.com/research/marriage-age-gap-over-time/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "match-group-brand-revenue",
+      "title": "Did the biggest dating brand grow the fastest?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Dating apps",
+        "Money"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "2024–2025",
+      "provider": "Match Group",
+      "references": [
+        "09454e4a919b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/match-group-brand-revenue/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "match-group-monthly-payers",
+      "title": "How much of Match Group’s paying audience used Tinder?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Dating apps",
+        "Money"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "2025",
+      "provider": "Match Group",
+      "references": [
+        "09454e4a919b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/match-group-monthly-payers/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "meeting-a-sponsor-online",
+      "title": "How many women met a sponsor online?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "2015–2017",
+      "provider": "Maren T. Scull",
+      "references": [
+        "01cb5a04b5ab"
+      ],
+      "chart_url": "https://www.bocasura.com/research/meeting-a-sponsor-online/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "meeting-a-sugar-partner-in-north-america",
+      "title": "How often did introductions happen outside matching services?",
+      "places": [
+        "USA",
+        "Canada"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies",
+        "Sugar mommies"
+      ],
+      "period": "September 2021–June 2022",
+      "provider": "Metcalfe et al.",
+      "references": [
+        "e8656ab79ccb",
+        "a32e135d54f2",
+        "a05de58c2732"
+      ],
+      "chart_url": "https://www.bocasura.com/research/meeting-a-sugar-partner-in-north-america/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "men-first-message-dating-app",
+      "title": "Who sent the first message after a match?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Messaging"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "2013–2015",
+      "provider": "Zhang and Yasseri",
+      "references": [
+        "d529982dd692"
+      ],
+      "chart_url": "https://www.bocasura.com/research/men-first-message-dating-app/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "met-current-partner-on-a-dating-app",
+      "title": "Who met their current partner on a dating app or site?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Demographics"
+      ],
+      "audience": [
+        "Partnered adults"
+      ],
+      "period": "5–17 July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "87fa742d96e6",
+        "e04beeee7560",
+        "6c235100084e"
+      ],
+      "chart_url": "https://www.bocasura.com/research/met-current-partner-on-a-dating-app/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "modelling-and-sex-work",
+      "title": "When did people classify nude modelling as sex work?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Public opinion",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "10–11 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "e3c6c0eba3d7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/modelling-and-sex-work/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "money-and-gift-cards",
+      "title": "How often did arrangements involve money or gift cards?",
+      "places": [
+        "Sweden"
+      ],
+      "topics": [
+        "Allowances",
+        "Money",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2019",
+      "provider": "Gunnarsson and Strid",
+      "references": [
+        "f80997d4fdee"
+      ],
+      "chart_url": "https://www.bocasura.com/research/money-and-gift-cards/",
+      "availability": "included",
+      "json": "datasets/money-and-gift-cards.json",
+      "csv": "datasets/money-and-gift-cards.csv",
+      "observations": 2,
+      "source_key": "sweden"
+    },
+    {
+      "slug": "monthly-income-expectations",
+      "title": "Did sugar babies earn as much as they hoped?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Allowances",
+        "Money",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/monthly-income-expectations/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "monthly-spending-on-livejasmin",
+      "title": "How much did LiveJasmin users spend each month?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Money"
+      ],
+      "audience": [
+        "Webcam viewers"
+      ],
+      "period": "2024",
+      "provider": "Gesselman et al.",
+      "references": [
+        "44549a5dcbde"
+      ],
+      "chart_url": "https://www.bocasura.com/research/monthly-spending-on-livejasmin/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "mysugardaddy-average-ages",
+      "title": "How old were sugar daddies and sugar babies on MySugardaddy?",
+      "places": [
+        "Europe"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "Undated, accessed 2026",
+      "provider": "MySugardaddy",
+      "references": [
+        "6eb3087690f9"
+      ],
+      "chart_url": "https://www.bocasura.com/research/mysugardaddy-average-ages/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "mysugardaddy-women-members",
+      "title": "What share of MySugardaddy members were women?",
+      "places": [
+        "Europe"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "Undated, accessed 2026",
+      "provider": "MySugardaddy",
+      "references": [
+        "6eb3087690f9"
+      ],
+      "chart_url": "https://www.bocasura.com/research/mysugardaddy-women-members/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "north-american-sugar-dating-ages",
+      "title": "How old were the sponsors and recipients surveyed?",
+      "places": [
+        "USA",
+        "Canada"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies",
+        "Sugar mommies"
+      ],
+      "period": "September 2021–June 2022",
+      "provider": "Metcalfe et al.",
+      "references": [
+        "e8656ab79ccb",
+        "a32e135d54f2",
+        "a05de58c2732"
+      ],
+      "chart_url": "https://www.bocasura.com/research/north-american-sugar-dating-ages/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "older-adults-confidence-romance-complaints",
+      "title": "How many confidence and romance fraud complaints came from people aged 60 or older?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Romance fraud"
+      ],
+      "audience": [
+        "Fraud reporters"
+      ],
+      "period": "2023–2025",
+      "provider": "FBI Internet Crime Complaint Center",
+      "references": [
+        "48c22d9ec875"
+      ],
+      "chart_url": "https://www.bocasura.com/research/older-adults-confidence-romance-complaints/",
+      "availability": "included",
+      "json": "datasets/older-adults-confidence-romance-complaints.json",
+      "csv": "datasets/older-adults-confidence-romance-complaints.csv",
+      "observations": 3,
+      "source_key": "ic3"
+    },
+    {
+      "slug": "online-companionship",
+      "title": "The economics of online companionship",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Intimacy"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "December 2026",
+      "provider": "Phrendly",
+      "references": [
+        "1ee9dd97d49c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/online-companionship/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "online-dating-by-age-and-orientation",
+      "title": "Who had tried online dating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "5–17 July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "87fa742d96e6",
+        "e04beeee7560",
+        "6c235100084e"
+      ],
+      "chart_url": "https://www.bocasura.com/research/online-dating-by-age-and-orientation/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "online-dating-devices-germany",
+      "title": "Which devices did online daters use in Germany?",
+      "places": [
+        "Germany"
+      ],
+      "topics": [
+        "Dating apps",
+        "Demographics"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "January 2022",
+      "provider": "Bitkom",
+      "references": [
+        "71b82ad17818"
+      ],
+      "chart_url": "https://www.bocasura.com/research/online-dating-devices-germany/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "onlyfans-fans-per-creator",
+      "title": "How many fan accounts were there per creator on OnlyFans?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Creators",
+        "Subscribers"
+      ],
+      "period": "2024–2025",
+      "provider": "Fenix International",
+      "references": [
+        "64e6b471eac0",
+        "5ef7e8396213"
+      ],
+      "chart_url": "https://www.bocasura.com/research/onlyfans-fans-per-creator/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "onlyfans-growth-by-account-type",
+      "title": "Which grew faster on OnlyFans, fan or creator accounts?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Creators",
+        "Subscribers"
+      ],
+      "period": "2024–2025",
+      "provider": "Fenix International",
+      "references": [
+        "64e6b471eac0",
+        "5ef7e8396213"
+      ],
+      "chart_url": "https://www.bocasura.com/research/onlyfans-growth-by-account-type/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "onlyfans-payments-and-account-growth",
+      "title": "Did spending on OnlyFans keep pace with fan account growth?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Creators",
+        "Subscribers"
+      ],
+      "period": "2024–2025",
+      "provider": "Fenix International",
+      "references": [
+        "64e6b471eac0",
+        "5ef7e8396213"
+      ],
+      "chart_url": "https://www.bocasura.com/research/onlyfans-payments-and-account-growth/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "onlyfans-payments-revenue-and-profit",
+      "title": "How much did fans spend on OnlyFans and what did its operator earn?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Creators",
+        "Subscribers"
+      ],
+      "period": "2024–2025",
+      "provider": "Fenix International",
+      "references": [
+        "64e6b471eac0",
+        "5ef7e8396213"
+      ],
+      "chart_url": "https://www.bocasura.com/research/onlyfans-payments-revenue-and-profit/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "onlyfans-pre-tax-margin",
+      "title": "What share of OnlyFans group revenue became profit before tax?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Creators",
+        "Subscribers"
+      ],
+      "period": "2024–2025",
+      "provider": "Fenix International",
+      "references": [
+        "64e6b471eac0",
+        "5ef7e8396213"
+      ],
+      "chart_url": "https://www.bocasura.com/research/onlyfans-pre-tax-margin/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "open-relationship-experience",
+      "title": "How many Americans had been in an open relationship?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Relationship boundaries",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "15–22 September 2022",
+      "provider": "YouGov",
+      "references": [
+        "58058cc34739"
+      ],
+      "chart_url": "https://www.bocasura.com/research/open-relationship-experience/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "openness",
+      "title": "Who would try sugar dating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–13 June 2017",
+      "provider": "YouGov",
+      "references": [
+        "8a35a384272d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/openness/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "openness-to-an-ai-partner",
+      "title": "Who was open to an AI romantic partner?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "AI companionship",
+        "Demographics",
+        "Online intimacy"
+      ],
+      "audience": [
+        "Young adults"
+      ],
+      "period": "20 May–7 June 2024",
+      "provider": "Institute for Family Studies and YouGov",
+      "references": [
+        "10c5bc9db16f"
+      ],
+      "chart_url": "https://www.bocasura.com/research/openness-to-an-ai-partner/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "openness-to-non-monogamy",
+      "title": "Who would consider a non-monogamous relationship?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Relationship boundaries",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "15–22 September 2022",
+      "provider": "YouGov",
+      "references": [
+        "58058cc34739"
+      ],
+      "chart_url": "https://www.bocasura.com/research/openness-to-non-monogamy/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "opinions-on-selling-sexual-services",
+      "title": "How did the setting affect attitudes to selling sexual services?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Public opinion",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "10–11 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "e3c6c0eba3d7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/opinions-on-selling-sexual-services/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "opinions-paying-accepting-payment",
+      "title": "Did people judge paying for sex differently from accepting payment?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Public opinion",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "10–11 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "e3c6c0eba3d7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/opinions-paying-accepting-payment/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "paid-dating-and-meeting-a-partner",
+      "title": "Were paying users more likely to meet a partner online?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Money"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "87fa742d96e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/paid-dating-and-meeting-a-partner/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "papakatsu-app-problem-rate",
+      "title": "How many women experienced problems through the apps?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Privacy and safety",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/papakatsu-app-problem-rate/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "papakatsu-app-satisfaction",
+      "title": "How satisfied were women with papakatsu apps?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Dating apps",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/papakatsu-app-satisfaction/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "papakatsu-apps-in-japan",
+      "title": "Which apps did women use for papakatsu?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/papakatsu-apps-in-japan/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "papakatsu-apps-used-together",
+      "title": "How many papakatsu apps did women use at once?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/papakatsu-apps-used-together/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "papakatsu-meeting-activities",
+      "title": "What did a typical papakatsu meeting involve?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/papakatsu-meeting-activities/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "papakatsu-problems-and-satisfaction",
+      "title": "Could women report problems and still be satisfied?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Privacy and safety",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/papakatsu-problems-and-satisfaction/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "papakatsu-survey-age-groups",
+      "title": "Who answered the Japanese papakatsu survey?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/papakatsu-survey-age-groups/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "participation",
+      "title": "Who was sugar dating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics",
+        "Geography"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–13 June 2017",
+      "provider": "YouGov",
+      "references": [
+        "8a35a384272d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/participation/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "password-sharing-in-relationships",
+      "title": "Which passwords did couples share?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Partnered adults"
+      ],
+      "period": "16–28 October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "4b81e02cff5f",
+        "8c326f0cf121",
+        "37a0a22e8741"
+      ],
+      "chart_url": "https://www.bocasura.com/research/password-sharing-in-relationships/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "paying-on-a-first-date",
+      "title": "Who should pay on a first date?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Money",
+        "First dates",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "November 2017",
+      "provider": "YouGov",
+      "references": [
+        "318aed5cc3b0"
+      ],
+      "chart_url": "https://www.bocasura.com/research/paying-on-a-first-date/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "paying-users-online-dating-experience",
+      "title": "Did paying users enjoy online dating more?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Money"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "5–17 July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "5e4c73c1b068",
+        "e04beeee7560",
+        "6c235100084e"
+      ],
+      "chart_url": "https://www.bocasura.com/research/paying-users-online-dating-experience/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "payments",
+      "title": "Who paid for adult content?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Money"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–16 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "e624f0b67440"
+      ],
+      "chart_url": "https://www.bocasura.com/research/payments/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "perceived-earning-preferences",
+      "title": "Who do Americans think wants to earn more?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Money",
+        "Marriage",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "18–24 January 2023",
+      "provider": "Pew Research Center",
+      "references": [
+        "7774f7797304"
+      ],
+      "chart_url": "https://www.bocasura.com/research/perceived-earning-preferences/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "perceived-safety-of-meeting-matches",
+      "title": "How safe did meeting an online match seem to Americans?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Privacy and safety",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2024 and 2026",
+      "provider": "SSRS",
+      "references": [
+        "e83af357b0e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/perceived-safety-of-meeting-matches/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "perceptions",
+      "title": "Is sugaring sex work?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Public opinion",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "10–11 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "a1772dfabe2f"
+      ],
+      "chart_url": "https://www.bocasura.com/research/perceptions/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "phone-call-before-a-date",
+      "title": "Would people want a call before a first date?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Dating apps",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "8 May 2024",
+      "provider": "YouGov",
+      "references": [
+        "28f94e984fda"
+      ],
+      "chart_url": "https://www.bocasura.com/research/phone-call-before-a-date/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "phrendly-call-earnings-by-rate",
+      "title": "How does the call rate affect the share a companion earns?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Online companions"
+      ],
+      "period": "December 2026",
+      "provider": "Phrendly",
+      "references": [
+        "9c41a8b188bb",
+        "1ee9dd97d49c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/phrendly-call-earnings-by-rate/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "phrendly-chat-earnings",
+      "title": "What could a series of paid chats earn on Phrendly?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Online companions"
+      ],
+      "period": "December 2026",
+      "provider": "Phrendly",
+      "references": [
+        "9c41a8b188bb",
+        "ced0e264f97b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/phrendly-chat-earnings/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "phrendly-gift-payouts",
+      "title": "How much of a virtual gift reaches the recipient?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Online companions"
+      ],
+      "period": "December 2026",
+      "provider": "Phrendly",
+      "references": [
+        "9c41a8b188bb"
+      ],
+      "chart_url": "https://www.bocasura.com/research/phrendly-gift-payouts/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "physical-or-emotional-affair",
+      "title": "Which felt worse, a physical affair or an emotional one?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Intimacy",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "9–10 July 2026",
+      "provider": "YouGov",
+      "references": [
+        "53a7a1e66772",
+        "983d920c4715"
+      ],
+      "chart_url": "https://www.bocasura.com/research/physical-or-emotional-affair/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "posting-about-relationships",
+      "title": "Who shared their love life online and who saw others’ posts?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Relationship boundaries"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "16–28 October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "4b81e02cff5f",
+        "8c326f0cf121",
+        "37a0a22e8741"
+      ],
+      "chart_url": "https://www.bocasura.com/research/posting-about-relationships/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "preferred-dates-in-brazil",
+      "title": "Which experiences appealed to Brazilian sugar daters?",
+      "places": [
+        "Brazil"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "October 2026",
+      "provider": "MeuPatrocínio",
+      "references": [
+        "418d75a4425c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/preferred-dates-in-brazil/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "premium-text-payout-minimum",
+      "title": "How many paid messages would reach the withdrawal minimum?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Online companions"
+      ],
+      "period": "December 2026",
+      "provider": "Rent a Cyber Friend",
+      "references": [
+        "a46ed785d7cd"
+      ],
+      "chart_url": "https://www.bocasura.com/research/premium-text-payout-minimum/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "problems-on-papakatsu-apps",
+      "title": "What went wrong on papakatsu apps?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Sugar dating",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/problems-on-papakatsu-apps/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "profession-and-age",
+      "title": "Sugar dating by profession and age",
+      "places": [
+        "Canada",
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar daddies",
+        "General public"
+      ],
+      "period": "2013 and 2017",
+      "provider": "SeekingArrangement and YouGov",
+      "references": [
+        "feb14ea9bfde",
+        "8a35a384272d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/profession-and-age/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "public-opinion-on-banning-sugaring",
+      "title": "Should sugar dating be outlawed?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Public opinion",
+        "Sugar dating"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "June 2017",
+      "provider": "YouGov",
+      "references": [
+        "7a64787d0784"
+      ],
+      "chart_url": "https://www.bocasura.com/research/public-opinion-on-banning-sugaring/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "publication-years-sugar-dating-research",
+      "title": "When did research on sugar dating appear?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2026",
+      "provider": "Stenersen et al.",
+      "references": [
+        "4950402946f9",
+        "8496a7725eda"
+      ],
+      "chart_url": "https://www.bocasura.com/research/publication-years-sugar-dating-research/",
+      "availability": "included",
+      "json": "datasets/publication-years-sugar-dating-research.json",
+      "csv": "datasets/publication-years-sugar-dating-research.csv",
+      "observations": 9,
+      "source_key": "review"
+    },
+    {
+      "slug": "reconciliation-after-cheating-age",
+      "title": "Who thought getting back together after cheating could be reasonable?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Intimacy",
+        "Public opinion",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "9–10 July 2026",
+      "provider": "YouGov",
+      "references": [
+        "53a7a1e66772",
+        "983d920c4715"
+      ],
+      "chart_url": "https://www.bocasura.com/research/reconciliation-after-cheating-age/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "regular-or-occasional-sponsors",
+      "title": "Did women prefer a regular sponsor?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/regular-or-occasional-sponsors/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "relationship-status-of-sponsors",
+      "title": "How many sugar daddies were single?",
+      "places": [
+        "Sweden"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "2019",
+      "provider": "Gunnarsson and Strid",
+      "references": [
+        "f80997d4fdee"
+      ],
+      "chart_url": "https://www.bocasura.com/research/relationship-status-of-sponsors/",
+      "availability": "included",
+      "json": "datasets/relationship-status-of-sponsors.json",
+      "csv": "datasets/relationship-status-of-sponsors.csv",
+      "observations": 3,
+      "source_key": "sweden"
+    },
+    {
+      "slug": "relative-variation-in-us-allowances",
+      "title": "Where did reported amounts per meeting vary most?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "b3a4c66d836b",
+        "29b123914385",
+        "0f314acd734c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/relative-variation-in-us-allowances/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "reported-romance-scam-losses",
+      "title": "How quickly did reported romance scam losses grow?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Romance fraud"
+      ],
+      "audience": [
+        "Fraud reporters"
+      ],
+      "period": "2019–2022",
+      "provider": "Federal Trade Commission",
+      "references": [
+        "3724e7c9b290"
+      ],
+      "chart_url": "https://www.bocasura.com/research/reported-romance-scam-losses/",
+      "availability": "included",
+      "json": "datasets/reported-romance-scam-losses.json",
+      "csv": "datasets/reported-romance-scam-losses.csv",
+      "observations": 4,
+      "source_key": "ftc"
+    },
+    {
+      "slug": "reported-sponsor-wealth-brazil",
+      "title": "How much personal wealth did Brazilian sponsors report?",
+      "places": [
+        "Brazil"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Money",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar daddies",
+        "Sugar mommies"
+      ],
+      "period": "2025",
+      "provider": "MeuPatrocínio",
+      "references": [
+        "418d75a4425c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/reported-sponsor-wealth-brazil/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "rio-de-janeiro-sugar-dating-profiles",
+      "title": "Where in Rio de Janeiro state were members registered?",
+      "places": [
+        "Brazil"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies",
+        "Sugar mommies"
+      ],
+      "period": "4 November 2026",
+      "provider": "MeuPatrocínio",
+      "references": [
+        "f318ae43f86b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/rio-de-janeiro-sugar-dating-profiles/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "romance-scam-losses-by-payment",
+      "title": "Which payment methods saw the biggest romance scam losses?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Money"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2022",
+      "provider": "Federal Trade Commission",
+      "references": [
+        "3724e7c9b290"
+      ],
+      "chart_url": "https://www.bocasura.com/research/romance-scam-losses-by-payment/",
+      "availability": "included",
+      "json": "datasets/romance-scam-losses-by-payment.json",
+      "csv": "datasets/romance-scam-losses-by-payment.csv",
+      "observations": 4,
+      "source_key": "ftc"
+    },
+    {
+      "slug": "romance-scam-payment-size",
+      "title": "Did the average transfer shrink as payment counts rose?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Romance fraud"
+      ],
+      "audience": [
+        "Fraud reporters"
+      ],
+      "period": "2020–2025",
+      "provider": "UK Finance",
+      "references": [
+        "f9f641d4ad03"
+      ],
+      "chart_url": "https://www.bocasura.com/research/romance-scam-payment-size/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "screen-time-and-ai-friendship",
+      "title": "Did people who spent longer online welcome an AI friend?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "AI companionship",
+        "Demographics",
+        "Online intimacy"
+      ],
+      "audience": [
+        "Young adults"
+      ],
+      "period": "20 May–7 June 2024",
+      "provider": "Institute for Family Studies and YouGov",
+      "references": [
+        "10c5bc9db16f"
+      ],
+      "chart_url": "https://www.bocasura.com/research/screen-time-and-ai-friendship/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "screen-time-and-relationships",
+      "title": "Which screen habits bothered partners most?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Relationship boundaries"
+      ],
+      "audience": [
+        "Partnered adults"
+      ],
+      "period": "16–28 October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "4b81e02cff5f",
+        "8c326f0cf121",
+        "37a0a22e8741"
+      ],
+      "chart_url": "https://www.bocasura.com/research/screen-time-and-relationships/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sex-work-and-social-stigma",
+      "title": "Did people think sex work should carry a stigma?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Public opinion",
+        "Intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "10–11 January 2024",
+      "provider": "YouGov",
+      "references": [
+        "e3c6c0eba3d7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sex-work-and-social-stigma/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sexual-exchange-by-role",
+      "title": "How often did each group report a sexual exchange?",
+      "places": [
+        "USA",
+        "Canada"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies",
+        "Sugar mommies"
+      ],
+      "period": "September 2021–June 2022",
+      "provider": "Metcalfe et al.",
+      "references": [
+        "e8656ab79ccb",
+        "a32e135d54f2",
+        "a05de58c2732"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sexual-exchange-by-role/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "shifts-in-dating-app-preferences",
+      "title": "Which similarities lost the most importance to online daters?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Psychology"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "2025–2026",
+      "provider": "SSRS",
+      "references": [
+        "e83af357b0e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/shifts-in-dating-app-preferences/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "showing-affection-on-social-media",
+      "title": "How did partners use social media to stay close?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Relationship boundaries",
+        "Demographics"
+      ],
+      "audience": [
+        "Partnered adults"
+      ],
+      "period": "16–28 October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "4b81e02cff5f",
+        "8c326f0cf121",
+        "37a0a22e8741"
+      ],
+      "chart_url": "https://www.bocasura.com/research/showing-affection-on-social-media/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "similar-earnings-time-use",
+      "title": "Did spouses with similar earnings share unpaid work equally?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Money",
+        "Marriage"
+      ],
+      "audience": [
+        "Married adults"
+      ],
+      "period": "2016–2021",
+      "provider": "Pew Research Center",
+      "references": [
+        "7774f7797304"
+      ],
+      "chart_url": "https://www.bocasura.com/research/similar-earnings-time-use/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "social-contact-and-youth-safeguarding",
+      "title": "How did reports of sexual exchanges vary with social contact?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Students"
+      ],
+      "period": "2019",
+      "provider": "VIVE",
+      "references": [
+        "7015c5780206"
+      ],
+      "chart_url": "https://www.bocasura.com/research/social-contact-and-youth-safeguarding/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "social-media-and-jealousy",
+      "title": "Who felt jealous about a partner’s online interactions?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Relationship boundaries",
+        "Demographics",
+        "Psychology"
+      ],
+      "audience": [
+        "Partnered adults"
+      ],
+      "period": "16–28 October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "4b81e02cff5f",
+        "8c326f0cf121",
+        "37a0a22e8741"
+      ],
+      "chart_url": "https://www.bocasura.com/research/social-media-and-jealousy/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "social-platforms-romance-scams",
+      "title": "Which social platforms appeared in romance scam reports?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Romance fraud"
+      ],
+      "audience": [
+        "Fraud reporters"
+      ],
+      "period": "2022",
+      "provider": "Federal Trade Commission",
+      "references": [
+        "3724e7c9b290"
+      ],
+      "chart_url": "https://www.bocasura.com/research/social-platforms-romance-scams/",
+      "availability": "included",
+      "json": "datasets/social-platforms-romance-scams.json",
+      "csv": "datasets/social-platforms-romance-scams.csv",
+      "observations": 2,
+      "source_key": "ftc"
+    },
+    {
+      "slug": "sources-of-wealth-sugarbook",
+      "title": "Where did sponsors’ wealth come from?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Money",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "2025",
+      "provider": "Sugarbook",
+      "references": [
+        "a383692babb7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sources-of-wealth-sugarbook/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sponsor-incomes-in-brazil",
+      "title": "What monthly incomes did Brazilian sponsors report?",
+      "places": [
+        "Brazil"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Money",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar daddies",
+        "Sugar mommies"
+      ],
+      "period": "2025",
+      "provider": "MeuPatrocínio",
+      "references": [
+        "418d75a4425c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sponsor-incomes-in-brazil/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "state-of-sugar-dating",
+      "title": "The state of sugar dating in 2026",
+      "places": [
+        "Global",
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies",
+        "Students",
+        "General public"
+      ],
+      "period": "February 2026",
+      "provider": "Current Psychology",
+      "references": [
+        "d22a5621b007",
+        "107cd7f9a82a",
+        "f80997d4fdee",
+        "4950402946f9"
+      ],
+      "chart_url": "https://www.bocasura.com/research/state-of-sugar-dating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "student-compensation",
+      "title": "How many students received money?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2019–2020",
+      "provider": "Patel et al.",
+      "references": [
+        "ad0722f21807",
+        "107cd7f9a82a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/student-compensation/",
+      "availability": "included",
+      "json": "datasets/student-compensation.json",
+      "csv": "datasets/student-compensation.csv",
+      "observations": 3,
+      "source_key": "students"
+    },
+    {
+      "slug": "student-debt-and-sugar-dating",
+      "title": "How much debt did students expect to graduate with?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Money"
+      ],
+      "audience": [
+        "Students",
+        "Sugar babies"
+      ],
+      "period": "2019–2020",
+      "provider": "Patel et al.",
+      "references": [
+        "ad0722f21807",
+        "107cd7f9a82a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/student-debt-and-sugar-dating/",
+      "availability": "included",
+      "json": "datasets/student-debt-and-sugar-dating.json",
+      "csv": "datasets/student-debt-and-sugar-dating.csv",
+      "observations": 4,
+      "source_key": "students"
+    },
+    {
+      "slug": "student-payments-per-date",
+      "title": "How much did US students report receiving per date?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2019–2020",
+      "provider": "Patel et al.",
+      "references": [
+        "ad0722f21807",
+        "107cd7f9a82a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/student-payments-per-date/",
+      "availability": "included",
+      "json": "datasets/student-payments-per-date.json",
+      "csv": "datasets/student-payments-per-date.csv",
+      "observations": 3,
+      "source_key": "students"
+    },
+    {
+      "slug": "student-status-on-brazilian-sugar-profiles",
+      "title": "How common was student status among Brazilian sugar babies?",
+      "places": [
+        "Brazil"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2025",
+      "provider": "MeuPatrocínio",
+      "references": [
+        "418d75a4425c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/student-status-on-brazilian-sugar-profiles/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "success-of-online-relationships",
+      "title": "Do people trust relationships that start online?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2024 and 2026",
+      "provider": "SSRS",
+      "references": [
+        "e83af357b0e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/success-of-online-relationships/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-baby-awareness",
+      "title": "Who knew what a sugar baby was?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Public opinion",
+        "Sugar dating"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "June 2017",
+      "provider": "YouGov",
+      "references": [
+        "7a64787d0784"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-baby-awareness/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-baby-occupations-sugarbook",
+      "title": "How common were students among sugar babies on Sugarbook?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2025",
+      "provider": "Sugarbook",
+      "references": [
+        "a383692babb7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-baby-occupations-sugarbook/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-baby-priorities",
+      "title": "What mattered most to sugar babies on Sugarbook?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology",
+        "Allowances"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "2025",
+      "provider": "Sugarbook",
+      "references": [
+        "a383692babb7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-baby-priorities/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-daddies",
+      "title": "What sugar daddies said they gained",
+      "places": [
+        "Sweden"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "August and October 2019",
+      "provider": "Gunnarsson and Strid",
+      "references": [
+        "f80997d4fdee"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-daddies/",
+      "availability": "included",
+      "json": "datasets/sugar-daddies.json",
+      "csv": "datasets/sugar-daddies.csv",
+      "observations": 12,
+      "source_key": "sweden"
+    },
+    {
+      "slug": "sugar-daddy-income-by-brazilian-city",
+      "title": "Which Brazilian cities topped the sponsor income ranking?",
+      "places": [
+        "Brazil"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Money",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "October 2026",
+      "provider": "MeuPatrocínio",
+      "references": [
+        "418d75a4425c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-daddy-income-by-brazilian-city/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-daddy-professions-brazil",
+      "title": "What did Brazilian sugar daddies do for work?",
+      "places": [
+        "Brazil"
+      ],
+      "topics": [
+        "Demographics",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "2025",
+      "provider": "MeuPatrocínio",
+      "references": [
+        "418d75a4425c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-daddy-professions-brazil/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-daddy-registrations-eu",
+      "title": "Which EU countries had the most sugar daddy registrations?",
+      "places": [
+        "Europe"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "March 2021",
+      "provider": "SeekingArrangement",
+      "references": [
+        "58c8ed055239"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-daddy-registrations-eu/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-daddy-registrations-per-million",
+      "title": "Who moved up after adjusting sugar daddy counts for population?",
+      "places": [
+        "Europe"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "March 2021",
+      "provider": "SeekingArrangement",
+      "references": [
+        "58c8ed055239",
+        "0201d1a2138b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-daddy-registrations-per-million/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-ages-brazil",
+      "title": "How old were Brazilian members in each role?",
+      "places": [
+        "Brazil"
+      ],
+      "topics": [
+        "Demographics",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar daddies",
+        "Sugar babies",
+        "Sugar mommies"
+      ],
+      "period": "2025",
+      "provider": "MeuPatrocínio",
+      "references": [
+        "418d75a4425c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-ages-brazil/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-attitudes-within-regions",
+      "title": "Where did people disagree most about sugar dating?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography",
+        "Psychology"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "April–August 2021",
+      "provider": "Archives of Sexual Behavior",
+      "references": [
+        "152557c21ed0"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-attitudes-within-regions/",
+      "availability": "included",
+      "json": "datasets/sugar-dating-attitudes-within-regions.json",
+      "csv": "datasets/sugar-dating-attitudes-within-regions.csv",
+      "observations": 28,
+      "source_key": "attitudes"
+    },
+    {
+      "slug": "sugar-dating-awareness-by-education",
+      "title": "Did familiarity and interest rise together with education?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Public opinion",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–13 June 2017",
+      "provider": "YouGov",
+      "references": [
+        "7a64787d0784"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-awareness-by-education/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-awareness-by-region",
+      "title": "Where did familiarity with sugar dating outpace participation?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–13 June 2017",
+      "provider": "YouGov",
+      "references": [
+        "7a64787d0784"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-awareness-by-region/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-by-income",
+      "title": "How did sugar dating vary by income?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics",
+        "Money"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "June 2017",
+      "provider": "YouGov",
+      "references": [
+        "7a64787d0784"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-by-income/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-by-marital-status",
+      "title": "Who reported sugar dating across marital groups?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–13 June 2017",
+      "provider": "YouGov",
+      "references": [
+        "7a64787d0784"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-by-marital-status/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-city-searches",
+      "title": "Which cities did sugar daters search for most?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Geography",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "October 2026",
+      "provider": "Arranged",
+      "references": [
+        "fdbd6da348da"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-city-searches/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-first-messages-age-gap",
+      "title": "How far apart in age were sugar daters at first contact?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics",
+        "Messaging"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "August–October 2026",
+      "provider": "Arranged",
+      "references": [
+        "fdbd6da348da"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-first-messages-age-gap/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-interest-and-parenthood",
+      "title": "Did parents express more interest in sugar dating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Public opinion",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–13 June 2017",
+      "provider": "YouGov",
+      "references": [
+        "7a64787d0784"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-interest-and-parenthood/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-opening-message-length",
+      "title": "Did longer opening messages get more replies?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Messaging"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "August–October 2026",
+      "provider": "Arranged",
+      "references": [
+        "172b78472627"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-opening-message-length/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-profile-prompts",
+      "title": "Did women who answered profile prompts get more likes?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "October 2026",
+      "provider": "Arranged",
+      "references": [
+        "fdbd6da348da"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-profile-prompts/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-public-photos",
+      "title": "How many public photos did women share on Arranged?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "October 2026",
+      "provider": "Arranged",
+      "references": [
+        "fdbd6da348da"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-public-photos/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-reluctance-by-age",
+      "title": "How firmly did adults rule out sugar dating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Public opinion",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–13 June 2017",
+      "provider": "YouGov",
+      "references": [
+        "7a64787d0784"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-reluctance-by-age/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-replies-age-gap",
+      "title": "Did sugar daters reply less often as the age gap grew?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics",
+        "Messaging"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "August–October 2026",
+      "provider": "Arranged",
+      "references": [
+        "fdbd6da348da"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-replies-age-gap/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-replies-distance",
+      "title": "Did sugar daters reply more often to people nearby?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Messaging",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "August–October 2026",
+      "provider": "Arranged",
+      "references": [
+        "fdbd6da348da"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-replies-distance/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-role-preference-gaps",
+      "title": "Where did attitudes toward the two sugar dating roles differ most?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography",
+        "Psychology"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "April–August 2021",
+      "provider": "Archives of Sexual Behavior",
+      "references": [
+        "152557c21ed0"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-role-preference-gaps/",
+      "availability": "included",
+      "json": "datasets/sugar-dating-role-preference-gaps.json",
+      "csv": "datasets/sugar-dating-role-preference-gaps.csv",
+      "observations": 14,
+      "source_key": "attitudes"
+    },
+    {
+      "slug": "sugar-dating-study-regional-sample",
+      "title": "Which regions contributed the most survey responses?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "April–August 2021",
+      "provider": "Archives of Sexual Behavior",
+      "references": [
+        "152557c21ed0"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-study-regional-sample/",
+      "availability": "included",
+      "json": "datasets/sugar-dating-study-regional-sample.json",
+      "csv": "datasets/sugar-dating-study-regional-sample.csv",
+      "observations": 14,
+      "source_key": "attitudes"
+    },
+    {
+      "slug": "sugar-dating-willingness-mean-median",
+      "title": "When did the average hide the middle response?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography",
+        "Psychology"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "April–August 2021",
+      "provider": "Archives of Sexual Behavior",
+      "references": [
+        "152557c21ed0"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-willingness-mean-median/",
+      "availability": "included",
+      "json": "datasets/sugar-dating-willingness-mean-median.json",
+      "csv": "datasets/sugar-dating-willingness-mean-median.csv",
+      "observations": 56,
+      "source_key": "attitudes"
+    },
+    {
+      "slug": "sugar-dating-without-sex",
+      "title": "Did students report sugar dating without sex?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2019–2020",
+      "provider": "Patel et al.",
+      "references": [
+        "ad0722f21807",
+        "107cd7f9a82a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-without-sex/",
+      "availability": "included",
+      "json": "datasets/sugar-dating-without-sex.json",
+      "csv": "datasets/sugar-dating-without-sex.csv",
+      "observations": 2,
+      "source_key": "students"
+    },
+    {
+      "slug": "sugar-sponsors-motives-and-benefits",
+      "title": "What drew sponsors in and what did they value later?",
+      "places": [
+        "USA",
+        "Canada"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology"
+      ],
+      "audience": [
+        "Sugar daddies",
+        "Sugar mommies"
+      ],
+      "period": "September 2021–June 2022",
+      "provider": "Metcalfe et al.",
+      "references": [
+        "e8656ab79ccb",
+        "a32e135d54f2",
+        "a05de58c2732"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-sponsors-motives-and-benefits/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugarbook-city-rankings",
+      "title": "Which cities appeared in both Sugarbook top tens?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar daddies",
+        "Sugar babies"
+      ],
+      "period": "2025",
+      "provider": "Sugarbook",
+      "references": [
+        "a383692babb7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugarbook-city-rankings/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "sugarbook-member-ages",
+      "title": "Where did the age profiles of sponsors and recipients overlap?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar daddies",
+        "Sugar babies"
+      ],
+      "period": "2025",
+      "provider": "Sugarbook",
+      "references": [
+        "a383692babb7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugarbook-member-ages/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "suspected-scammers-on-dating-apps",
+      "title": "Who thought they had encountered a scammer while dating online?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "5–17 July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "5e4c73c1b068",
+        "e04beeee7560",
+        "6c235100084e"
+      ],
+      "chart_url": "https://www.bocasura.com/research/suspected-scammers-on-dating-apps/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "swedish-sugar-daddy-income",
+      "title": "What income bands did Swedish sponsors report?",
+      "places": [
+        "Sweden"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Money",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "2019",
+      "provider": "Gunnarsson and Strid",
+      "references": [
+        "f80997d4fdee",
+        "10488c33dd5d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/swedish-sugar-daddy-income/",
+      "availability": "included",
+      "json": "datasets/swedish-sugar-daddy-income.json",
+      "csv": "datasets/swedish-sugar-daddy-income.csv",
+      "observations": 6,
+      "source_key": "sweden"
+    },
+    {
+      "slug": "swedish-sugar-dating-benefits",
+      "title": "What did recipients say they gained beyond money?",
+      "places": [
+        "Sweden"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "2019",
+      "provider": "Gunnarsson and Strid",
+      "references": [
+        "f80997d4fdee",
+        "10488c33dd5d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/swedish-sugar-dating-benefits/",
+      "availability": "included",
+      "json": "datasets/swedish-sugar-dating-benefits.json",
+      "csv": "datasets/swedish-sugar-dating-benefits.csv",
+      "observations": 7,
+      "source_key": "sweden"
+    },
+    {
+      "slug": "swedish-sugar-dating-country-of-birth",
+      "title": "How many participants were born outside Sweden?",
+      "places": [
+        "Sweden"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2019",
+      "provider": "Gunnarsson and Strid",
+      "references": [
+        "f80997d4fdee",
+        "10488c33dd5d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/swedish-sugar-dating-country-of-birth/",
+      "availability": "included",
+      "json": "datasets/swedish-sugar-dating-country-of-birth.json",
+      "csv": "datasets/swedish-sugar-dating-country-of-birth.csv",
+      "observations": 4,
+      "source_key": "sweden"
+    },
+    {
+      "slug": "time-and-making-the-first-move",
+      "title": "Who struggled to find time or make the first move?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Psychology",
+        "Demographics"
+      ],
+      "audience": [
+        "Single adults"
+      ],
+      "period": "16–28 October 2019",
+      "provider": "Pew Research Center",
+      "references": [
+        "fd6eb70dd02a",
+        "8a2c3e87de1d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/time-and-making-the-first-move/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "time-in-papakatsu",
+      "title": "How long had women been doing papakatsu?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Demographics",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/time-in-papakatsu/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "time-on-uk-dating-services",
+      "title": "Where did UK visitors spend the most time?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Dating apps"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "May 2025",
+      "provider": "Ofcom",
+      "references": [
+        "6278c4728b2b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/time-on-uk-dating-services/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "tinder-bumble-hinge-by-age",
+      "title": "Which dating apps did younger adults use?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "5–17 July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "87fa742d96e6",
+        "e04beeee7560",
+        "6c235100084e"
+      ],
+      "chart_url": "https://www.bocasura.com/research/tinder-bumble-hinge-by-age/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "tinder-female-audience-uk",
+      "title": "How much did Tinder’s UK female audience change?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Dating apps",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2024–2025",
+      "provider": "Ofcom",
+      "references": [
+        "9f367c6a5e72"
+      ],
+      "chart_url": "https://www.bocasura.com/research/tinder-female-audience-uk/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "transfers-per-romance-scam",
+      "title": "How many transfers did a romance scam involve?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Romance fraud"
+      ],
+      "audience": [
+        "Fraud reporters"
+      ],
+      "period": "2020–2025",
+      "provider": "UK Finance",
+      "references": [
+        "f9f641d4ad03"
+      ],
+      "chart_url": "https://www.bocasura.com/research/transfers-per-romance-scam/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "types-of-sugar-relationships",
+      "title": "Which kinds of arrangements did women describe?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "2015–2017",
+      "provider": "Maren T. Scull",
+      "references": [
+        "01cb5a04b5ab"
+      ],
+      "chart_url": "https://www.bocasura.com/research/types-of-sugar-relationships/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "uk-dating-app-reach-and-attention",
+      "title": "Did the biggest UK dating apps hold attention longest?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Dating apps",
+        "Geography"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "May 2025",
+      "provider": "Ofcom",
+      "references": [
+        "6278c4728b2b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/uk-dating-app-reach-and-attention/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "uk-dating-service-audiences",
+      "title": "Which UK dating services gained or lost visitors?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Dating apps",
+        "Geography"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2023–2025",
+      "provider": "Ofcom",
+      "references": [
+        "6278c4728b2b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/uk-dating-service-audiences/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "uk-loss-per-romance-scam",
+      "title": "How much did a reported romance scam cost on average?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Romance fraud"
+      ],
+      "audience": [
+        "Fraud reporters"
+      ],
+      "period": "2020–2025",
+      "provider": "UK Finance",
+      "references": [
+        "f9f641d4ad03"
+      ],
+      "chart_url": "https://www.bocasura.com/research/uk-loss-per-romance-scam/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "uk-romance-scam-cases",
+      "title": "How many romance scams did UK banks record?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Romance fraud"
+      ],
+      "audience": [
+        "Fraud reporters"
+      ],
+      "period": "2020–2025",
+      "provider": "UK Finance",
+      "references": [
+        "f9f641d4ad03"
+      ],
+      "chart_url": "https://www.bocasura.com/research/uk-romance-scam-cases/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "uk-romance-scam-losses",
+      "title": "How much money did romance scam victims recover?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Money"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2020–2025",
+      "provider": "UK Finance",
+      "references": [
+        "364ef942cb47"
+      ],
+      "chart_url": "https://www.bocasura.com/research/uk-romance-scam-losses/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "uncertainty-about-sugaring-laws",
+      "title": "Which policy question drew more uncertainty?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "12–13 June 2017",
+      "provider": "YouGov",
+      "references": [
+        "7a64787d0784"
+      ],
+      "chart_url": "https://www.bocasura.com/research/uncertainty-about-sugaring-laws/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "unfounded-cheating-accusations",
+      "title": "How many people said a partner wrongly accused them of cheating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Relationship boundaries",
+        "Psychology"
+      ],
+      "audience": [
+        "General public",
+        "Partnered adults"
+      ],
+      "period": "15–22 September 2022",
+      "provider": "YouGov",
+      "references": [
+        "58058cc34739"
+      ],
+      "chart_url": "https://www.bocasura.com/research/unfounded-cheating-accusations/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "unsolicited-offers-by-channel",
+      "title": "Where did people receive unsolicited offers for intimacy?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Online intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2019",
+      "provider": "VIVE",
+      "references": [
+        "7015c5780206"
+      ],
+      "chart_url": "https://www.bocasura.com/research/unsolicited-offers-by-channel/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "unwanted-contact-by-age-and-gender",
+      "title": "Who reported at least one unwanted experience online?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Privacy and safety",
+        "Demographics"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "5–17 July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "5e4c73c1b068",
+        "e04beeee7560",
+        "6c235100084e"
+      ],
+      "chart_url": "https://www.bocasura.com/research/unwanted-contact-by-age-and-gender/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "unwanted-interactions-on-dating-apps",
+      "title": "Which unwanted experiences were most common on dating apps?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "5–17 July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "5e4c73c1b068",
+        "e04beeee7560",
+        "6c235100084e"
+      ],
+      "chart_url": "https://www.bocasura.com/research/unwanted-interactions-on-dating-apps/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "urban-rural-sugar-dating",
+      "title": "Did most respondents live in big cities?",
+      "places": [
+        "Sweden"
+      ],
+      "topics": [
+        "Geography",
+        "Demographics",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2019",
+      "provider": "Gunnarsson and Strid",
+      "references": [
+        "f80997d4fdee"
+      ],
+      "chart_url": "https://www.bocasura.com/research/urban-rural-sugar-dating/",
+      "availability": "included",
+      "json": "datasets/urban-rural-sugar-dating.json",
+      "csv": "datasets/urban-rural-sugar-dating.csv",
+      "observations": 12,
+      "source_key": "sweden"
+    },
+    {
+      "slug": "us-allowance-survey-means-and-medians",
+      "title": "How far apart were US allowance averages and medians?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "b3a4c66d836b",
+        "29b123914385",
+        "0f314acd734c"
+      ],
+      "chart_url": "https://www.bocasura.com/research/us-allowance-survey-means-and-medians/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "us-webcam-site-use",
+      "title": "How many US adults had visited a webcam site?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Demographics"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2019",
+      "provider": "Gesselman et al.",
+      "references": [
+        "7107338fb844",
+        "145bad753e31"
+      ],
+      "chart_url": "https://www.bocasura.com/research/us-webcam-site-use/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "valencia-sugar-dating-profile-selection",
+      "title": "How did researchers narrow 2,044 profiles to 14?",
+      "places": [
+        "Spain"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2021",
+      "provider": "Asociación TRABE",
+      "references": [
+        "c414c06ab3e1"
+      ],
+      "chart_url": "https://www.bocasura.com/research/valencia-sugar-dating-profile-selection/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "valencian-share-of-spanish-sugar-profiles",
+      "title": "What share of Spain’s young sugar baby profiles listed Valencia?",
+      "places": [
+        "Spain"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "2021",
+      "provider": "Asociación TRABE",
+      "references": [
+        "c414c06ab3e1"
+      ],
+      "chart_url": "https://www.bocasura.com/research/valencian-share-of-spanish-sugar-profiles/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "warnings-and-suspensions-on-papakatsu-apps",
+      "title": "How common were app warnings or suspensions?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Privacy and safety",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/warnings-and-suspensions-on-papakatsu-apps/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "webcam-client-relationship-status",
+      "title": "Were most webcam clients single?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Demographics"
+      ],
+      "audience": [
+        "Webcam viewers"
+      ],
+      "period": "2020",
+      "provider": "Kaufman et al.",
+      "references": [
+        "6e95ab7fcb88"
+      ],
+      "chart_url": "https://www.bocasura.com/research/webcam-client-relationship-status/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "webcam-clients-emotional-bonds",
+      "title": "How often did webcam clients feel an emotional bond?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Psychology"
+      ],
+      "audience": [
+        "Webcam viewers"
+      ],
+      "period": "2020",
+      "provider": "Kaufman et al.",
+      "references": [
+        "6e95ab7fcb88"
+      ],
+      "chart_url": "https://www.bocasura.com/research/webcam-clients-emotional-bonds/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "webcam-interactions-emotional-needs",
+      "title": "Did webcam interactions meet clients’ emotional needs?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Psychology"
+      ],
+      "audience": [
+        "Webcam viewers"
+      ],
+      "period": "2020",
+      "provider": "Kaufman et al.",
+      "references": [
+        "6e95ab7fcb88"
+      ],
+      "chart_url": "https://www.bocasura.com/research/webcam-interactions-emotional-needs/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "webcam-performers-care-outside-sessions",
+      "title": "Did clients think performers cared about their lives offline?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Intimacy"
+      ],
+      "audience": [
+        "Webcam viewers"
+      ],
+      "period": "2020",
+      "provider": "Kaufman et al.",
+      "references": [
+        "6e95ab7fcb88"
+      ],
+      "chart_url": "https://www.bocasura.com/research/webcam-performers-care-outside-sessions/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "webcam-viewer-privacy",
+      "title": "How many webcam viewers kept their visits private?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Online intimacy",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Webcam viewers"
+      ],
+      "period": "2025",
+      "provider": "Gesselman et al.",
+      "references": [
+        "145bad753e31",
+        "b6bf914b6254"
+      ],
+      "chart_url": "https://www.bocasura.com/research/webcam-viewer-privacy/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "what-counts-as-sex-work",
+      "title": "Where did people draw the line on sex work?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Public opinion",
+        "Intimacy",
+        "Sugar dating"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "January 2024",
+      "provider": "YouGov",
+      "references": [
+        "e3c6c0eba3d7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/what-counts-as-sex-work/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "what-is-emotional-cheating",
+      "title": "Where does emotional cheating begin?",
+      "places": [
+        "UK"
+      ],
+      "topics": [
+        "Psychology",
+        "Intimacy",
+        "Public opinion"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "July 2026",
+      "provider": "YouGov",
+      "references": [
+        "983d920c4715",
+        "8334c04e75cd"
+      ],
+      "chart_url": "https://www.bocasura.com/research/what-is-emotional-cheating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "what-male-sponsors-want",
+      "title": "What did sugar daddies want most?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "2025",
+      "provider": "Sugarbook",
+      "references": [
+        "a383692babb7"
+      ],
+      "chart_url": "https://www.bocasura.com/research/what-male-sponsors-want/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "what-matters-in-a-match",
+      "title": "How much does a match’s income matter?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Money",
+        "Psychology"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "2025–2026",
+      "provider": "SSRS",
+      "references": [
+        "e83af357b0e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/what-matters-in-a-match/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "when-women-would-stop-papakatsu",
+      "title": "What would make women stop papakatsu?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/when-women-would-stop-papakatsu/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "where-students-met-sugar-partners",
+      "title": "Where did students meet sugar partners?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2019–2020",
+      "provider": "Patel et al.",
+      "references": [
+        "ad0722f21807",
+        "107cd7f9a82a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/where-students-met-sugar-partners/",
+      "availability": "included",
+      "json": "datasets/where-students-met-sugar-partners.json",
+      "csv": "datasets/where-students-met-sugar-partners.csv",
+      "observations": 4,
+      "source_key": "students"
+    },
+    {
+      "slug": "which-spouse-was-older",
+      "title": "Which spouse was older in US marriages?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Age gaps",
+        "Demographics"
+      ],
+      "audience": [
+        "Partnered adults"
+      ],
+      "period": "2000, 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "02eb84aacad1"
+      ],
+      "chart_url": "https://www.bocasura.com/research/which-spouse-was-older/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "who-knows-about-sugar-dating",
+      "title": "Who knew about their arrangements?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/who-knows-about-sugar-dating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "who-pays-for-dating-apps",
+      "title": "Who paid for dating apps or upgrades?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Money",
+        "Dating apps",
+        "Demographics"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "July 2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "87fa742d96e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/who-pays-for-dating-apps/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "why-people-use-dating-apps",
+      "title": "What were people looking for on dating apps?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Dating apps",
+        "Psychology"
+      ],
+      "audience": [
+        "Online daters"
+      ],
+      "period": "January 2026",
+      "provider": "SSRS",
+      "references": [
+        "e83af357b0e6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/why-people-use-dating-apps/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "why-students-sugar-date",
+      "title": "What expenses led students to sugar dating?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Money",
+        "Psychology"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Students"
+      ],
+      "period": "2019–2020",
+      "provider": "Patel et al.",
+      "references": [
+        "ad0722f21807",
+        "107cd7f9a82a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/why-students-sugar-date/",
+      "availability": "included",
+      "json": "datasets/why-students-sugar-date.json",
+      "csv": "datasets/why-students-sugar-date.csv",
+      "observations": 4,
+      "source_key": "students"
+    },
+    {
+      "slug": "why-women-start-papakatsu",
+      "title": "Why did women try papakatsu?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/why-women-start-papakatsu/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "wives-earnings-by-age",
+      "title": "At what ages were wives more likely to earn the most?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Money",
+        "Marriage",
+        "Demographics"
+      ],
+      "audience": [
+        "Married adults"
+      ],
+      "period": "2022",
+      "provider": "Pew Research Center",
+      "references": [
+        "7774f7797304"
+      ],
+      "chart_url": "https://www.bocasura.com/research/wives-earnings-by-age/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "work-and-study-in-papakatsu",
+      "title": "Were most participants students?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Demographics",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/work-and-study-in-papakatsu/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "work-study-and-unsolicited-offers",
+      "title": "How did offers for intimacy vary with work and education?",
+      "places": [
+        "Denmark"
+      ],
+      "topics": [
+        "Demographics",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2019",
+      "provider": "VIVE",
+      "references": [
+        "7015c5780206"
+      ],
+      "chart_url": "https://www.bocasura.com/research/work-study-and-unsolicited-offers/",
+      "availability": "metadata_only"
+    }
+  ]
+}

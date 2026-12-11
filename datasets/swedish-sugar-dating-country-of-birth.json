@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "swedish-sugar-dating-country-of-birth",
+  "title": "How many participants were born outside Sweden?",
+  "chart_url": "https://www.bocasura.com/research/swedish-sugar-dating-country-of-birth/",
+  "period": "2019",
+  "places": [
+    "Sweden"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Demographics",
+    "Geography"
+  ],
+  "audience": [
+    "Sugar babies",
+    "Sugar daddies"
+  ],
+  "sample": "46 recipients aged 14–50 and 37 sponsors aged 28–70",
+  "method": "In 2019, 46 female recipients aged 14 to 50 and 37 male sponsors aged 28 to 70 volunteered for a survey on Sugardaters.se. The groups were independent and the recipient sample included minors. The results describe the volunteers only.",
+  "notes": "The outside-Sweden shares combine overseas birth categories. The recipient group included minors.",
+  "source": {
+    "credit": "Lena Gunnarsson and Sofia Strid (© the authors, 2021)",
+    "work": "Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations",
+    "url": "https://doi.org/10.1093/socpro/spab063",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Table 1 · country of birth"
+  },
+  "changes": "Bocasura grouped or relabelled responses and included complementary shares.",
+  "citation": "Bocasura Research. “How many participants were born outside Sweden?” (2026-12-11). https://www.bocasura.com/research/swedish-sugar-dating-country-of-birth/ Based on Lena Gunnarsson and Sofia Strid (© the authors, 2021), Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations. https://doi.org/10.1093/socpro/spab063 Table 1 · country of birth. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura grouped or relabelled responses and included complementary shares.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Country of birth by membership role",
+      "group": "Born in Sweden",
+      "series": "Sugar babies",
+      "value": 91,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Country of birth by membership role",
+      "group": "Born in Sweden",
+      "series": "Sugar daddies",
+      "value": 92,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Country of birth by membership role",
+      "group": "Born elsewhere",
+      "series": "Sugar babies",
+      "value": 9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Country of birth by membership role",
+      "group": "Born elsewhere",
+      "series": "Sugar daddies",
+      "value": 8,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

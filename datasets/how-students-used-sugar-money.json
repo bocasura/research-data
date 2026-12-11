@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "how-students-used-sugar-money",
+  "title": "What did students spend the money on?",
+  "chart_url": "https://www.bocasura.com/research/how-students-used-sugar-money/",
+  "period": "2019–2020",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Allowances",
+    "Money"
+  ],
+  "audience": [
+    "Sugar babies",
+    "Students"
+  ],
+  "sample": "57 students who received money",
+  "method": "Between October 2019 and May 2020, 1,582 adult students at one private urban US university took an online survey. These results concern the 82 who reported sugar dating. Detailed figures come from the research preprint. The 2026 journal abstract confirms the sample and study dates. Results may differ on other campuses.",
+  "notes": "People could report more than one purchase.",
+  "source": {
+    "credit": "Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023)",
+    "work": "Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences",
+    "url": "https://doi.org/10.21203/rs.3.rs-3171711/v1",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Results · spending"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “What did students spend the money on?” (2026-12-11). https://www.bocasura.com/research/how-students-used-sugar-money/ Based on Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023), Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences. https://doi.org/10.21203/rs.3.rs-3171711/v1 Results · spending. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Percentage",
+      "measure": "Purchases reported by students who received money",
+      "group": "Food",
+      "series": "Purchases reported by students who received money",
+      "value": 68.4,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Purchases reported by students who received money",
+      "group": "Clothes and accessories",
+      "series": "Purchases reported by students who received money",
+      "value": 57.9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Purchases reported by students who received money",
+      "group": "Luxury items",
+      "series": "Purchases reported by students who received money",
+      "value": 36.8,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "People",
+      "measure": "Purchases reported by students who received money",
+      "group": "Food",
+      "series": "Purchases reported by students who received money",
+      "value": 39,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "People",
+      "measure": "Purchases reported by students who received money",
+      "group": "Clothes and accessories",
+      "series": "Purchases reported by students who received money",
+      "value": 33,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "People",
+      "measure": "Purchases reported by students who received money",
+      "group": "Luxury items",
+      "series": "Purchases reported by students who received money",
+      "value": 21,
+      "unit": "people",
+      "sample_n": null
+    }
+  ]
+}

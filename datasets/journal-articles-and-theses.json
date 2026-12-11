@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "journal-articles-and-theses",
+  "title": "How much of the evidence appeared in peer-reviewed journals?",
+  "chart_url": "https://www.bocasura.com/research/journal-articles-and-theses/",
+  "period": "2026",
+  "places": [
+    "Global"
+  ],
+  "topics": [
+    "Sugar dating"
+  ],
+  "audience": [
+    "General public"
+  ],
+  "sample": "27 studies in a scoping review",
+  "method": "Stenersen and colleagues reviewed 27 studies published between 2005 and 2022. The date shown is the review’s publication year. Its search criteria determine which studies appear and several articles may draw on related samples.",
+  "notes": null,
+  "source": {
+    "credit": "Madeline Stenersen, Maria Meinerding, Irelan Fricke and Anjum Umrani (2026)",
+    "work": "Sugar coated connections: A scoping review of sugar dating",
+    "url": "https://doi.org/10.1007/s12144-025-08634-w",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Search results, p. 4"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “How much of the evidence appeared in peer-reviewed journals?” (2026-12-11). https://www.bocasura.com/research/journal-articles-and-theses/ Based on Madeline Stenersen, Maria Meinerding, Irelan Fricke and Anjum Umrani (2026), Sugar coated connections: A scoping review of sugar dating. https://doi.org/10.1007/s12144-025-08634-w Search results, p. 4. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Number of publications by type",
+      "group": "Peer-reviewed articles",
+      "series": "Number of publications by type",
+      "value": 17,
+      "unit": "publications",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Number of publications by type",
+      "group": "Theses or dissertations",
+      "series": "Number of publications by type",
+      "value": 10,
+      "unit": "publications",
+      "sample_n": null
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "student-debt-and-sugar-dating",
+  "title": "How much debt did students expect to graduate with?",
+  "chart_url": "https://www.bocasura.com/research/student-debt-and-sugar-dating/",
+  "period": "2019–2020",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Money"
+  ],
+  "audience": [
+    "Students",
+    "Sugar babies"
+  ],
+  "sample": "1,582 students surveyed",
+  "method": "Between October 2019 and May 2020, 1,582 adult students at one private urban US university took an online survey. These results concern the 82 who reported sugar dating. Detailed figures come from the research preprint. The 2026 journal abstract confirms the sample and study dates. Results may differ on other campuses.",
+  "notes": "Selected debt bands. The study included 82 participants and 1,500 others.",
+  "source": {
+    "credit": "Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023)",
+    "work": "Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences",
+    "url": "https://doi.org/10.21203/rs.3.rs-3171711/v1",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Table 3 · finances"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “How much debt did students expect to graduate with?” (2026-12-11). https://www.bocasura.com/research/student-debt-and-sugar-dating/ Based on Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023), Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences. https://doi.org/10.21203/rs.3.rs-3171711/v1 Table 3 · finances. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Expected student debt in two reported bands",
+      "group": "$10,000–$49,999",
+      "series": "Sugar dating experience",
+      "value": 50,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Expected student debt in two reported bands",
+      "group": "$10,000–$49,999",
+      "series": "No experience",
+      "value": 30.1,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Expected student debt in two reported bands",
+      "group": "Above $50,000",
+      "series": "Sugar dating experience",
+      "value": 45,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Expected student debt in two reported bands",
+      "group": "Above $50,000",
+      "series": "No experience",
+      "value": 27,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

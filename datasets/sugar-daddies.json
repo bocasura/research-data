@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "sugar-daddies",
+  "title": "What sugar daddies said they gained",
+  "chart_url": "https://www.bocasura.com/research/sugar-daddies/",
+  "period": "August and October 2019",
+  "places": [
+    "Sweden"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Psychology",
+    "Intimacy"
+  ],
+  "audience": [
+    "Sugar daddies"
+  ],
+  "sample": "37 male sponsors recruited on Sugardaters.se",
+  "method": "The Swedish chart shows selected responses from men who volunteered through Sugardaters.se. Their ages ranged from 28 to 70, with a median of 50. The survey reports benefits across the group, without a separate breakdown for wealthy respondents.",
+  "notes": null,
+  "source": {
+    "credit": "Lena Gunnarsson and Sofia Strid (© the authors, 2021)",
+    "work": "Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations",
+    "url": "https://doi.org/10.1093/socpro/spab063",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Gunnarsson and Strid, table 2"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “What sugar daddies said they gained” (2026-12-11). https://www.bocasura.com/research/sugar-daddies/ Based on Lena Gunnarsson and Sofia Strid (© the authors, 2021), Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations. https://doi.org/10.1093/socpro/spab063 Gunnarsson and Strid, table 2. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Most cited benefits",
+      "measure": "Share of men reporting each benefit",
+      "group": "Sex",
+      "series": "Share of men reporting each benefit",
+      "value": 78,
+      "unit": "%",
+      "sample_n": 37
+    },
+    {
+      "view": "Most cited benefits",
+      "measure": "Share of men reporting each benefit",
+      "group": "Excitement",
+      "series": "Share of men reporting each benefit",
+      "value": 65,
+      "unit": "%",
+      "sample_n": 37
+    },
+    {
+      "view": "Most cited benefits",
+      "measure": "Share of men reporting each benefit",
+      "group": "Someone to talk to",
+      "series": "Share of men reporting each benefit",
+      "value": 54,
+      "unit": "%",
+      "sample_n": 37
+    },
+    {
+      "view": "Most cited benefits",
+      "measure": "Share of men reporting each benefit",
+      "group": "Affection or intimacy",
+      "series": "Share of men reporting each benefit",
+      "value": 54,
+      "unit": "%",
+      "sample_n": 37
+    },
+    {
+      "view": "Most cited benefits",
+      "measure": "Share of men reporting each benefit",
+      "group": "Short-term relationship",
+      "series": "Share of men reporting each benefit",
+      "value": 45,
+      "unit": "%",
+      "sample_n": 37
+    },
+    {
+      "view": "Most cited benefits",
+      "measure": "Share of men reporting each benefit",
+      "group": "Long-term relationship",
+      "series": "Share of men reporting each benefit",
+      "value": 41,
+      "unit": "%",
+      "sample_n": 37
+    },
+    {
+      "view": "Other responses",
+      "measure": "Share of men reporting each benefit",
+      "group": "Confidence or validation",
+      "series": "Share of men reporting each benefit",
+      "value": 30,
+      "unit": "%",
+      "sample_n": 37
+    },
+    {
+      "view": "Other responses",
+      "measure": "Share of men reporting each benefit",
+      "group": "Mentorship",
+      "series": "Share of men reporting each benefit",
+      "value": 27,
+      "unit": "%",
+      "sample_n": 37
+    },
+    {
+      "view": "Other responses",
+      "measure": "Share of men reporting each benefit",
+      "group": "Love",
+      "series": "Share of men reporting each benefit",
+      "value": 14,
+      "unit": "%",
+      "sample_n": 37
+    },
+    {
+      "view": "Other responses",
+      "measure": "Share of men reporting each benefit",
+      "group": "Less anxiety",
+      "series": "Share of men reporting each benefit",
+      "value": 8,
+      "unit": "%",
+      "sample_n": 37
+    },
+    {
+      "view": "Other responses",
+      "measure": "Share of men reporting each benefit",
+      "group": "Feeling cared for",
+      "series": "Share of men reporting each benefit",
+      "value": 5,
+      "unit": "%",
+      "sample_n": 37
+    },
+    {
+      "view": "Other responses",
+      "measure": "Share of men reporting each benefit",
+      "group": "Status",
+      "series": "Share of men reporting each benefit",
+      "value": 5,
+      "unit": "%",
+      "sample_n": 37
+    }
+  ]
+}

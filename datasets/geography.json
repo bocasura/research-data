@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "geography",
+  "title": "The geography of sugar dating",
+  "chart_url": "https://www.bocasura.com/research/geography/",
+  "period": "April–August 2021",
+  "places": [
+    "Global"
+  ],
+  "topics": [
+    "Geography",
+    "Sugar dating",
+    "Public opinion"
+  ],
+  "audience": [
+    "General public"
+  ],
+  "sample": "69,032 participants across 87 countries",
+  "method": "The geography chart uses the two mean scores published in table 5. Respondents rated five statements per role. Higher scores indicate greater willingness. The full study had 69,924 participants in 87 countries. The 14 regional counts in the published table add up to 69,032. We retain those counts and the authors’ published means. Differences in how people interpreted questions across regions limit direct comparisons.",
+  "notes": null,
+  "source": {
+    "credit": "Norbert Meskó, Marta Kowal, András Láng et al. (2024)",
+    "work": "Exploring Attitudes Toward “Sugar Relationships” Across 87 Countries: A Global Perspective on Exchanges of Resources for Sex and Companionship",
+    "url": "https://doi.org/10.1007/s10508-023-02724-1",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Archives of Sexual Behavior, table 5"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “The geography of sugar dating” (2026-12-11). https://www.bocasura.com/research/geography/ Based on Norbert Meskó, Marta Kowal, András Láng et al. (2024), Exploring Attitudes Toward “Sugar Relationships” Across 87 Countries: A Global Perspective on Exchanges of Resources for Sex and Companionship. https://doi.org/10.1007/s10508-023-02724-1 Archives of Sexual Behavior, table 5. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Americas",
+      "measure": "Mean willingness score by partner role",
+      "group": "Northern America",
+      "series": "Younger partner",
+      "value": 17.6,
+      "unit": "score",
+      "sample_n": 4125
+    },
+    {
+      "view": "Americas",
+      "measure": "Mean willingness score by partner role",
+      "group": "Northern America",
+      "series": "Older partner",
+      "value": 15.68,
+      "unit": "score",
+      "sample_n": 4125
+    },
+    {
+      "view": "Americas",
+      "measure": "Mean willingness score by partner role",
+      "group": "Latin America and the Caribbean",
+      "series": "Younger partner",
+      "value": 16.5,
+      "unit": "score",
+      "sample_n": 8103
+    },
+    {
+      "view": "Americas",
+      "measure": "Mean willingness score by partner role",
+      "group": "Latin America and the Caribbean",
+      "series": "Older partner",
+      "value": 15.96,
+      "unit": "score",
+      "sample_n": 8103
+    },
+    {
+      "view": "Europe",
+      "measure": "Mean willingness score by partner role",
+      "group": "Eastern Europe",
+      "series": "Younger partner",
+      "value": 14.6,
+      "unit": "score",
+      "sample_n": 13474
+    },
+    {
+      "view": "Europe",
+      "measure": "Mean willingness score by partner role",
+      "group": "Eastern Europe",
+      "series": "Older partner",
+      "value": 13.98,
+      "unit": "score",
+      "sample_n": 13474
+    },
+    {
+      "view": "Europe",
+      "measure": "Mean willingness score by partner role",
+      "group": "Northern Europe",
+      "series": "Younger partner",
+      "value": 13.74,
+      "unit": "score",
+      "sample_n": 4219
+    },
+    {
+      "view": "Europe",
+      "measure": "Mean willingness score by partner role",
+      "group": "Northern Europe",
+      "series": "Older partner",
+      "value": 12.39,
+      "unit": "score",
+      "sample_n": 4219
+    },
+    {
+      "view": "Europe",
+      "measure": "Mean willingness score by partner role",
+      "group": "Southern Europe",
+      "series": "Younger partner",
+      "value": 12.89,
+      "unit": "score",
+      "sample_n": 10466
+    },
+    {
+      "view": "Europe",
+      "measure": "Mean willingness score by partner role",
+      "group": "Southern Europe",
+      "series": "Older partner",
+      "value": 12.86,
+      "unit": "score",
+      "sample_n": 10466
+    },
+    {
+      "view": "Europe",
+      "measure": "Mean willingness score by partner role",
+      "group": "Western Europe",
+      "series": "Younger partner",
+      "value": 13.21,
+      "unit": "score",
+      "sample_n": 4664
+    },
+    {
+      "view": "Europe",
+      "measure": "Mean willingness score by partner role",
+      "group": "Western Europe",
+      "series": "Older partner",
+      "value": 12.96,
+      "unit": "score",
+      "sample_n": 4664
+    },
+    {
+      "view": "Africa",
+      "measure": "Mean willingness score by partner role",
+      "group": "Northern Africa",
+      "series": "Younger partner",
+      "value": 15.05,
+      "unit": "score",
+      "sample_n": 4395
+    },
+    {
+      "view": "Africa",
+      "measure": "Mean willingness score by partner role",
+      "group": "Northern Africa",
+      "series": "Older partner",
+      "value": 17.03,
+      "unit": "score",
+      "sample_n": 4395
+    },
+    {
+      "view": "Africa",
+      "measure": "Mean willingness score by partner role",
+      "group": "Sub-Saharan Africa",
+      "series": "Younger partner",
+      "value": 18.99,
+      "unit": "score",
+      "sample_n": 1829
+    },
+    {
+      "view": "Africa",
+      "measure": "Mean willingness score by partner role",
+      "group": "Sub-Saharan Africa",
+      "series": "Older partner",
+      "value": 18.76,
+      "unit": "score",
+      "sample_n": 1829
+    },
+    {
+      "view": "Asia",
+      "measure": "Mean willingness score by partner role",
+      "group": "Central Asia",
+      "series": "Younger partner",
+      "value": 14.3,
+      "unit": "score",
+      "sample_n": 774
+    },
+    {
+      "view": "Asia",
+      "measure": "Mean willingness score by partner role",
+      "group": "Central Asia",
+      "series": "Older partner",
+      "value": 13.53,
+      "unit": "score",
+      "sample_n": 774
+    },
+    {
+      "view": "Asia",
+      "measure": "Mean willingness score by partner role",
+      "group": "Eastern Asia",
+      "series": "Younger partner",
+      "value": 15.16,
+      "unit": "score",
+      "sample_n": 2888
+    },
+    {
+      "view": "Asia",
+      "measure": "Mean willingness score by partner role",
+      "group": "Eastern Asia",
+      "series": "Older partner",
+      "value": 14.08,
+      "unit": "score",
+      "sample_n": 2888
+    },
+    {
+      "view": "Asia",
+      "measure": "Mean willingness score by partner role",
+      "group": "South-Eastern Asia",
+      "series": "Younger partner",
+      "value": 17.09,
+      "unit": "score",
+      "sample_n": 3325
+    },
+    {
+      "view": "Asia",
+      "measure": "Mean willingness score by partner role",
+      "group": "South-Eastern Asia",
+      "series": "Older partner",
+      "value": 15.43,
+      "unit": "score",
+      "sample_n": 3325
+    },
+    {
+      "view": "Asia",
+      "measure": "Mean willingness score by partner role",
+      "group": "Southern Asia",
+      "series": "Younger partner",
+      "value": 16.06,
+      "unit": "score",
+      "sample_n": 799
+    },
+    {
+      "view": "Asia",
+      "measure": "Mean willingness score by partner role",
+      "group": "Southern Asia",
+      "series": "Older partner",
+      "value": 15.61,
+      "unit": "score",
+      "sample_n": 799
+    },
+    {
+      "view": "Asia",
+      "measure": "Mean willingness score by partner role",
+      "group": "Western Asia",
+      "series": "Younger partner",
+      "value": 12.9,
+      "unit": "score",
+      "sample_n": 9391
+    },
+    {
+      "view": "Asia",
+      "measure": "Mean willingness score by partner role",
+      "group": "Western Asia",
+      "series": "Older partner",
+      "value": 13.13,
+      "unit": "score",
+      "sample_n": 9391
+    },
+    {
+      "view": "Oceania",
+      "measure": "Mean willingness score by partner role",
+      "group": "Australia and New Zealand",
+      "series": "Younger partner",
+      "value": 16.33,
+      "unit": "score",
+      "sample_n": 580
+    },
+    {
+      "view": "Oceania",
+      "measure": "Mean willingness score by partner role",
+      "group": "Australia and New Zealand",
+      "series": "Older partner",
+      "value": 15.18,
+      "unit": "score",
+      "sample_n": 580
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "length-of-student-arrangements",
+  "title": "How long did students spend sugar dating?",
+  "chart_url": "https://www.bocasura.com/research/length-of-student-arrangements/",
+  "period": "2019–2020",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Demographics"
+  ],
+  "audience": [
+    "Sugar babies",
+    "Students"
+  ],
+  "sample": "82 US undergraduates with experience of sugar dating",
+  "method": "Between October 2019 and May 2020, 1,582 adult students at one private urban US university took an online survey. These results concern the 82 who reported sugar dating. Detailed figures come from the research preprint. The 2026 journal abstract confirms the sample and study dates. Results may differ on other campuses.",
+  "notes": "Other responses equal 100% minus the two named categories.",
+  "source": {
+    "credit": "Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023)",
+    "work": "Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences",
+    "url": "https://doi.org/10.21203/rs.3.rs-3171711/v1",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Table 2 · duration"
+  },
+  "changes": "Bocasura grouped or relabelled responses and included complementary shares.",
+  "citation": "Bocasura Research. “How long did students spend sugar dating?” (2026-12-11). https://www.bocasura.com/research/length-of-student-arrangements/ Based on Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023), Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences. https://doi.org/10.21203/rs.3.rs-3171711/v1 Table 2 · duration. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura grouped or relabelled responses and included complementary shares.",
+  "observations": [
+    {
+      "view": "Percentage",
+      "measure": "Time students reported sugar dating",
+      "group": "Overview",
+      "series": "Under a month",
+      "value": 39,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Time students reported sugar dating",
+      "group": "Overview",
+      "series": "1–5 months",
+      "value": 31.7,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Time students reported sugar dating",
+      "group": "Overview",
+      "series": "Other responses",
+      "value": 29.3,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

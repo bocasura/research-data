@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "sugar-dating-study-regional-sample",
+  "title": "Which regions contributed the most survey responses?",
+  "chart_url": "https://www.bocasura.com/research/sugar-dating-study-regional-sample/",
+  "period": "April–August 2021",
+  "places": [
+    "Global"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Geography",
+    "Demographics"
+  ],
+  "audience": [
+    "General public"
+  ],
+  "sample": "69,032 participants in 14 subregions",
+  "method": "Adults in 87 countries rated their willingness to take each role in a sugar relationship on two five-item scales, each ranging from 5 to 35. Higher scores indicate greater willingness. The volunteers were not a representative sample, and the 14 rows in Table 5 total 69,032 of the study’s 69,924 participants.",
+  "notes": null,
+  "source": {
+    "credit": "Norbert Meskó, Marta Kowal, András Láng et al. (2024)",
+    "work": "Exploring Attitudes Toward “Sugar Relationships” Across 87 Countries: A Global Perspective on Exchanges of Resources for Sex and Companionship",
+    "url": "https://doi.org/10.1007/s10508-023-02724-1",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Table 5 · sample sizes"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “Which regions contributed the most survey responses?” (2026-12-11). https://www.bocasura.com/research/sugar-dating-study-regional-sample/ Based on Norbert Meskó, Marta Kowal, András Láng et al. (2024), Exploring Attitudes Toward “Sugar Relationships” Across 87 Countries: A Global Perspective on Exchanges of Resources for Sex and Companionship. https://doi.org/10.1007/s10508-023-02724-1 Table 5 · sample sizes. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Larger samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Eastern Europe",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 13474,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Larger samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Southern Europe",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 10466,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Larger samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Western Asia",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 9391,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Larger samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Latin America & Caribbean",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 8103,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Larger samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Western Europe",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 4664,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Larger samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Northern Africa",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 4395,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Larger samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Northern Europe",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 4219,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Smaller samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Northern America",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 4125,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Smaller samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "South-Eastern Asia",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 3325,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Smaller samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Eastern Asia",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 2888,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Smaller samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Sub-Saharan Africa",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 1829,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Smaller samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Southern Asia",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 799,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Smaller samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Central Asia",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 774,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "Smaller samples",
+      "measure": "Participants in the regional comparison of sugar dating attitudes",
+      "group": "Australia & New Zealand",
+      "series": "Participants in the regional comparison of sugar dating attitudes",
+      "value": 580,
+      "unit": "people",
+      "sample_n": null
+    }
+  ]
+}

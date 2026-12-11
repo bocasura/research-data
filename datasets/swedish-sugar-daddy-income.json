@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "swedish-sugar-daddy-income",
+  "title": "What income bands did Swedish sponsors report?",
+  "chart_url": "https://www.bocasura.com/research/swedish-sugar-daddy-income/",
+  "period": "2019",
+  "places": [
+    "Sweden"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Money",
+    "Demographics"
+  ],
+  "audience": [
+    "Sugar daddies"
+  ],
+  "sample": "37 male sponsors aged 28 to 70",
+  "method": "In 2019, 46 female recipients aged 14 to 50 and 37 male sponsors aged 28 to 70 volunteered for a survey on Sugardaters.se. The groups were independent and the recipient sample included minors. The results describe the volunteers only.",
+  "notes": "The lower income bands are grouped for sponsors. Rounding brings the total to 101%.",
+  "source": {
+    "credit": "Lena Gunnarsson and Sofia Strid (© the authors, 2021)",
+    "work": "Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations",
+    "url": "https://doi.org/10.1093/socpro/spab063",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Table 1 · income"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “What income bands did Swedish sponsors report?” (2026-12-11). https://www.bocasura.com/research/swedish-sugar-daddy-income/ Based on Lena Gunnarsson and Sofia Strid (© the authors, 2021), Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations. https://doi.org/10.1093/socpro/spab063 Table 1 · income. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Share of sponsors in each income band in Swedish kronor",
+      "group": "0–20,000",
+      "series": "Share of sponsors in each income band in Swedish kronor",
+      "value": 6,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of sponsors in each income band in Swedish kronor",
+      "group": "20,000–40,000",
+      "series": "Share of sponsors in each income band in Swedish kronor",
+      "value": 14,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of sponsors in each income band in Swedish kronor",
+      "group": "40,000–50,000",
+      "series": "Share of sponsors in each income band in Swedish kronor",
+      "value": 14,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of sponsors in each income band in Swedish kronor",
+      "group": "50,000–60,000",
+      "series": "Share of sponsors in each income band in Swedish kronor",
+      "value": 14,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of sponsors in each income band in Swedish kronor",
+      "group": "60,000–70,000",
+      "series": "Share of sponsors in each income band in Swedish kronor",
+      "value": 17,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of sponsors in each income band in Swedish kronor",
+      "group": "70,000 or more",
+      "series": "Share of sponsors in each income band in Swedish kronor",
+      "value": 36,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

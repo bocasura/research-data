@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "sugar-dating-without-sex",
+  "title": "Did students report sugar dating without sex?",
+  "chart_url": "https://www.bocasura.com/research/sugar-dating-without-sex/",
+  "period": "2019–2020",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Intimacy"
+  ],
+  "audience": [
+    "Sugar babies",
+    "Students"
+  ],
+  "sample": "82 US undergraduates with experience of sugar dating",
+  "method": "Between October 2019 and May 2020, 1,582 adult students at one private urban US university took an online survey. These results concern the 82 who reported sugar dating. Detailed figures come from the research preprint. The 2026 journal abstract confirms the sample and study dates. Results may differ on other campuses.",
+  "notes": "The remaining share includes everyone outside the reported group.",
+  "source": {
+    "credit": "Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023)",
+    "work": "Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences",
+    "url": "https://doi.org/10.21203/rs.3.rs-3171711/v1",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Results · arrangements"
+  },
+  "changes": "Bocasura grouped or relabelled responses and included complementary shares.",
+  "citation": "Bocasura Research. “Did students report sugar dating without sex?” (2026-12-11). https://www.bocasura.com/research/sugar-dating-without-sex/ Based on Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023), Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences. https://doi.org/10.21203/rs.3.rs-3171711/v1 Results · arrangements. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura grouped or relabelled responses and included complementary shares.",
+  "observations": [
+    {
+      "view": "Percentage",
+      "measure": "Students reporting an arrangement without sexual activity",
+      "group": "Overview",
+      "series": "Reported one",
+      "value": 41.5,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Students reporting an arrangement without sexual activity",
+      "group": "Overview",
+      "series": "Other responses",
+      "value": 58.5,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

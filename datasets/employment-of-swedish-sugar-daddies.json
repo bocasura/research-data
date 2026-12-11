@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "employment-of-swedish-sugar-daddies",
+  "title": "How many Swedish sponsors worked for themselves?",
+  "chart_url": "https://www.bocasura.com/research/employment-of-swedish-sugar-daddies/",
+  "period": "2019",
+  "places": [
+    "Sweden"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Demographics"
+  ],
+  "audience": [
+    "Sugar daddies"
+  ],
+  "sample": "37 male sponsors aged 28 to 70",
+  "method": "In 2019, 46 female recipients aged 14 to 50 and 37 male sponsors aged 28 to 70 volunteered for a survey on Sugardaters.se. The groups were independent and the recipient sample included minors. The results describe the volunteers only.",
+  "notes": "The published shares total 101% after rounding.",
+  "source": {
+    "credit": "Lena Gunnarsson and Sofia Strid (© the authors, 2021)",
+    "work": "Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations",
+    "url": "https://doi.org/10.1093/socpro/spab063",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Table 1 · employment"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “How many Swedish sponsors worked for themselves?” (2026-12-11). https://www.bocasura.com/research/employment-of-swedish-sugar-daddies/ Based on Lena Gunnarsson and Sofia Strid (© the authors, 2021), Varieties of Sugar Dating in Sweden: Content, Compensation, Motivations. https://doi.org/10.1093/socpro/spab063 Table 1 · employment. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Employment among male sponsors on Sugardaters.se",
+      "group": "Permanent employment",
+      "series": "Employment among male sponsors on Sugardaters.se",
+      "value": 68,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Employment among male sponsors on Sugardaters.se",
+      "group": "Self-employed",
+      "series": "Employment among male sponsors on Sugardaters.se",
+      "value": 30,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Employment among male sponsors on Sugardaters.se",
+      "group": "Unemployed",
+      "series": "Employment among male sponsors on Sugardaters.se",
+      "value": 3,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

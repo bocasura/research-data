@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "romance-scam-losses-by-payment",
+  "title": "Which payment methods saw the biggest romance scam losses?",
+  "chart_url": "https://www.bocasura.com/research/romance-scam-losses-by-payment/",
+  "period": "2022",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Privacy and safety",
+    "Money"
+  ],
+  "audience": [
+    "General public"
+  ],
+  "sample": "Consumer Sentinel reports",
+  "method": "The FTC compared 2022 romance scam loss reports that identified a payment method. The analysis excludes reports supplied by MoneyGram and Western Union. Losses in unreported cases are unknown.",
+  "notes": "Selected payment methods, in US dollars.",
+  "source": {
+    "credit": "Federal Trade Commission (2023)",
+    "work": "Romance scammers’ favorite lies exposed",
+    "url": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed",
+    "rights": "US government figures, public domain in the US",
+    "terms": "https://www.ftc.gov/policy-notices/website-policy",
+    "location": "Note 10"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “Which payment methods saw the biggest romance scam losses?” (2026-12-11). https://www.bocasura.com/research/romance-scam-losses-by-payment/ Based on Federal Trade Commission (2023), Romance scammers’ favorite lies exposed. https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed Note 10. US government figures, public domain in the US (https://www.ftc.gov/policy-notices/website-policy). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Median loss among reports naming a payment method",
+      "group": "Cryptocurrency",
+      "series": "Median loss among reports naming a payment method",
+      "value": 10079,
+      "unit": "USD",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Median loss among reports naming a payment method",
+      "group": "Bank payment",
+      "series": "Median loss among reports naming a payment method",
+      "value": 10000,
+      "unit": "USD",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Median loss among reports naming a payment method",
+      "group": "Gift cards",
+      "series": "Median loss among reports naming a payment method",
+      "value": 700,
+      "unit": "USD",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Median loss among reports naming a payment method",
+      "group": "Payment apps",
+      "series": "Median loss among reports naming a payment method",
+      "value": 650,
+      "unit": "USD",
+      "sample_n": null
+    }
+  ]
+}

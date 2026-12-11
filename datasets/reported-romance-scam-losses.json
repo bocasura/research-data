@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-11",
+  "status": "private_preview",
+  "publisher": "Bocasura Research",
+  "slug": "reported-romance-scam-losses",
+  "title": "How quickly did reported romance scam losses grow?",
+  "chart_url": "https://www.bocasura.com/research/reported-romance-scam-losses/",
+  "period": "2019–2022",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Privacy and safety",
+    "Romance fraud"
+  ],
+  "audience": [
+    "Fraud reporters"
+  ],
+  "sample": "Consumer Sentinel loss reports",
+  "method": "The FTC’s February 2023 review includes FBI Internet Crime Complaint Center reports for all four years. Earlier FTC releases used different coverage. Amounts are nominal and rounded, and unreported losses remain unknown.",
+  "notes": null,
+  "source": {
+    "credit": "Federal Trade Commission (2023)",
+    "work": "Romance scammers’ favorite lies exposed",
+    "url": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed",
+    "rights": "US government figures, public domain in the US",
+    "terms": "https://www.ftc.gov/policy-notices/website-policy",
+    "location": "Loss series, note 1"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “How quickly did reported romance scam losses grow?” (2026-12-11). https://www.bocasura.com/research/reported-romance-scam-losses/ Based on Federal Trade Commission (2023), Romance scammers’ favorite lies exposed. https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed Loss series, note 1. US government figures, public domain in the US (https://www.ftc.gov/policy-notices/website-policy). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Losses reported to the US Consumer Sentinel Network in millions of dollars",
+      "group": "2019",
+      "series": "Reported losses",
+      "value": 493,
+      "unit": "USD millions",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Losses reported to the US Consumer Sentinel Network in millions of dollars",
+      "group": "2020",
+      "series": "Reported losses",
+      "value": 730,
+      "unit": "USD millions",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Losses reported to the US Consumer Sentinel Network in millions of dollars",
+      "group": "2021",
+      "series": "Reported losses",
+      "value": 1300,
+      "unit": "USD millions",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Losses reported to the US Consumer Sentinel Network in millions of dollars",
+      "group": "2022",
+      "series": "Reported losses",
+      "value": 1300,
+      "unit": "USD millions",
+      "sample_n": null
+    }
+  ]
+}
