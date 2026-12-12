@@ -1,10 +1,8 @@
 # Reuse and attribution
 
-This private preview does not grant a new public licence. The proposed licence for material Bocasura owns in the selection, arrangement and original metadata is [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). It would take effect only with an expressly approved public release.
+Each dataset follows the reuse terms of its original source. See the source credit and licence in the dataset.
 
 For reuse, credit Bocasura Research, link to the chart, retain the original source credit and applicable licence link, and indicate any changes. Do not imply endorsement. The citation in every dataset supplies the source credit and describes Bocasura’s changes. Retain applicable copyright notices and disclaimers.
-
-Original works keep their own terms. The proposed licence covers only Bocasura’s rights. It does not create rights over facts, public domain material or exceptions to copyright. No rights in external sites, trademarks, logos, images or linked material are granted here.
 
 ## Sources for included values
 

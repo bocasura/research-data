@@ -1,10 +1,9 @@
 {
   "schema_version": 1,
-  "status": "private_preview",
+  "status": "published",
   "snapshot": "2026-12-11",
   "publisher": "Bocasura Research",
-  "proposed_compilation_licence": "https://creativecommons.org/licenses/by/4.0/",
-  "rights": "Preview only. Source terms apply separately. See LICENSE.md.",
+  "rights": "Each dataset follows the reuse terms of its original source. See the source credit and licence in the dataset.",
   "instructions": "Use only charts with availability included. Resolve csv and json relative to this file. Read sample, notes and method before analysis. Return citation and describe your changes. Never infer missing figures.",
   "chart_count": 250,
   "dataset_count": 38,

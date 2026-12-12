@@ -1,6 +1,6 @@
 # Bocasura Research data
 
-Private review copy · 2026-12-11
+Data snapshot · 2026-12-11
 
 The [catalogue](index.json) describes 250 charts. 38 include downloadable values (302 observations). The remaining entries point to the original sources for further reading. All numbers are aggregate findings. No member records or individual survey responses are included.
 
@@ -37,7 +37,7 @@ Use the citation field and note any changes you made. For example,
 
 > Bocasura Research. “How much did US students report receiving per date?” (2026-12-11). https://www.bocasura.com/research/student-payments-per-date/ Based on Grishma Patel, Mirella Torresan, Shirley Eng, Nicole Acero, Anna Chessky and Veronica Ades (2023), Undergraduate Students Sugar Dating in the US Demonstrate Increased Financial Need and a History of Several Adverse Childhood Experiences. https://doi.org/10.21203/rs.3.rs-3171711/v1 Sugar dating practices · p. 6. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.
 
-The chart URLs are intended citation addresses for publication. They may be unavailable during private review. Source URLs lead to the original works. See [reuse terms](LICENSE.md) before sharing.
+Source URLs lead to the original works. See [reuse terms](LICENSE.md) before sharing.
 
 ## Datasets
 
