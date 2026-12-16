@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "published",
-  "snapshot": "2026-12-11",
+  "snapshot": "2026-12-15",
   "publisher": "Bocasura Research",
   "rights": "Each dataset follows the reuse terms of its original source. See the source credit and licence in the dataset.",
   "instructions": "Use only charts with availability included. Resolve csv and json relative to this file. Read sample, notes and method before analysis. Return citation and describe your changes. Never infer missing figures.",
-  "chart_count": 250,
+  "chart_count": 265,
   "dataset_count": 38,
   "observation_count": 302,
   "bulk_csv": "observations.csv",
@@ -20,6 +20,7 @@
     "ad0722f21807": "https://assets-eu.researchsquare.com/files/rs-3171711/v1/2ff3e440-a276-4286-b325-edf913b5a451.pdf?c=1690306862",
     "107cd7f9a82a": "https://pubmed.ncbi.nlm.nih.gov/42127386/",
     "10c5bc9db16f": "https://ifstudies.org/ifs-admin/resources/briefs/ifsbrief-ai-relationships-november2024.pdf",
+    "eb5e4c499507": "https://www.bocasura.com/journal/the-generosity-gap-in-sugar-dating/#generosity-3",
     "a383692babb7": "https://sugarbook.com/blog/global-sugar-dating-market-analysis-sugarbook-year-in-review-2025/",
     "97b9293a94be": "https://dallas.culturemap.com/news/city-life/04-14-13-sugar-daddy-surplus-dallas-leads-texas-in-old-creeps",
     "418d75a4425c": "https://www.meupatrocinio.com/press-room-dados/",
@@ -61,6 +62,7 @@
     "7a71a0439593": "https://yougov.com/en-us/daily-results/20251016-dca7d-3",
     "10488c33dd5d": "https://www.academia.edu/100425743/Varieties_of_Sugar_Dating_in_Sweden_Content_Compensation_Motivations",
     "152557c21ed0": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10844470/",
+    "5cc7f5186eb5": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQsnPEgfy3Lq_oXsKLVZtn9rXIdmCW8g4CexVqdGSavIXkNqRuLiekAbQnDH5OgzjDA0lLitmpi0S4v/pubhtml",
     "779f202d781b": "https://yougov.com/en-gb/daily-results/20240619-5c8e7-3",
     "3724e7c9b290": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed",
     "318aed5cc3b0": "https://yougov.com/en-us/articles/19659-40-men-think-men-should-always-pay-bill-first-date",
@@ -72,8 +74,10 @@
     "09454e4a919b": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000025/mtch-20251231.htm",
     "d529982dd692": "https://arxiv.org/pdf/1607.03320",
     "e3c6c0eba3d7": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/YouGov_-_Sex_work_part_1.pdf",
+    "b10aafc19484": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSgVjvdI8Qe5--d6PlbVxJx1ec1pRrrFx84k3BaEYSebj5-a8BKJyrsdvVM2Nqq3LStKPgT6Z9UvLsg/pubhtml",
     "44549a5dcbde": "https://doi.org/10.1080/00224499.2024.2369662",
     "6eb3087690f9": "https://press.mysugardaddy.eu/es/sobre-nosotros/",
+    "f52c390b3854": "https://www.bocasura.com/journal/does-online-sugar-dating-pay-less/#digital-3",
     "1ee9dd97d49c": "https://support.phrendly.com/hc/en-us/articles/217834368-Interacting-live-Phone-and-video-calls",
     "71b82ad17818": "https://www.bitkom.org/print/pdf/node/14687",
     "64e6b471eac0": "https://find-and-update.company-information.service.gov.uk/company/10354575/filing-history?category=accounts",
@@ -299,6 +303,29 @@
         "10c5bc9db16f"
       ],
       "chart_url": "https://www.bocasura.com/research/ai-replacing-human-romance/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "allowance-and-shared-expenses",
+      "title": "How can $10,000 in spending include a $4,000 allowance?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Allowances",
+        "Sugar dating",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "December 2026",
+      "provider": "Bocasura Research",
+      "references": [
+        "eb5e4c499507"
+      ],
+      "chart_url": "https://www.bocasura.com/research/allowance-and-shared-expenses/",
       "availability": "metadata_only"
     },
     {
@@ -1530,6 +1557,29 @@
       "availability": "metadata_only"
     },
     {
+      "slug": "extra-gifts-by-partner-role",
+      "title": "How often did sugar dating partners give or receive extra gifts?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Allowances",
+        "Sugar dating",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022–2023",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "5cc7f5186eb5"
+      ],
+      "chart_url": "https://www.bocasura.com/research/extra-gifts-by-partner-role/",
+      "availability": "metadata_only"
+    },
+    {
       "slug": "falling-in-love-online",
       "title": "Can you fall in love without meeting in person?",
       "places": [
@@ -1799,6 +1849,29 @@
       "source_key": "attitudes"
     },
     {
+      "slug": "gifts-by-exclusivity",
+      "title": "Are extra gifts more common in exclusive sugar relationships?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Allowances",
+        "Sugar dating",
+        "Relationship boundaries"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022–2023",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "5cc7f5186eb5"
+      ],
+      "chart_url": "https://www.bocasura.com/research/gifts-by-exclusivity/",
+      "availability": "metadata_only"
+    },
+    {
       "slug": "gifts-on-dates-denmark",
       "title": "What did people receive on dates in Denmark?",
       "places": [
@@ -1867,6 +1940,51 @@
       "csv": "datasets/how-students-used-sugar-money.csv",
       "observations": 6,
       "source_key": "students"
+    },
+    {
+      "slug": "identity-and-monthly-allowances",
+      "title": "Was a monthly allowance more common when a partner knew the respondent’s identity?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Allowances",
+        "Sugar dating",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022–2023",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "5cc7f5186eb5"
+      ],
+      "chart_url": "https://www.bocasura.com/research/identity-and-monthly-allowances/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "identity-in-sugar-relationships",
+      "title": "Did sugar dating partners know the respondent’s real identity?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Privacy and safety",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022–2023",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "5cc7f5186eb5"
+      ],
+      "chart_url": "https://www.bocasura.com/research/identity-in-sugar-relationships/",
+      "availability": "metadata_only"
     },
     {
       "slug": "infidelity-by-each-partner",
@@ -2324,6 +2442,96 @@
       "source_key": "sweden"
     },
     {
+      "slug": "monthly-allowances-and-exclusivity",
+      "title": "Are monthly allowances more common in exclusive sugar relationships?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Allowances",
+        "Sugar dating",
+        "Relationship boundaries"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022–2023",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "5cc7f5186eb5"
+      ],
+      "chart_url": "https://www.bocasura.com/research/monthly-allowances-and-exclusivity/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "monthly-allowances-by-partner-role",
+      "title": "What monthly allowances do paying partners and recipients report?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Allowances",
+        "Sugar dating",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022–2023",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "b10aafc19484"
+      ],
+      "chart_url": "https://www.bocasura.com/research/monthly-allowances-by-partner-role/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "monthly-allowances-by-relationship-length",
+      "title": "Monthly sugar allowances in the first month and after a year",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Allowances",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022–2023",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "b10aafc19484"
+      ],
+      "chart_url": "https://www.bocasura.com/research/monthly-allowances-by-relationship-length/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "monthly-allowances-over-5000-by-duration",
+      "title": "How often did monthly sugar allowances reach $5,000?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Allowances",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022–2023",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "b10aafc19484"
+      ],
+      "chart_url": "https://www.bocasura.com/research/monthly-allowances-over-5000-by-duration/",
+      "availability": "metadata_only"
+    },
+    {
       "slug": "monthly-income-expectations",
       "title": "Did sugar babies earn as much as they hoped?",
       "places": [
@@ -2364,6 +2572,28 @@
         "44549a5dcbde"
       ],
       "chart_url": "https://www.bocasura.com/research/monthly-spending-on-livejasmin/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "monthly-support-by-duration",
+      "title": "How common is a monthly allowance at each stage of a sugar relationship?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Allowances",
+        "Sugar dating"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022–2023",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "b10aafc19484"
+      ],
+      "chart_url": "https://www.bocasura.com/research/monthly-support-by-duration/",
       "availability": "metadata_only"
     },
     {
@@ -2460,6 +2690,27 @@
       "csv": "datasets/older-adults-confidence-romance-complaints.csv",
       "observations": 3,
       "source_key": "ic3"
+    },
+    {
+      "slug": "online-and-in-person-hourly-support",
+      "title": "How does messaging time change the hourly value of an allowance?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Allowances",
+        "Online intimacy"
+      ],
+      "audience": [
+        "Online companions"
+      ],
+      "period": "December 2026",
+      "provider": "Bocasura Research",
+      "references": [
+        "f52c390b3854"
+      ],
+      "chart_url": "https://www.bocasura.com/research/online-and-in-person-hourly-support/",
+      "availability": "metadata_only"
     },
     {
       "slug": "online-companionship",
@@ -3190,6 +3441,28 @@
       "availability": "metadata_only"
     },
     {
+      "slug": "phrendly-earnings-by-activity",
+      "title": "What does a companion earn from chats, calls and gifts on Phrendly?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Online companions"
+      ],
+      "period": "December 2026",
+      "provider": "Phrendly",
+      "references": [
+        "9c41a8b188bb"
+      ],
+      "chart_url": "https://www.bocasura.com/research/phrendly-earnings-by-activity/",
+      "availability": "metadata_only"
+    },
+    {
       "slug": "phrendly-gift-payouts",
       "title": "How much of a virtual gift reaches the recipient?",
       "places": [
@@ -3209,6 +3482,28 @@
         "9c41a8b188bb"
       ],
       "chart_url": "https://www.bocasura.com/research/phrendly-gift-payouts/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "phrendly-payout-per-100-dollars",
+      "title": "How much of $100 spent on Phrendly reaches a companion?",
+      "places": [
+        "Global"
+      ],
+      "topics": [
+        "Money",
+        "Online intimacy",
+        "Platform economics"
+      ],
+      "audience": [
+        "Online companions"
+      ],
+      "period": "December 2026",
+      "provider": "Phrendly",
+      "references": [
+        "9c41a8b188bb"
+      ],
+      "chart_url": "https://www.bocasura.com/research/phrendly-payout-per-100-dollars/",
       "availability": "metadata_only"
     },
     {
@@ -3413,6 +3708,28 @@
         "983d920c4715"
       ],
       "chart_url": "https://www.bocasura.com/research/reconciliation-after-cheating-age/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "reduced-or-unpaid-allowances",
+      "title": "How often did women report reduced or unpaid allowances in Japan?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Allowances",
+        "Sugar dating",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June–September 2026",
+      "provider": "App Mikke",
+      "references": [
+        "1197fa670770"
+      ],
+      "chart_url": "https://www.bocasura.com/research/reduced-or-unpaid-allowances/",
       "availability": "metadata_only"
     },
     {
@@ -4718,6 +5035,29 @@
         "a383692babb7"
       ],
       "chart_url": "https://www.bocasura.com/research/sugarbook-member-ages/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "support-by-exclusivity",
+      "title": "How does the form of financial support vary with exclusivity?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Allowances",
+        "Sugar dating",
+        "Relationship boundaries"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "2022–2023",
+      "provider": "Sugar Lifestyle Forum",
+      "references": [
+        "5cc7f5186eb5"
+      ],
+      "chart_url": "https://www.bocasura.com/research/support-by-exclusivity/",
       "availability": "metadata_only"
     },
     {
