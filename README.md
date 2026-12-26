@@ -1,8 +1,8 @@
 # Bocasura Research data
 
-Data snapshot · 2026-12-15
+Data snapshot · 2026-12-21
 
-The [catalogue](index.json) describes 265 charts. 38 include downloadable values (302 observations). The remaining entries point to the original sources for further reading. All numbers are aggregate findings. No member records or individual survey responses are included.
+The [catalogue](index.json) describes 268 charts. 38 include downloadable values (302 observations). The remaining entries point to the original sources for further reading. All numbers are aggregate findings. No member records or individual survey responses are included.
 
 ## Make a chart
 

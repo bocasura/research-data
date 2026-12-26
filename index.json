@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "published",
-  "snapshot": "2026-12-15",
+  "snapshot": "2026-12-21",
   "publisher": "Bocasura Research",
   "rights": "Each dataset follows the reuse terms of its original source. See the source credit and licence in the dataset.",
   "instructions": "Use only charts with availability included. Resolve csv and json relative to this file. Read sample, notes and method before analysis. Return citation and describe your changes. Never infer missing figures.",
-  "chart_count": 265,
+  "chart_count": 268,
   "dataset_count": 38,
   "observation_count": 302,
   "bulk_csv": "observations.csv",
@@ -67,6 +67,9 @@
     "3724e7c9b290": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed",
     "318aed5cc3b0": "https://yougov.com/en-us/articles/19659-40-men-think-men-should-always-pay-bill-first-date",
     "5d2e09d4768b": "https://link.springer.com/article/10.1007/s10508-023-02724-1",
+    "41a61283e5c4": "https://doi.org/10.1002/bdm.1813",
+    "5a5a7aaf4113": "https://pubmed.ncbi.nlm.nih.gov/18540759/",
+    "ba62a15ea692": "https://doi.org/10.1080/02699930500172291",
     "7a64787d0784": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/deleted_Copy_of_Results_for_Sugar_Babies__06.13.2017.pdf",
     "5de1853bede7": "https://yougov.com/en-us/daily-results/20180710-0f054-2",
     "e8656ab79ccb": "https://www.researchgate.net/publication/376731368_I_Was_Worshiped_and_in_Control_Sugar_Arrangements_Involving_Transactional_Sex_from_the_Perspective_of_Both_Sugar_Babies_and_Sugar_Benefactors",
@@ -1849,6 +1852,47 @@
       "source_key": "attitudes"
     },
     {
+      "slug": "gift-cards-and-pleasure",
+      "title": "Do we spend gift money differently?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Psychology",
+        "Money"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "2006–2012",
+      "provider": "Helion & Gilovich",
+      "references": [
+        "41a61283e5c4"
+      ],
+      "chart_url": "https://www.bocasura.com/research/gift-cards-and-pleasure/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "gifts-and-gratitude",
+      "title": "What makes a gift feel special?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Psychology"
+      ],
+      "audience": [
+        "Students"
+      ],
+      "period": "2008",
+      "provider": "Algoe, Haidt & Gable",
+      "references": [
+        "5a5a7aaf4113"
+      ],
+      "chart_url": "https://www.bocasura.com/research/gifts-and-gratitude/",
+      "availability": "metadata_only"
+    },
+    {
       "slug": "gifts-by-exclusivity",
       "title": "Are extra gifts more common in exclusive sugar relationships?",
       "places": [
@@ -1890,6 +1934,26 @@
         "7015c5780206"
       ],
       "chart_url": "https://www.bocasura.com/research/gifts-on-dates-denmark/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "gratitude-and-indebtedness",
+      "title": "When does a favor start to feel like a debt?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Psychology"
+      ],
+      "audience": [
+        "Students"
+      ],
+      "period": "2006",
+      "provider": "Watkins et al.",
+      "references": [
+        "ba62a15ea692"
+      ],
+      "chart_url": "https://www.bocasura.com/research/gratitude-and-indebtedness/",
       "availability": "metadata_only"
     },
     {
