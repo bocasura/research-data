@@ -54,7 +54,7 @@
     "fd6eb70dd02a": "https://www.pewresearch.org/social-trends/2020/08/20/personal-experiences-and-attitudes-of-daters/",
     "5e4c73c1b068": "https://www.pewresearch.org/internet/2023/02/02/the-experiences-of-u-s-online-daters/",
     "e1db463c4cd8": "https://yougov.com/en-us/daily-results/20200227-14408-2",
-    "671541e5b317": "https://www.sociologicalscience.com/download/vol-6/april/supplemental_materials/SocSci_v6_219to234_supp.pdf#page=3",
+    "52b36610c40b": "https://arxiv.org/pdf/1904.01050#page=9",
     "8a2c3e87de1d": "https://www.pewresearch.org/wp-content/uploads/sites/20/2020/08/PSDT_08.20.20_dating-relationships.topline.pdf",
     "f80997d4fdee": "https://academic.oup.com/socpro/article/70/4/1044/6415425",
     "fddc2a974b4d": "https://yougov.com/en-us/daily-results/20251016-dca7d-1",
@@ -1209,7 +1209,7 @@
       "period": "January 2014",
       "provider": "Bruch and Newman",
       "references": [
-        "671541e5b317"
+        "52b36610c40b"
       ],
       "chart_url": "https://www.bocasura.com/research/dating-messages-us-cities/",
       "availability": "metadata_only"
@@ -1231,7 +1231,7 @@
       "period": "January 2014",
       "provider": "Bruch and Newman",
       "references": [
-        "671541e5b317"
+        "52b36610c40b"
       ],
       "chart_url": "https://www.bocasura.com/research/dating-site-gender-balance-us-cities/",
       "availability": "metadata_only"
