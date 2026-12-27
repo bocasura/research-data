@@ -1,8 +1,8 @@
 # Bocasura Research data
 
-Data snapshot · 2026-12-21
+Data snapshot · 2026-12-27
 
-The [catalogue](index.json) describes 268 charts. 38 include downloadable values (302 observations). The remaining entries point to the original sources for further reading. All numbers are aggregate findings. No member records or individual survey responses are included.
+The [catalogue](index.json) describes 274 charts. 43 include downloadable values (356 observations). The remaining entries point to the original sources for further reading. All numbers are aggregate findings. No member records or individual survey responses are included.
 
 ## Make a chart
 
@@ -54,6 +54,7 @@ Source URLs lead to the original works. See [reuse terms](LICENSE.md) before sha
 - Where did romance scammers first make contact? · [CSV](datasets/first-contact-romance-scams.csv) · [JSON](datasets/first-contact-romance-scams.json)
 - The geography of sugar dating · [CSV](datasets/geography.csv) · [JSON](datasets/geography.json)
 - What did students spend the money on? · [CSV](datasets/how-students-used-sugar-money.csv) · [JSON](datasets/how-students-used-sugar-money.json)
+- Did married couples share their bank accounts? · [CSV](datasets/joint-bank-accounts-by-marriage-year.csv) · [JSON](datasets/joint-bank-accounts-by-marriage-year.json)
 - How much of the evidence appeared in peer-reviewed journals? · [CSV](datasets/journal-articles-and-theses.csv) · [JSON](datasets/journal-articles-and-theses.json)
 - Were arrangements temporary or long term? · [CSV](datasets/lasting-sugar-relationships.csv) · [JSON](datasets/lasting-sugar-relationships.json)
 - How long did students spend sugar dating? · [CSV](datasets/length-of-student-arrangements.csv) · [JSON](datasets/length-of-student-arrangements.json)
@@ -63,12 +64,16 @@ Source URLs lead to the original works. See [reuse terms](LICENSE.md) before sha
 - How many sugar daddies were single? · [CSV](datasets/relationship-status-of-sponsors.csv) · [JSON](datasets/relationship-status-of-sponsors.json)
 - How quickly did reported romance scam losses grow? · [CSV](datasets/reported-romance-scam-losses.csv) · [JSON](datasets/reported-romance-scam-losses.json)
 - Which payment methods saw the biggest romance scam losses? · [CSV](datasets/romance-scam-losses-by-payment.csv) · [JSON](datasets/romance-scam-losses-by-payment.json)
+- How long did scams go unreported? · [CSV](datasets/romance-scam-reporting-time.csv) · [JSON](datasets/romance-scam-reporting-time.json)
+- What stories did romance scammers tell? · [CSV](datasets/romance-scam-stories.csv) · [JSON](datasets/romance-scam-stories.json)
 - Which social platforms appeared in romance scam reports? · [CSV](datasets/social-platforms-romance-scams.csv) · [JSON](datasets/social-platforms-romance-scams.json)
 - How many students received money? · [CSV](datasets/student-compensation.csv) · [JSON](datasets/student-compensation.json)
 - How much debt did students expect to graduate with? · [CSV](datasets/student-debt-and-sugar-dating.csv) · [JSON](datasets/student-debt-and-sugar-dating.json)
 - How much did US students report receiving per date? · [CSV](datasets/student-payments-per-date.csv) · [JSON](datasets/student-payments-per-date.json)
 - What sugar daddies said they gained · [CSV](datasets/sugar-daddies.csv) · [JSON](datasets/sugar-daddies.json)
+- When did women discuss an allowance? · [CSV](datasets/sugar-dating-allowance-timing.csv) · [JSON](datasets/sugar-dating-allowance-timing.json)
 - Where did people disagree most about sugar dating? · [CSV](datasets/sugar-dating-attitudes-within-regions.csv) · [JSON](datasets/sugar-dating-attitudes-within-regions.json)
+- What did women share with a sugar partner? · [CSV](datasets/sugar-dating-personal-details.csv) · [JSON](datasets/sugar-dating-personal-details.json)
 - Where did attitudes toward the two sugar dating roles differ most? · [CSV](datasets/sugar-dating-role-preference-gaps.csv) · [JSON](datasets/sugar-dating-role-preference-gaps.json)
 - Which regions contributed the most survey responses? · [CSV](datasets/sugar-dating-study-regional-sample.csv) · [JSON](datasets/sugar-dating-study-regional-sample.json)
 - When did the average hide the middle response? · [CSV](datasets/sugar-dating-willingness-mean-median.csv) · [JSON](datasets/sugar-dating-willingness-mean-median.json)

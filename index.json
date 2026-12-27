@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "status": "published",
-  "snapshot": "2026-12-21",
+  "snapshot": "2026-12-27",
   "publisher": "Bocasura Research",
   "rights": "Each dataset follows the reuse terms of its original source. See the source credit and licence in the dataset.",
   "instructions": "Use only charts with availability included. Resolve csv and json relative to this file. Read sample, notes and method before analysis. Return citation and describe your changes. Never infer missing figures.",
-  "chart_count": 268,
-  "dataset_count": 38,
-  "observation_count": 302,
+  "chart_count": 274,
+  "dataset_count": 43,
+  "observation_count": 356,
   "bulk_csv": "observations.csv",
   "sources": {
     "a18b1dc30587": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/YouGov_-_Sex_work_part_2.pdf",
@@ -46,6 +46,7 @@
     "a05de58c2732": "https://leshaw.com/inside-the-world-of-sugar-dating/",
     "a32e135d54f2": "https://pubmed.ncbi.nlm.nih.gov/38127788/",
     "48c22d9ec875": "https://www.ic3.gov/annualreport/reports/2025_IC3Report.pdf",
+    "3e797ba133b1": "https://imaginingthedigitalfuture.org/wp-content/uploads/2026/06/AI-Companions-topline-methodology-6_26.pdf#page=54",
     "7015c5780206": "https://www.vive.dk/media/pure/ov9keyxn/5463127",
     "4950402946f9": "https://link.springer.com/article/10.1007/s12144-025-08634-w",
     "8334c04e75cd": "https://yougov.com/en-gb/articles/55367-the-yougov-big-survey-on-relationships",
@@ -71,6 +72,7 @@
     "5a5a7aaf4113": "https://pubmed.ncbi.nlm.nih.gov/18540759/",
     "ba62a15ea692": "https://doi.org/10.1080/02699930500172291",
     "7a64787d0784": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/deleted_Copy_of_Results_for_Sugar_Babies__06.13.2017.pdf",
+    "13112fe0a74d": "https://www.census.gov/data/tables/2023/demo/wealth/joint-bank-act-ownship-w-couples.html",
     "5de1853bede7": "https://yougov.com/en-us/daily-results/20180710-0f054-2",
     "e8656ab79ccb": "https://www.researchgate.net/publication/376731368_I_Was_Worshiped_and_in_Control_Sugar_Arrangements_Involving_Transactional_Sex_from_the_Perspective_of_Both_Sugar_Babies_and_Sugar_Benefactors",
     "665622b83c71": "https://yougov.com/en-us/daily-results/20190514-36096-3",
@@ -95,13 +97,17 @@
     "8496a7725eda": "https://link.springer.com/content/pdf/10.1007/s12144-025-08634-w.pdf#page=5",
     "f318ae43f86b": "https://www.meupatrocinio.com/imprensa/diario-do-rio-rio-tem-23-milhoes-de-usuarios-em-site-de-relacionamento-sugar-sao-7-mulheres-para-cada-homem/",
     "f9f641d4ad03": "https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf#page=39",
+    "f5882a06784d": "https://www.nasc.gov.au/system/files/26-03-rpt-nasc-romance-fusion-cell-d03.pdf#page=36",
+    "9515332d839a": "https://www.ftc.gov/system/files/ftc_gov/pdf/romance-spotlight-2023.pdf#page=1",
     "d22a5621b007": "https://link.springer.com/article/10.1007/s12119-025-10356-x",
     "58c8ed055239": "https://www.presseportal-schweiz.ch/pressemeldungen/die-schweiz-beheimatet-rund-20000-sugar-daddies-europa",
     "0201d1a2138b": "https://ec.europa.eu/eurostat/documents/15216629/15358170/KS-EI-22-001-EN-N.pdf/273c56e9-a255-ebc6-fb8d-33f3bb7ca2cf?t=1669211457873#page=12",
+    "b2a7d34274e0": "https://patolo.jp/column/papakatsu-oterate-research-2026/",
     "fdbd6da348da": "https://getarranged.io/blog/sugar-dating-data-report-2026",
     "172b78472627": "https://getarranged.io/blog/first-message-timing-data",
     "6278c4728b2b": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/online-research/online-nation/2025/online-nations-report-2025.pdf#page=51",
     "9f367c6a5e72": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/online-research/online-nation/2025/online-nations-report-2025.pdf#page=50",
+    "b5adf91ddcfb": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/online-research/online-nation/2026/online-nation-2026-report.pdf?v=430440#page=26",
     "364ef942cb47": "https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf",
     "7107338fb844": "https://doi.org/10.1080/00224499.2021.2007521",
     "c414c06ab3e1": "https://www.trabe.org.es/wp-content/uploads/2022/05/EstudioDiagnosticoUPV_2021-DEF-MAQUETADO.pdf#page=23"
@@ -761,6 +767,27 @@
         "58058cc34739"
       ],
       "chart_url": "https://www.bocasura.com/research/confiding-flirting-and-cheating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "confiding-in-ai",
+      "title": "Who confided in AI?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "AI companionship",
+        "Online intimacy"
+      ],
+      "audience": [
+        "General public"
+      ],
+      "period": "May 2026",
+      "provider": "Elon University",
+      "references": [
+        "3e797ba133b1"
+      ],
+      "chart_url": "https://www.bocasura.com/research/confiding-in-ai/",
       "availability": "metadata_only"
     },
     {
@@ -2092,6 +2119,31 @@
       ],
       "chart_url": "https://www.bocasura.com/research/interest-in-sugaring-and-opposition-to-a-ban/",
       "availability": "metadata_only"
+    },
+    {
+      "slug": "joint-bank-accounts-by-marriage-year",
+      "title": "Did married couples share their bank accounts?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Marriage",
+        "Money"
+      ],
+      "audience": [
+        "Married adults"
+      ],
+      "period": "2023",
+      "provider": "US Census Bureau",
+      "references": [
+        "13112fe0a74d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/joint-bank-accounts-by-marriage-year/",
+      "availability": "included",
+      "json": "datasets/joint-bank-accounts-by-marriage-year.json",
+      "csv": "datasets/joint-bank-accounts-by-marriage-year.csv",
+      "observations": 24,
+      "source_key": "sipp"
     },
     {
       "slug": "journal-articles-and-theses",
@@ -3985,6 +4037,56 @@
       "availability": "metadata_only"
     },
     {
+      "slug": "romance-scam-reporting-time",
+      "title": "How long did scams go unreported?",
+      "places": [
+        "Australia"
+      ],
+      "topics": [
+        "Romance fraud",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Fraud reporters"
+      ],
+      "period": "2021–2025",
+      "provider": "National Anti-Scam Centre",
+      "references": [
+        "f5882a06784d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/romance-scam-reporting-time/",
+      "availability": "included",
+      "json": "datasets/romance-scam-reporting-time.json",
+      "csv": "datasets/romance-scam-reporting-time.csv",
+      "observations": 2,
+      "source_key": "nasc"
+    },
+    {
+      "slug": "romance-scam-stories",
+      "title": "What stories did romance scammers tell?",
+      "places": [
+        "USA"
+      ],
+      "topics": [
+        "Romance fraud",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Fraud reporters"
+      ],
+      "period": "2022",
+      "provider": "Federal Trade Commission",
+      "references": [
+        "9515332d839a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/romance-scam-stories/",
+      "availability": "included",
+      "json": "datasets/romance-scam-stories.json",
+      "csv": "datasets/romance-scam-stories.csv",
+      "observations": 8,
+      "source_key": "ftc"
+    },
+    {
       "slug": "screen-time-and-ai-friendship",
       "title": "Did people who spent longer online welcome an AI friend?",
       "places": [
@@ -4614,6 +4716,32 @@
       "availability": "metadata_only"
     },
     {
+      "slug": "sugar-dating-allowance-timing",
+      "title": "When did women discuss an allowance?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "2025–March 2026",
+      "provider": "PATOLO調べ",
+      "references": [
+        "b2a7d34274e0"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-allowance-timing/",
+      "availability": "included",
+      "json": "datasets/sugar-dating-allowance-timing.json",
+      "csv": "datasets/sugar-dating-allowance-timing.csv",
+      "observations": 4,
+      "source_key": "patolo"
+    },
+    {
       "slug": "sugar-dating-attitudes-within-regions",
       "title": "Where did people disagree most about sugar dating?",
       "places": [
@@ -4814,6 +4942,31 @@
       ],
       "chart_url": "https://www.bocasura.com/research/sugar-dating-opening-message-length/",
       "availability": "metadata_only"
+    },
+    {
+      "slug": "sugar-dating-personal-details",
+      "title": "What did women share with a sugar partner?",
+      "places": [
+        "Japan"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "2025–March 2026",
+      "provider": "PATOLO調べ",
+      "references": [
+        "b2a7d34274e0"
+      ],
+      "chart_url": "https://www.bocasura.com/research/sugar-dating-personal-details/",
+      "availability": "included",
+      "json": "datasets/sugar-dating-personal-details.json",
+      "csv": "datasets/sugar-dating-personal-details.csv",
+      "observations": 16,
+      "source_key": "patolo"
     },
     {
       "slug": "sugar-dating-profile-prompts",
@@ -5411,9 +5564,10 @@
       "audience": [
         "General public"
       ],
-      "period": "2023–2025",
+      "period": "2023–2026",
       "provider": "Ofcom",
       "references": [
+        "b5adf91ddcfb",
         "6278c4728b2b"
       ],
       "chart_url": "https://www.bocasura.com/research/uk-dating-service-audiences/",

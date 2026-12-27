@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-27",
+  "status": "published",
+  "publisher": "Bocasura Research",
+  "slug": "romance-scam-reporting-time",
+  "title": "How long did scams go unreported?",
+  "chart_url": "https://www.bocasura.com/research/romance-scam-reporting-time/",
+  "period": "2021–2025",
+  "places": [
+    "Australia"
+  ],
+  "topics": [
+    "Romance fraud",
+    "Privacy and safety"
+  ],
+  "audience": [
+    "Fraud reporters"
+  ],
+  "sample": "Scamwatch reports of financial losses",
+  "method": "The National Anti-Scam Centre compared Australian loss reports from 2021 to 2025. It excluded durations over ten years and did not publish the number of reports in this comparison.",
+  "notes": "People could be unsure when the scam began.",
+  "source": {
+    "credit": "National Anti-Scam Centre, © Commonwealth of Australia 2026",
+    "work": "Romance Scam Fusion Cell Final Report",
+    "url": "https://www.nasc.gov.au/system/files/26-03-rpt-nasc-romance-fusion-cell-d03.pdf#page=36",
+    "rights": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Figure 7 and note 16, p. 33"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “How long did scams go unreported?” (2026-12-27). https://www.bocasura.com/research/romance-scam-reporting-time/ Based on National Anti-Scam Centre, © Commonwealth of Australia 2026, Romance Scam Fusion Cell Final Report. https://www.nasc.gov.au/system/files/26-03-rpt-nasc-romance-fusion-cell-d03.pdf#page=36 Figure 7 and note 16, p. 33. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Average days from the start of a scam to a report",
+      "group": "Romance scams",
+      "series": "Average days from the start of a scam to a report",
+      "value": 171,
+      "unit": "days",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Average days from the start of a scam to a report",
+      "group": "Other scams",
+      "series": "Average days from the start of a scam to a report",
+      "value": 47,
+      "unit": "days",
+      "sample_n": null
+    }
+  ]
+}

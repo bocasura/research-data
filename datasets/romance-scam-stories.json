@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-27",
+  "status": "published",
+  "publisher": "Bocasura Research",
+  "slug": "romance-scam-stories",
+  "title": "What stories did romance scammers tell?",
+  "chart_url": "https://www.bocasura.com/research/romance-scam-stories/",
+  "period": "2022",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Romance fraud",
+    "Privacy and safety"
+  ],
+  "audience": [
+    "Fraud reporters"
+  ],
+  "sample": "8,070 detailed reports of romance scam losses",
+  "method": "The FTC searched Consumer Sentinel reports from 2022 for keywords. It included only reports of financial loss with at least 2,000 characters of text. One report could mention several stories.",
+  "notes": "One report could mention several stories.",
+  "source": {
+    "credit": "Federal Trade Commission (2023)",
+    "work": "Romance scammers’ favorite lies exposed",
+    "url": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed",
+    "rights": "US government figures, public domain in the US",
+    "terms": "https://www.ftc.gov/policy-notices/website-policy",
+    "location": "Consumer Protection Data Spotlight, p. 1"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “What stories did romance scammers tell?” (2026-12-27). https://www.bocasura.com/research/romance-scam-stories/ Based on Federal Trade Commission (2023), Romance scammers’ favorite lies exposed. https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed Consumer Protection Data Spotlight, p. 1. US government figures, public domain in the US (https://www.ftc.gov/policy-notices/website-policy). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Overview",
+      "measure": "Share of detailed loss reports mentioning each story",
+      "group": "Illness, injury or jail",
+      "series": "Share of detailed loss reports mentioning each story",
+      "value": 24,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of detailed loss reports mentioning each story",
+      "group": "Investment coaching",
+      "series": "Share of detailed loss reports mentioning each story",
+      "value": 18,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of detailed loss reports mentioning each story",
+      "group": "Military posting far away",
+      "series": "Share of detailed loss reports mentioning each story",
+      "value": 18,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of detailed loss reports mentioning each story",
+      "group": "Help with a delivery",
+      "series": "Share of detailed loss reports mentioning each story",
+      "value": 18,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of detailed loss reports mentioning each story",
+      "group": "Marriage before meeting",
+      "series": "Share of detailed loss reports mentioning each story",
+      "value": 12,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of detailed loss reports mentioning each story",
+      "group": "New wealth or gold",
+      "series": "Share of detailed loss reports mentioning each story",
+      "value": 7,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of detailed loss reports mentioning each story",
+      "group": "Work on a rig or ship",
+      "series": "Share of detailed loss reports mentioning each story",
+      "value": 6,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Overview",
+      "measure": "Share of detailed loss reports mentioning each story",
+      "group": "Promises of photo privacy",
+      "series": "Share of detailed loss reports mentioning each story",
+      "value": 3,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}

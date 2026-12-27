@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-27",
+  "status": "published",
+  "publisher": "Bocasura Research",
+  "slug": "sugar-dating-personal-details",
+  "title": "What did women share with a sugar partner?",
+  "chart_url": "https://www.bocasura.com/research/sugar-dating-personal-details/",
+  "period": "2025–March 2026",
+  "places": [
+    "Japan"
+  ],
+  "topics": [
+    "Sugar dating",
+    "Privacy and safety"
+  ],
+  "audience": [
+    "Sugar babies"
+  ],
+  "sample": "318 women from PATOLO and Universe Club",
+  "method": "PATOLO surveyed 1,093 female members of two services online in Japan. The percentages use the 318 answers to this question. Each woman could select several items.",
+  "notes": "Women could select more than one answer.",
+  "source": {
+    "credit": "PATOLO調べ",
+    "work": "PATOLO member survey 2026",
+    "url": "https://patolo.jp/column/papakatsu-oterate-research-2026/",
+    "rights": "Credit PATOLO調べ and link to the original survey",
+    "terms": "https://patolo.jp/column/papakatsu-oterate-research-2026/",
+    "location": "Figure 7"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “What did women share with a sugar partner?” (2026-12-27). https://www.bocasura.com/research/sugar-dating-personal-details/ Based on PATOLO調べ, PATOLO member survey 2026. https://patolo.jp/column/papakatsu-oterate-research-2026/ Figure 7. Credit PATOLO調べ and link to the original survey (https://patolo.jp/column/papakatsu-oterate-research-2026/). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Percentage",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "LINE contact details",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 69.8,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Area where they live",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 64.5,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Occupation",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 60.7,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Real name",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 34.3,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Relationship status",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 34.3,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Social circle",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 13.8,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Workplace or school name",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 6.9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Percentage",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "None of these",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 6,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "People",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "LINE contact details",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 222,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "People",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Area where they live",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 205,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "People",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Occupation",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 193,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "People",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Real name",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 109,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "People",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Relationship status",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 109,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "People",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Social circle",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 44,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "People",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "Workplace or school name",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 22,
+      "unit": "people",
+      "sample_n": null
+    },
+    {
+      "view": "People",
+      "measure": "Personal details women shared with a sugar partner",
+      "group": "None of these",
+      "series": "Personal details women shared with a sugar partner",
+      "value": 19,
+      "unit": "people",
+      "sample_n": null
+    }
+  ]
+}

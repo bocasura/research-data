@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-27",
+  "status": "published",
+  "publisher": "Bocasura Research",
+  "slug": "joint-bank-accounts-by-marriage-year",
+  "title": "Did married couples share their bank accounts?",
+  "chart_url": "https://www.bocasura.com/research/joint-bank-accounts-by-marriage-year/",
+  "period": "2023",
+  "places": [
+    "USA"
+  ],
+  "topics": [
+    "Marriage",
+    "Money"
+  ],
+  "audience": [
+    "Married adults"
+  ],
+  "sample": "US spouses living together with at least one bank account between them",
+  "method": "The Census Bureau grouped married householders living with their spouse by year of marriage. At least one spouse had an eligible account. Couples with both joint and separate accounts count in the total. The groups differ in age and length of marriage. All estimates refer to 2023.",
+  "notes": "Couples with both types of account are included in the total but omitted from the bars.",
+  "source": {
+    "credit": "US Census Bureau",
+    "work": "Joint Bank Account Ownership Within Couples, 2023",
+    "url": "https://www.census.gov/data/tables/2023/demo/wealth/joint-bank-act-ownship-w-couples.html",
+    "rights": "US government work, please credit the US Census Bureau",
+    "terms": "https://www.census.gov/about/policies/citation.html",
+    "location": "Survey of Income and Program Participation, table 2"
+  },
+  "changes": "Bocasura selected, relabelled and reformatted the source figures.",
+  "citation": "Bocasura Research. “Did married couples share their bank accounts?” (2026-12-27). https://www.bocasura.com/research/joint-bank-accounts-by-marriage-year/ Based on US Census Bureau, Joint Bank Account Ownership Within Couples, 2023. https://www.census.gov/data/tables/2023/demo/wealth/joint-bank-act-ownship-w-couples.html Survey of Income and Program Participation, table 2. US government work, please credit the US Census Bureau (https://www.census.gov/about/policies/citation.html). Bocasura selected, relabelled and reformatted the source figures.",
+  "observations": [
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1995–1999",
+      "series": "Only joint accounts",
+      "value": 43,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1995–1999",
+      "series": "No joint account",
+      "value": 20.9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "2000–2004",
+      "series": "Only joint accounts",
+      "value": 43.1,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "2000–2004",
+      "series": "No joint account",
+      "value": 21,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "2005–2009",
+      "series": "Only joint accounts",
+      "value": 35.6,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "2005–2009",
+      "series": "No joint account",
+      "value": 24,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "2010–2014",
+      "series": "Only joint accounts",
+      "value": 37.8,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "2010–2014",
+      "series": "No joint account",
+      "value": 21.1,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "2015–2019",
+      "series": "Only joint accounts",
+      "value": 26.5,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "2015–2019",
+      "series": "No joint account",
+      "value": 31.9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "2020–2023",
+      "series": "Only joint accounts",
+      "value": 17.2,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married from 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "2020–2023",
+      "series": "No joint account",
+      "value": 41.9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1969 or earlier",
+      "series": "Only joint accounts",
+      "value": 63.4,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1969 or earlier",
+      "series": "No joint account",
+      "value": 7.2,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1970–1974",
+      "series": "Only joint accounts",
+      "value": 59.9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1970–1974",
+      "series": "No joint account",
+      "value": 9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1975–1979",
+      "series": "Only joint accounts",
+      "value": 54.4,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1975–1979",
+      "series": "No joint account",
+      "value": 12.3,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1980–1984",
+      "series": "Only joint accounts",
+      "value": 57.2,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1980–1984",
+      "series": "No joint account",
+      "value": 12.9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1985–1989",
+      "series": "Only joint accounts",
+      "value": 49.1,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1985–1989",
+      "series": "No joint account",
+      "value": 15.8,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1990–1994",
+      "series": "Only joint accounts",
+      "value": 45.9,
+      "unit": "%",
+      "sample_n": null
+    },
+    {
+      "view": "Married before 1995",
+      "measure": "Account ownership in 2023 by year of marriage",
+      "group": "1990–1994",
+      "series": "No joint account",
+      "value": 17.8,
+      "unit": "%",
+      "sample_n": null
+    }
+  ]
+}
