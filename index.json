@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "published",
-  "snapshot": "2026-12-27",
+  "snapshot": "2026-12-31",
   "publisher": "Bocasura Research",
   "rights": "Each dataset follows the reuse terms of its original source. See the source credit and licence in the dataset.",
   "instructions": "Use only charts with availability included. Resolve csv and json relative to this file. Read sample, notes and method before analysis. Return citation and describe your changes. Never infer missing figures.",
-  "chart_count": 274,
+  "chart_count": 318,
   "dataset_count": 43,
   "observation_count": 356,
   "bulk_csv": "observations.csv",
@@ -67,6 +67,57 @@
     "779f202d781b": "https://yougov.com/en-gb/daily-results/20240619-5c8e7-3",
     "3724e7c9b290": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed",
     "318aed5cc3b0": "https://yougov.com/en-us/articles/19659-40-men-think-men-should-always-pay-bill-first-date",
+    "b325c7297640": "https://www.reddit.com/r/sugarlifestyleforum/comments/1xdq6i7/",
+    "6875f84bcddf": "https://www.reddit.com/r/sugarlifestyleforum/comments/1uy2omv/",
+    "4c7f070dbc79": "https://www.reddit.com/r/sugarlifestyleforum/comments/1sjuiwr/",
+    "3cf7c388a2a1": "https://www.reddit.com/r/sugarlifestyleforum/comments/1iqfre9/",
+    "9327ae7bb69e": "https://www.reddit.com/r/sugarlifestyleforum/comments/1iqfxrj/",
+    "e3e12535c654": "https://www.reddit.com/r/sugarlifestyleforum/comments/10ez7jf/",
+    "eced38694d1d": "https://www.reddit.com/r/sugarlifestyleforum/comments/1bdc0xc/",
+    "2930f0dc4c00": "https://www.reddit.com/r/sugarlifestyleforum/comments/1ww7dnb/",
+    "d59476e43500": "https://www.reddit.com/r/sugarlifestyleforum/comments/1wvgrc9/",
+    "19cd1813e4e8": "https://www.reddit.com/r/sugarlifestyleforum/comments/1wd5iao/",
+    "186e0abd7dd4": "https://www.reddit.com/r/sugarlifestyleforum/comments/1wd4r7p/",
+    "49bef2762693": "https://www.reddit.com/r/sugarlifestyleforum/comments/uemevw/",
+    "ee86bd953e19": "https://www.reddit.com/r/sugarlifestyleforum/comments/zamg8d/",
+    "7d2dabdc7721": "https://www.reddit.com/r/sugarlifestyleforum/comments/zvneey/",
+    "cc43e3ff5509": "https://www.reddit.com/r/sugarlifestyleforum/comments/1icuroe/",
+    "a30751be21b2": "https://www.reddit.com/r/sugarlifestyleforum/comments/q5er6k/",
+    "02a8cd862aa4": "https://www.reddit.com/r/sugarlifestyleforum/comments/xkdciq/",
+    "a09bea63e597": "https://www.reddit.com/r/sugarlifestyleforum/comments/1wyhoou/",
+    "6b7a9ac202f0": "https://www.reddit.com/r/sugarlifestyleforum/comments/1odgbmy/",
+    "2cd3e427c290": "https://www.reddit.com/r/sugarlifestyleforum/comments/shbalv/",
+    "34536a8448dc": "https://www.reddit.com/r/sugarlifestyleforum/comments/hys2wl/",
+    "67c29297602f": "https://www.reddit.com/r/sugarlifestyleforum/comments/prboig/",
+    "a796f8e5d684": "https://www.reddit.com/r/sugarlifestyleforum/comments/1ivx0t7/",
+    "4424d258eea8": "https://www.reddit.com/r/sugarlifestyleforum/comments/15i6o3q/",
+    "60b2e5dd2587": "https://www.reddit.com/r/sugarlifestyleforum/comments/1f4ff2d/",
+    "70205fdc1a14": "https://www.reddit.com/r/sugarlifestyleforum/comments/1iexx5v/",
+    "90d8497c92ae": "https://www.reddit.com/r/sugarlifestyleforum/comments/mipkpa/",
+    "0f1512694fe6": "https://www.reddit.com/r/sugarlifestyleforum/comments/1tfddr9/",
+    "327434acf0e5": "https://www.reddit.com/r/sugarlifestyleforum/comments/pv8ph4/",
+    "25da1fb392d6": "https://www.reddit.com/r/sugarlifestyleforum/comments/1v84kgg/",
+    "f3b8fc33e324": "https://www.reddit.com/r/sugarlifestyleforum/comments/1v84gh1/",
+    "e1ddcac56c10": "https://www.reddit.com/r/sugarlifestyleforum/comments/iry9jh/",
+    "42c37b7e2f0b": "https://www.reddit.com/r/sugarlifestyleforum/comments/mlbgmn/",
+    "a152ac7bfe75": "https://www.reddit.com/r/sugarlifestyleforum/comments/1gfa7f6/",
+    "45c5cb457239": "https://www.reddit.com/r/sugarlifestyleforum/comments/nhq03a/",
+    "8355c6471e3e": "https://www.reddit.com/r/sugarlifestyleforum/comments/1uvp261/",
+    "421f3ff00aac": "https://www.reddit.com/r/sugarlifestyleforum/comments/1uvp6us/",
+    "912147a49f11": "https://www.reddit.com/r/sugarlifestyleforum/comments/o6hhaj/",
+    "df129102e9d8": "https://www.reddit.com/r/sugarlifestyleforum/comments/ogjxwc/",
+    "ac9231778847": "https://www.reddit.com/r/sugarlifestyleforum/comments/t6l2s0/",
+    "2c6bebe246d3": "https://www.reddit.com/r/sugarlifestyleforum/comments/1oqzeez/",
+    "5caef0f03517": "https://www.reddit.com/r/sugarlifestyleforum/comments/1obg0n0/",
+    "b71b0fc8b53a": "https://www.reddit.com/r/sugarlifestyleforum/comments/1abvies/",
+    "18c780ff6e15": "https://www.reddit.com/r/sugarlifestyleforum/comments/m21jor/",
+    "bec67a0aebc2": "https://www.reddit.com/r/sugarlifestyleforum/comments/m21k6y/",
+    "058832fe2154": "https://www.reddit.com/r/sugarlifestyleforum/comments/1dgmjnk/",
+    "8b4081a272d6": "https://www.reddit.com/r/sugarlifestyleforum/comments/1apdr6y/",
+    "d18dd7e2e82b": "https://www.reddit.com/r/sugarlifestyleforum/comments/1yas9h7/",
+    "f54f4ae672fb": "https://www.reddit.com/r/sugarlifestyleforum/comments/1wwrk0l/",
+    "e69ca5606e5f": "https://www.reddit.com/r/sugarlifestyleforum/comments/u5mnj8/",
+    "be431e49dd6a": "https://www.reddit.com/r/sugarlifestyleforum/comments/1i402i3/",
     "5d2e09d4768b": "https://link.springer.com/article/10.1007/s10508-023-02724-1",
     "41a61283e5c4": "https://doi.org/10.1002/bdm.1813",
     "5a5a7aaf4113": "https://pubmed.ncbi.nlm.nih.gov/18540759/",
@@ -1785,6 +1836,952 @@
         "983d920c4715"
       ],
       "chart_url": "https://www.bocasura.com/research/flirting-harmless-or-cheating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-after-breakup",
+      "title": "What followed the end of a steady sugar relationship?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "October 2026",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "b325c7297640"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-after-breakup/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-age-disclosure",
+      "title": "Did voters give a different age to potential partners?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "July 2026",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "6875f84bcddf"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-age-disclosure/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-age-gap",
+      "title": "What age gaps did sugar daddies report?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Age gaps"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "April 2026",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "4c7f070dbc79"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-age-gap/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-chemistry",
+      "title": "When did voters first recognise physical chemistry?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "First dates"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "February 2025",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "3cf7c388a2a1",
+        "9327ae7bb69e"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-chemistry/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-commitment",
+      "title": "How much commitment did sugar partners want?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "January 2023",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "e3e12535c654"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-commitment/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-compatibility",
+      "title": "What mattered more to sugar babies, generosity or compatibility?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "March 2024",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "eced38694d1d"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-compatibility/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-contact",
+      "title": "How often did sugar partners want to be in touch?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Messaging"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "October 2026",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "2930f0dc4c00",
+        "d59476e43500"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-contact/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-dating-status",
+      "title": "Were voters looking for a sugar partner?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "September 2026",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "19cd1813e4e8",
+        "186e0abd7dd4"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-dating-status/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-declining",
+      "title": "How should someone decline a second date when there was no spark?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "First dates"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "April 2022",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "49bef2762693"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-declining/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-disclosing-marriage",
+      "title": "When did sugar daddies say they were married?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "December 2022",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "ee86bd953e19"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-disclosing-marriage/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-distance",
+      "title": "Would voters consider a long-distance relationship?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "December 2022",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "7d2dabdc7721"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-distance/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-drinks",
+      "title": "What would voters order to drink at a first lunch or dinner?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "First dates"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "January 2025",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "cc43e3ff5509"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-drinks/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-duration",
+      "title": "How long did voters say their sugar relationships lasted?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "October 2021",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "a30751be21b2"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-duration/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-exclusivity",
+      "title": "Did sugar babies report exclusivity when a partner required it?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Relationship boundaries"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "September 2022",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "02a8cd862aa4"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-exclusivity/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-expectations",
+      "title": "Did sugar dating meet sugar daddies’ original expectations?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "October 2026",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "a09bea63e597"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-expectations/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-experience",
+      "title": "Would voters date a first-time sugar partner?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "October 2025",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "6b7a9ac202f0"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-experience/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-feelings",
+      "title": "Had voters ever developed feelings for a sugar partner?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "January 2022",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "2cd3e427c290"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-feelings/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-first-contact",
+      "title": "Who made the first approach?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Messaging"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "July 2020",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "34536a8448dc"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-first-contact/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-first-gift",
+      "title": "Which first meeting gift did sugar babies prefer?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "First dates"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "September 2021",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "67c29297602f"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-first-gift/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-first-meeting",
+      "title": "Who travelled for the first meeting?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "First dates"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "February 2025",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "a796f8e5d684"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-first-meeting/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-first-payment",
+      "title": "Should a first meeting include a separate payment?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "First dates"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "August 2023",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "4424d258eea8"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-first-payment/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-first-photo",
+      "title": "When did sugar babies expect a clear face photo?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Dating apps"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "August 2024",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "60b2e5dd2587"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-first-photo/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-funding",
+      "title": "How did sugar daddies fund their relationships?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Money"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "February 2025",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "70205fdc1a14"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-funding/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-haggling",
+      "title": "How did voters feel about haggling over financial support?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "April 2021",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "90d8497c92ae"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-haggling/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-long-term",
+      "title": "Could voters see a future with their sugar partner?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "May 2026",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "0f1512694fe6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-long-term/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-marriage",
+      "title": "What marital status did sugar daddies report?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Marriage"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "September 2021",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "327434acf0e5"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-marriage/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-meeting-criteria",
+      "title": "Who was worth meeting in person?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "First dates"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "July 2026",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "25da1fb392d6",
+        "f3b8fc33e324"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-meeting-criteria/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-meetings",
+      "title": "How often did sugar partners meet?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "First dates"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "September 2020",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "e1ddcac56c10"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-meetings/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-missed-payments",
+      "title": "How often did sugar babies say a partner failed to pay as agreed?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "April 2021",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "42c37b7e2f0b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-missed-payments/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-money-talk",
+      "title": "When did sugar daddies discuss financial support?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Allowances"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "October 2024",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "a152ac7bfe75"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-money-talk/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-motives",
+      "title": "Why did sugar babies start sugar dating?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Psychology"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "May 2021",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "45c5cb457239"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-motives/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-partner-count",
+      "title": "How many sugar partners did voters have at the time?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Relationship boundaries"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "July 2026",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "8355c6471e3e",
+        "421f3ff00aac"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-partner-count/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-past-relationships",
+      "title": "How many sugar relationships did voters report?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "June–July 2021",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "912147a49f11",
+        "df129102e9d8"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-past-relationships/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-privacy",
+      "title": "Who knew about the relationship?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "March 2022",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "ac9231778847"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-privacy/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-profile-visibility",
+      "title": "Did sugar daddies hide their profiles on Seeking?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "November 2025",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "2c6bebe246d3"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-profile-visibility/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-reddit-introductions",
+      "title": "Did a Reddit introduction lead to a sugar relationship?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Dating apps"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "October 2025",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "5caef0f03517"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-reddit-introductions/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-regions",
+      "title": "Where did forum voters say they lived?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Geography"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "January 2024",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "b71b0fc8b53a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-regions/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-relationship-style",
+      "title": "What kind of sugar relationship appealed most?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "March 2021",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "18c780ff6e15",
+        "bec67a0aebc2"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-relationship-style/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-sugar-baby-age",
+      "title": "How old were current and former sugar babies in the poll?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "June 2024",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "058832fe2154"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-sugar-baby-age/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-sugar-daddy-age",
+      "title": "How old were the sugar daddies who answered the poll?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Sugar daddies"
+      ],
+      "period": "February 2024",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "8b4081a272d6"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-sugar-daddy-age/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-support",
+      "title": "What did sugar babies want help paying for?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Money"
+      ],
+      "audience": [
+        "Sugar babies"
+      ],
+      "period": "December 2026",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "d18dd7e2e82b"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-support/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-three-months",
+      "title": "Had voters enjoyed a sugar relationship lasting at least three months?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Intimacy"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "October 2026",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "f54f4ae672fb"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-three-months/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-time-in-dating",
+      "title": "How long ago did voters first try sugar dating?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Demographics"
+      ],
+      "audience": [
+        "Forum voters"
+      ],
+      "period": "April 2022",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "e69ca5606e5f"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-time-in-dating/",
+      "availability": "metadata_only"
+    },
+    {
+      "slug": "forum-video-calls",
+      "title": "How did voters feel about video calls before meeting?",
+      "places": [
+        "Online forum"
+      ],
+      "topics": [
+        "Sugar dating",
+        "Privacy and safety"
+      ],
+      "audience": [
+        "Sugar babies",
+        "Sugar daddies"
+      ],
+      "period": "January 2025",
+      "provider": "Reddit, r/sugarlifestyleforum",
+      "references": [
+        "be431e49dd6a"
+      ],
+      "chart_url": "https://www.bocasura.com/research/forum-video-calls/",
       "availability": "metadata_only"
     },
     {
