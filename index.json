@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "status": "published",
-  "snapshot": "2026-12-31",
+  "snapshot": "2027-01-01",
   "publisher": "Bocasura Research",
   "rights": "Each dataset follows the reuse terms of its original source. See the source credit and licence in the dataset.",
   "instructions": "Use only charts with availability included. Resolve csv and json relative to this file. Read sample, notes and method before analysis. Return citation and describe your changes. Never infer missing figures.",
   "chart_count": 318,
   "dataset_count": 43,
-  "observation_count": 356,
+  "observation_count": 359,
   "bulk_csv": "observations.csv",
   "sources": {
     "a18b1dc30587": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/YouGov_-_Sex_work_part_2.pdf",
@@ -127,6 +127,7 @@
     "5de1853bede7": "https://yougov.com/en-us/daily-results/20180710-0f054-2",
     "e8656ab79ccb": "https://www.researchgate.net/publication/376731368_I_Was_Worshiped_and_in_Control_Sugar_Arrangements_Involving_Transactional_Sex_from_the_Perspective_of_Both_Sugar_Babies_and_Sugar_Benefactors",
     "665622b83c71": "https://yougov.com/en-us/daily-results/20190514-36096-3",
+    "4c9ba624cdad": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000163/mtch-20260930.htm",
     "09454e4a919b": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000025/mtch-20251231.htm",
     "d529982dd692": "https://arxiv.org/pdf/1607.03320",
     "e3c6c0eba3d7": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/YouGov_-_Sex_work_part_1.pdf",
@@ -146,7 +147,9 @@
     "ced0e264f97b": "https://support.phrendly.com/hc/en-us/articles/360025475492-How-to-get-the-most-out-of-Chat",
     "feb14ea9bfde": "https://cdn.vuosiamaailmalla.fi/blog/wp-content/uploads/2013/kanadan_sugar_daddyt.pdf#page=1",
     "8496a7725eda": "https://link.springer.com/content/pdf/10.1007/s12144-025-08634-w.pdf#page=5",
+    "876fe6566456": "https://www.aging.senate.gov/imo/media/doc/age_of_fraud_book_2026.pdf#page=56",
     "f318ae43f86b": "https://www.meupatrocinio.com/imprensa/diario-do-rio-rio-tem-23-milhoes-de-usuarios-em-site-de-relacionamento-sugar-sao-7-mulheres-para-cada-homem/",
+    "c273aecb5e01": "https://www.ukfinance.org.uk/system/files/2026-11/HalfYearFraudReport2026_November.pdf#page=28",
     "f9f641d4ad03": "https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf#page=39",
     "f5882a06784d": "https://www.nasc.gov.au/system/files/26-03-rpt-nasc-romance-fusion-cell-d03.pdf#page=36",
     "9515332d839a": "https://www.ftc.gov/system/files/ftc_gov/pdf/romance-spotlight-2023.pdf#page=1",
@@ -448,7 +451,7 @@
       "audience": [
         "Sugar babies"
       ],
-      "period": "2025",
+      "period": "2025–2026",
       "provider": "MeuPatrocínio",
       "references": [
         "418d75a4425c"
@@ -3386,9 +3389,10 @@
       "audience": [
         "Online daters"
       ],
-      "period": "2024–2025",
+      "period": "2024–2026",
       "provider": "Match Group",
       "references": [
+        "4c9ba624cdad",
         "09454e4a919b"
       ],
       "chart_url": "https://www.bocasura.com/research/match-group-brand-revenue/",
@@ -3407,9 +3411,10 @@
       "audience": [
         "Online daters"
       ],
-      "period": "2025",
+      "period": "2025–2026",
       "provider": "Match Group",
       "references": [
+        "4c9ba624cdad",
         "09454e4a919b"
       ],
       "chart_url": "https://www.bocasura.com/research/match-group-monthly-payers/",
@@ -4929,16 +4934,17 @@
       "audience": [
         "Fraud reporters"
       ],
-      "period": "2019–2022",
+      "period": "2019–2025",
       "provider": "Federal Trade Commission",
       "references": [
+        "876fe6566456",
         "3724e7c9b290"
       ],
       "chart_url": "https://www.bocasura.com/research/reported-romance-scam-losses/",
       "availability": "included",
       "json": "datasets/reported-romance-scam-losses.json",
       "csv": "datasets/reported-romance-scam-losses.csv",
-      "observations": 4,
+      "observations": 7,
       "source_key": "ftc"
     },
     {
@@ -4956,7 +4962,7 @@
         "Sugar daddies",
         "Sugar mommies"
       ],
-      "period": "2025",
+      "period": "2025–2026",
       "provider": "MeuPatrocínio",
       "references": [
         "418d75a4425c"
@@ -5025,9 +5031,10 @@
       "audience": [
         "Fraud reporters"
       ],
-      "period": "2020–2025",
+      "period": "2020–2026",
       "provider": "UK Finance",
       "references": [
+        "c273aecb5e01",
         "f9f641d4ad03"
       ],
       "chart_url": "https://www.bocasura.com/research/romance-scam-payment-size/",
@@ -5348,7 +5355,7 @@
         "Sugar daddies",
         "Sugar mommies"
       ],
-      "period": "2025",
+      "period": "2025–2026",
       "provider": "MeuPatrocínio",
       "references": [
         "418d75a4425c"
@@ -5636,7 +5643,7 @@
       "audience": [
         "Sugar daddies"
       ],
-      "period": "2025",
+      "period": "2025–2026",
       "provider": "MeuPatrocínio",
       "references": [
         "418d75a4425c"
@@ -5704,7 +5711,7 @@
         "Sugar babies",
         "Sugar mommies"
       ],
-      "period": "2025",
+      "period": "2025–2026",
       "provider": "MeuPatrocínio",
       "references": [
         "418d75a4425c"
@@ -6498,9 +6505,10 @@
       "audience": [
         "Fraud reporters"
       ],
-      "period": "2020–2025",
+      "period": "2020–2026",
       "provider": "UK Finance",
       "references": [
+        "c273aecb5e01",
         "f9f641d4ad03"
       ],
       "chart_url": "https://www.bocasura.com/research/transfers-per-romance-scam/",
@@ -6583,9 +6591,10 @@
       "audience": [
         "Fraud reporters"
       ],
-      "period": "2020–2025",
+      "period": "2020–2026",
       "provider": "UK Finance",
       "references": [
+        "c273aecb5e01",
         "f9f641d4ad03"
       ],
       "chart_url": "https://www.bocasura.com/research/uk-loss-per-romance-scam/",
@@ -6604,9 +6613,10 @@
       "audience": [
         "Fraud reporters"
       ],
-      "period": "2020–2025",
+      "period": "2020–2026",
       "provider": "UK Finance",
       "references": [
+        "c273aecb5e01",
         "f9f641d4ad03"
       ],
       "chart_url": "https://www.bocasura.com/research/uk-romance-scam-cases/",
@@ -6625,9 +6635,10 @@
       "audience": [
         "General public"
       ],
-      "period": "2020–2025",
+      "period": "2020–2026",
       "provider": "UK Finance",
       "references": [
+        "c273aecb5e01",
         "364ef942cb47"
       ],
       "chart_url": "https://www.bocasura.com/research/uk-romance-scam-losses/",
